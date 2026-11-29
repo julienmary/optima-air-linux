@@ -20,6 +20,8 @@ BuildRequires:  libappstream-glib
 BuildRequires:  python3dist(pygobject)
 BuildRequires:  gobject-introspection
 BuildRequires:  gtk4
+# Importé par optima_air.ir (voir plus bas).
+BuildRequires:  libsndfile
 
 # numpy, scipy et soundfile sont déduits de pyproject.toml. La fenêtre charge par
 # PyGObject des typelibs qu'aucun générateur de dépendances ne couvre : GLib, Gio et
@@ -33,6 +35,9 @@ Requires:       gtk4
 Requires:       hicolor-icon-theme
 Requires:       pango
 Requires:       python3dist(pygobject)
+# python3-soundfile charge libsndfile par dlopen sans en dépendre (Fedora 44 et 45) :
+# sans elle, la lecture des WAV et la fenêtre échouent à l'import.
+Requires:       libsndfile
 
 %description
 A native Linux editor for the NUX Optima Air (NAI-5) acoustic guitar pedal:

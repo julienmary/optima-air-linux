@@ -60,6 +60,19 @@ first: otherwise `~/bin/optima-air` keeps launching the clone instead of the pac
 To build the package yourself, from a clone: `dpkg-buildpackage -us -uc -b` (the build
 dependencies are listed in `debian/control`).
 
+### Fedora 44 and later
+
+From the [COPR repository](https://copr.fedorainfracloud.org/coprs/julienmary/optima-air/)
+(x86_64 and aarch64):
+
+```sh
+sudo dnf copr enable julienmary/optima-air
+sudo dnf install optima-air
+```
+
+Updates then come with `sudo dnf upgrade`. `sudo dnf remove optima-air` uninstalls it; your
+backups and preferences are kept. The spec file is in `packaging/fedora/`.
+
 ### Arch Linux
 
 The package is not on the AUR yet. Its `PKGBUILD` is in `packaging/arch/`; from a clone:

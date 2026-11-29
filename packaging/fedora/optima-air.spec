@@ -18,13 +18,17 @@ BuildRequires:  help2man
 BuildRequires:  libappstream-glib
 # %%pyproject_check_import importe aussi la fenêtre (PyGObject, GTK 4).
 BuildRequires:  python3dist(pygobject)
+BuildRequires:  gobject-introspection
 BuildRequires:  gtk4
 
 # numpy, scipy et soundfile sont déduits de pyproject.toml. La fenêtre charge par
 # PyGObject des typelibs qu'aucun générateur de dépendances ne couvre : GLib, Gio et
-# GObject (glib2), Gtk et Gdk (gtk4), Pango (pango). D'où ces dépendances explicites,
-# et le filtre de explicit-lib-dependency dans optima-air.rpmlintrc.
+# GObject (glib2), Gtk et Gdk (gtk4), Pango (pango), et cairo, dont dépend la typelib
+# de Gtk (gobject-introspection, que rien d'autre ne tire : sans lui, l'import de Gtk
+# échoue dans un système minimal). D'où ces dépendances explicites, et le filtre de
+# explicit-lib-dependency dans optima-air.rpmlintrc.
 Requires:       glib2
+Requires:       gobject-introspection
 Requires:       gtk4
 Requires:       hicolor-icon-theme
 Requires:       pango

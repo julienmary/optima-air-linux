@@ -83,6 +83,11 @@
   <content_rating type="oars-1.1"/>
 
   <releases>
+    <release version="0.2.1" date="2026-11-29">
+      <description>
+        <p>The software centre listing now links to the maintainer's website.</p>
+      </description>
+    </release>
     <release version="0.2.0" date="2026-11-28">
       <description>
         <p>The interface is now translated into 75 more languages (machine translations, not reviewed by native speakers).</p>

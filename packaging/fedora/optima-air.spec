@@ -1,7 +1,7 @@
 %global app_id io.github.julienmary.OptimaAirLinux
 
 Name:           optima-air
-Version:        0.2.0
+Version:        0.2.1
 Release:        1%{?dist}
 Summary:        Editor for the NUX Optima Air pedal: settings, impulse responses, backups
 
@@ -103,6 +103,9 @@ appstream-util validate-relax --nonet %{buildroot}%{_metainfodir}/%{app_id}.meta
 
 
 %changelog
+* Mon Nov 30 2026 Julien MARY <julien.mary@gmail.com> - 0.2.1-1
+- AppStream metadata: link to the maintainer's website.
+
 * Sat Nov 28 2026 Julien MARY <julien.mary@gmail.com> - 0.2.0-1
 - First RPM package: interface translated into 76 languages, settings,
   impulse responses, backups and restore.

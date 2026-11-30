@@ -1,7 +1,7 @@
 # Maintainer: Julien MARY <julien.mary@gmail.com>
 
 pkgname=optima-air
-pkgver=0.2.0
+pkgver=0.2.1
 pkgrel=1
 pkgdesc='Editor for the NUX Optima Air pedal: settings, impulse responses, backups'
 arch=('any')
@@ -27,7 +27,7 @@ makedepends=(
   'python-wheel'
 )
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('8be7b3edb25abd39db1699df736527b0a0bad1268835e94c6d0b65a61a4f1d2c')
+sha256sums=('e545f289af35665eea4f28c0b806c2b5a083a02a2268126a652346bf56067673')
 
 _id=io.github.julienmary.OptimaAirLinux
 

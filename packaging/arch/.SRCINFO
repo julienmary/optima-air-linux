@@ -1,6 +1,6 @@
 pkgbase = optima-air
 	pkgdesc = Editor for the NUX Optima Air pedal: settings, impulse responses, backups
-	pkgver = 0.2.1
+	pkgver = 0.3.0
 	pkgrel = 1
 	url = https://github.com/julienmary/optima-air-linux
 	arch = any
@@ -20,7 +20,7 @@ pkgbase = optima-air
 	depends = python-numpy
 	depends = python-scipy
 	depends = python-soundfile
-	source = optima-air-0.2.1.tar.gz::https://github.com/julienmary/optima-air-linux/archive/refs/tags/v0.2.1.tar.gz
-	sha256sums = e545f289af35665eea4f28c0b806c2b5a083a02a2268126a652346bf56067673
+	source = optima-air-0.3.0.tar.gz::https://github.com/julienmary/optima-air-linux/archive/refs/tags/v0.3.0.tar.gz
+	sha256sums = 972fe9b5f39739dd66d385c0d03a99e00122ac3ff7d031a1f509c74bdd27784d
 
 pkgname = optima-air

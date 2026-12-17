@@ -47,7 +47,7 @@ Download `optima-air_<version>_all.deb` from the
 [releases](https://github.com/julienmary/optima-air-linux/releases), then:
 
 ```sh
-sudo apt install ./optima-air_0.3.0-1_all.deb
+sudo apt install ./optima-air_0.3.1-1_all.deb
 ```
 
 Double-clicking the file opens it in the software centre, which does the same. "Optima Air"

@@ -17,7 +17,7 @@ from contextlib import contextmanager
 from datetime import datetime
 from pathlib import Path
 
-from optima_air import echelles, journal
+from optima_air import __version__, echelles, journal
 from optima_air import messages_emission as emission
 from optima_air.device import PRESET_MANUAL, Connexion, Session
 from optima_air.erreurs import (
@@ -780,6 +780,7 @@ def _analyseur() -> argparse.ArgumentParser:
     analyseur = argparse.ArgumentParser(
         prog="optima-air", description=_("Linux editor for the NUX Optima Air pedal.")
     )
+    analyseur.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     analyseur.add_argument(
         "--data-dir",
         dest="donnees",

@@ -12,7 +12,7 @@ gi.require_version("Gtk", "4.0")
 gi.require_version("Gdk", "4.0")
 from gi.repository import Gdk, Gio, GLib, Gtk, Pango  # noqa: E402
 
-from optima_air import echelles, ir  # noqa: E402
+from optima_air import __version__, echelles, ir  # noqa: E402
 from optima_air.device import (  # noqa: E402
     SILENCE_APRES_ECHEC_S,
     Connexion,
@@ -92,7 +92,7 @@ class Fenetre(Gtk.ApplicationWindow):
     ) -> None:
         """`travail` est le fil de travail : la fenêtre ne parle à la pédale qu'à travers
         ses méthodes demander_…"""
-        super().__init__(application=application, title="Optima Air")
+        super().__init__(application=application, title=f"Optima Air {__version__}")
         self._travail = travail
         self._magasin = magasin
         self._demander_slot = travail.demander_slot

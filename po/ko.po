@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,7 +78,9 @@ msgstr "백업 이름 “{name}”의 형식이 잘못되었습니다"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
 msgstr "사유 “{reason}”이(가) 백업 {name}의 사유 “{expected}”와(과) 다릅니다"
 
 #: src/optima_air/archives.py
@@ -104,7 +106,8 @@ msgstr "{field}: 날짜가 필요합니다 (받은 값: {type})"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
 msgstr "{field}에는 시간대가 있어야 합니다 (예: datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
@@ -139,8 +142,12 @@ msgstr "IR은 {expected}바이트여야 하지만 {got}바이트입니다"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "슬롯 {slot}번은 이미 {backup}에 백업되었습니다: 백업은 한 번만 기록됩니다. 새 백업을 만드세요."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"슬롯 {slot}번은 이미 {backup}에 백업되었습니다: 백업은 한 번만 기록됩니다. "
+"새 백업을 만드세요."
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -230,7 +237,9 @@ msgstr "지문이 올바르지 않습니다: {file}은(는) 사용되지 않습�
 #: src/optima_air/archives.py
 #, python-brace-format
 msgid "identifier recomputed as {computed}, the record says {recorded}"
-msgstr "식별자가 {computed}(으)로 다시 계산되었지만, 기록에는 {recorded}(으)로 되어 있습니다"
+msgstr ""
+"식별자가 {computed}(으)로 다시 계산되었지만, 기록에는 {recorded}(으)로 되어 "
+"있습니다"
 
 #: src/optima_air/cli.py
 msgid "Active slot"
@@ -251,8 +260,12 @@ msgstr "“{text}”은(는) 슬롯 번호가 아닙니다"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "슬롯 {slot}번에 대한 쓰기가 중단되었습니다: 앞으로 {seconds}초 동안 페달을 그대로 둡니다. 그런 다음 실행하세요: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"슬롯 {slot}번에 대한 쓰기가 중단되었습니다: 앞으로 {seconds}초 동안 페달을 그"
+"대로 둡니다. 그런 다음 실행하세요: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +316,41 @@ msgid "Preamp: off"
 msgstr "프리앰프: 끔"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: “{value}”은(는) 0에서 100 사이의 정수가 아닙니다"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: “{value}”은(는) {choices} 중 하나가 아닙니다"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: “{value}”은(는) on도 off도 아닙니다"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "슬롯 {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "활성 슬롯: {slot} “{name}”"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "이름"
 
@@ -322,20 +370,15 @@ msgstr "로우컷"
 msgid "High cut"
 msgstr "하이컷"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "경고: 페달이 알린 식별자({announced})가 다시 읽은 뒤에도 읽은 데이터({computed})와 일치하지 않습니다. 그래도 백업은 진행됩니다."
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"경고: 페달이 알린 식별자({announced})가 다시 읽은 뒤에도 읽은 데이터"
+"({computed})와 일치하지 않습니다. 그래도 백업은 진행됩니다."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -381,7 +424,8 @@ msgstr[0] "경고: 수신 중 SysEx {count}개가 버려졌습니다."
 #, python-brace-format
 msgid "Warning: {count} input buffer overflow, bytes were lost."
 msgid_plural "Warning: {count} input buffer overflows, bytes were lost."
-msgstr[0] "경고: 입력 버퍼 오버플로가 {count}회 발생하여 바이트가 손실되었습니다."
+msgstr[0] ""
+"경고: 입력 버퍼 오버플로가 {count}회 발생하여 바이트가 손실되었습니다."
 
 #: src/optima_air/cli.py
 msgid "y"
@@ -439,7 +483,8 @@ msgstr "“trials {action}”에는 기능 이름이 필요합니다."
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Name “{name}” refused ({error}). Give one with --name."
-msgstr "이름 “{name}”이(가) 거부되었습니다 ({error}). --name으로 이름을 지정하세요."
+msgstr ""
+"이름 “{name}”이(가) 거부되었습니다 ({error}). --name으로 이름을 지정하세요."
 
 #: src/optima_air/cli.py src/optima_air/gui/dialogues.py
 #, python-brace-format
@@ -483,8 +528,12 @@ msgstr "읽는 중: {done}/{total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "경고: 슬롯 {slot}번에 대해 알려진 식별자가 다시 읽은 뒤에도 읽은 데이터와 일치하지 않습니다. 그래도 백업은 진행됩니다."
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"경고: 슬롯 {slot}번에 대해 알려진 식별자가 다시 읽은 뒤에도 읽은 데이터와 일"
+"치하지 않습니다. 그래도 백업은 진행됩니다."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -516,9 +565,15 @@ msgstr "--name은 슬롯 하나를 복원할 때만 적용됩니다."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "페달을 백업 {backup}의 상태로 되돌릴까요? (슬롯 {count}개) 내용이 다른 슬롯만, 그 내용을 백업한 뒤에 다시 기록됩니다."
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"페달을 백업 {backup}의 상태로 되돌릴까요? (슬롯 {count}개) 내용이 다른 슬롯"
+"만, 그 내용을 백업한 뒤에 다시 기록됩니다."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -543,12 +598,14 @@ msgstr "이미 백업과 동일한 슬롯: {slots}"
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Rewrite slot {slot} “{current}” from the backup {backup} (“{name}”)?"
-msgstr "슬롯 {slot} “{current}”을(를) 백업 {backup}(“{name}”)에서 다시 기록할까요?"
+msgstr ""
+"슬롯 {slot} “{current}”을(를) 백업 {backup}(“{name}”)에서 다시 기록할까요?"
 
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot} restored from {backup}, then read back identical."
-msgstr "슬롯 {slot}번을 {backup}에서 복원하고, 다시 읽어 동일함을 확인했습니다."
+msgstr ""
+"슬롯 {slot}번을 {backup}에서 복원하고, 다시 읽어 동일함을 확인했습니다."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -571,8 +628,12 @@ msgstr "슬롯 {slot}: 이전 내용 그대로입니다. 할 일이 없습니다
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "슬롯 {slot}: 내용이 이전 것도 새 것도 아닙니다. 원래대로 되돌리려면: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"슬롯 {slot}: 내용이 이전 것도 새 것도 아닙니다. 원래대로 되돌리려면: optima-"
+"air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -606,6 +667,36 @@ msgstr "창 열기"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "펌웨어 버전, 프리셋 및 설정"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "상태와 슬롯 23개를 JSON으로 출력"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "페달의 설정 변경 (MANUAL에서만)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "다음 중 하나: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0~100; routing: {routings}; ir, preamp: on 또는 off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "슬롯의 볼륨, 로우컷 또는 하이컷 변경"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0~100"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "슬롯을 활성 슬롯으로 지정 (MANUAL에서만)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -686,8 +777,12 @@ msgstr "시험 기능 등록부"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "슬롯 {slot}번에 대한 쓰기가 완료되지 않은 채 남아 있습니다. 페달을 잠시 그대로 둡니다. 그런 다음 실행하세요: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"슬롯 {slot}번에 대한 쓰기가 완료되지 않은 채 남아 있습니다. 페달을 잠시 그대"
+"로 둡니다. 그런 다음 실행하세요: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -705,8 +800,12 @@ msgstr "바이트 {byte}이(가) 7비트를 벗어났습니다"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "7비트 바이트 {count}개에서 패딩 비트가 {bits}개 남습니다. enc7은 6개를 넘게 만들지 않습니다"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"7비트 바이트 {count}개에서 패딩 비트가 {bits}개 남습니다. enc7은 6개를 넘게 "
+"만들지 않습니다"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -719,8 +818,12 @@ msgstr "블록은 {expected}바이트여야 하지만 {got}바이트입니다"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "블록 합계 {sum}({hex})이(가) 전송되는 14비트(최대 {max})를 넘습니다: 페달에서 본 적이 없으며, 검증될 때까지 거부됩니다"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"블록 합계 {sum}({hex})이(가) 전송되는 14비트(최대 {max})를 넘습니다: 페달에"
+"서 본 적이 없으며, 검증될 때까지 거부됩니다"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -761,13 +864,18 @@ msgstr "28비트 합계에서 바이트 {byte}이(가) 7비트를 벗어났습�
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
 msgstr "쓰기가 중단되었습니다: 앞으로 {seconds}초 동안 페달을 그대로 둡니다."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "“{message}”: 쓰기 메시지는 완전한 슬롯 쓰기(백업, 저널, 다시 읽기)에서만 보낼 수 있습니다."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"“{message}”: 쓰기 메시지는 완전한 슬롯 쓰기(백업, 저널, 다시 읽기)에서만 보"
+"낼 수 있습니다."
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
@@ -775,13 +883,21 @@ msgstr "펌웨어 버전을 아직 읽지 않았습니다: 읽기만 허용됩�
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "알 수 없는 펌웨어 {found} (프로토콜 검증 버전: {verified}): 읽기만 허용됩니다."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"알 수 없는 펌웨어 {found} (프로토콜 검증 버전: {verified}): 읽기만 허용됩니"
+"다."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
-msgstr "“{message}”은(는) 시험 기능(“{function}”)이며, 아직 페달에서 검증되지 않았습니다."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
+msgstr ""
+"“{message}”은(는) 시험 기능(“{function}”)이며, 아직 페달에서 검증되지 않았습"
+"니다."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -809,17 +925,29 @@ msgstr "슬롯 {slot}번을 두 번 읽은 결과가 서로 다릅니다."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
-msgstr "슬롯 {slot}번에 대한 쓰기가 중단되었습니다: 무엇이든 보내기 전에 {seconds}초 더 기다리세요."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
+msgstr ""
+"슬롯 {slot}번에 대한 쓰기가 중단되었습니다: 무엇이든 보내기 전에 {seconds}초 "
+"더 기다리세요."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "슬롯 {slot}번에 대한 쓰기가 중단되었습니다: 해당 슬롯이 복구될 때까지는 그 슬롯만 쓸 수 있습니다."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"슬롯 {slot}번에 대한 쓰기가 중단되었습니다: 해당 슬롯이 복구될 때까지는 그 슬"
+"롯만 쓸 수 있습니다."
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
-msgstr "쓰기가 거부되었습니다: 펌웨어를 읽지 않았거나, 프로토콜이 검증된 펌웨어가 아닙니다."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
+msgstr ""
+"쓰기가 거부되었습니다: 펌웨어를 읽지 않았거나, 프로토콜이 검증된 펌웨어가 아"
+"닙니다."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -848,7 +976,8 @@ msgstr "헤더 및 푸터 확인 응답이 없거나 예기치 않은 것입니�
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
 msgstr[0] "쓰기 후 이름 에코가 한 번이 아니라 {count}번 돌아왔습니다."
 
 #: src/optima_air/device.py
@@ -858,7 +987,8 @@ msgstr "쓰기 후 이름 에코가 전송한 것과 일치하지 않습니다."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
 msgstr[0] "쓰기 후 슬롯 정보가 한 번이 아니라 {count}번 돌아왔습니다."
 
 #: src/optima_air/device.py
@@ -876,8 +1006,12 @@ msgstr "비교 중"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "백업 {backup}의 슬롯 {slot}번은 페달과 다르지만 현재 상태로는 다시 기록할 수 없습니다 ({error}). 아무것도 기록되지 않았습니다."
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"백업 {backup}의 슬롯 {slot}번은 페달과 다르지만 현재 상태로는 다시 기록할 수 "
+"없습니다 ({error}). 아무것도 기록되지 않았습니다."
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -885,8 +1019,10 @@ msgstr "복원 중"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
-msgstr "슬롯 {requested}번을 요청했지만 페달은 슬롯 {announced}번을 알렸습니다."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
+msgstr ""
+"슬롯 {requested}번을 요청했지만 페달은 슬롯 {announced}번을 알렸습니다."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -897,6 +1033,18 @@ msgstr "테이블 {table} 쓰기에 대한 페달의 에코가 없습니다."
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "테이블 {table}의 에코가 전송한 것과 다릅니다."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "프리셋 {preset}이(가) 활성 상태입니다. 전역 설정은 MANUAL에서만 변경할 수 있습니다. 아무것도 전송하지 않았습니다."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "페달이 {name}의 값으로 {requested} 대신 {retained}을(를) 유지했습니다."
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1068,12 +1216,14 @@ msgstr "이 백업은 사용할 수 없습니다: {error}"
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
 msgstr[0] "페달의 슬롯 {count}개를 이 백업의 상태로 되돌릴까요?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
 msgstr "페달의 슬롯 {slot}번을 이 백업(“{name}”)의 상태로 되돌릴까요?"
 
 #: src/optima_air/gui/dialogues.py
@@ -1081,8 +1231,12 @@ msgstr "페달의 슬롯 {slot}번을 이 백업(“{name}”)의 상태로 되�
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}.\n\n백업과 다른 슬롯만 다시 기록되며, 그 직전에 현재 내용이 백업됩니다."
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}.\n"
+"\n"
+"백업과 다른 슬롯만 다시 기록되며, 그 직전에 현재 내용이 백업됩니다."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1183,18 +1337,29 @@ msgstr "WAV로 내보내기"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "복원이 끝났습니다. 다시 기록하고 다시 읽어 동일함을 확인한 슬롯: {rewritten}. 설정만: {settings}. 이미 백업과 동일: {unchanged}."
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"복원이 끝났습니다. 다시 기록하고 다시 읽어 동일함을 확인한 슬롯: "
+"{rewritten}. 설정만: {settings}. 이미 백업과 동일: {unchanged}."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "슬롯 {slot}: 중단된 쓰기 이후에도 이전 내용 그대로입니다. 할 일이 없습니다."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"슬롯 {slot}: 중단된 쓰기 이후에도 이전 내용 그대로입니다. 할 일이 없습니다."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "슬롯 {slot}: 중단된 쓰기 이후, 내용이 이전 것도 새 것도 아닙니다. 복구될 때까지는 이 슬롯만 쓸 수 있습니다."
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"슬롯 {slot}: 중단된 쓰기 이후, 내용이 이전 것도 새 것도 아닙니다. 복구될 때까"
+"지는 이 슬롯만 쓸 수 있습니다."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1203,8 +1368,12 @@ msgstr "슬롯 {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "슬롯 {slot}: “{name}”을(를) 기록하고 다시 읽어 동일함을 확인했습니다. 이전 내용을 {backup}에 백업했습니다"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"슬롯 {slot}: “{name}”을(를) 기록하고 다시 읽어 동일함을 확인했습니다. 이전 내"
+"용을 {backup}에 백업했습니다"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1213,8 +1382,12 @@ msgstr "슬롯 {slot}번에 쓰는 중…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "슬롯 {slot}번에 쓰기 실패: {reason} {seconds}초 동안 페달을 그대로 둔 다음, 슬롯의 상태를 확인합니다."
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"슬롯 {slot}번에 쓰기 실패: {reason} {seconds}초 동안 페달을 그대로 둔 다음, "
+"슬롯의 상태를 확인합니다."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1223,8 +1396,12 @@ msgstr "백업 실패: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "복원이 중지되었습니다: {reason} 이미 처리된 슬롯은 정상이며, 페달의 상태를 다시 읽습니다."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"복원이 중지되었습니다: {reason} 이미 처리된 슬롯은 정상이며, 페달의 상태를 다"
+"시 읽습니다."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1237,7 +1414,8 @@ msgid "Disconnected: {reason}"
 msgstr "연결 해제됨: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
 msgstr "경고: 페달이 알린 식별자가 읽은 데이터와 일치하지 않습니다."
 
 #: src/optima_air/gui/travail.py
@@ -1279,18 +1457,27 @@ msgstr "샘플 레이트 {rate} Hz: 파일을 {target} kHz로 리샘플링했습
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "파일 길이가 {duration} ms입니다: 처음 {count}개 샘플({limit} ms)만 사용합니다."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"파일 길이가 {duration} ms입니다: 처음 {count}개 샘플({limit} ms)만 사용합니"
+"다."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "페달은 처음 {count}개 샘플({limit} ms)만 재생합니다: 이 IR의 나머지는 저장되지만 들리지 않습니다."
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"페달은 처음 {count}개 샘플({limit} ms)만 재생합니다: 이 IR의 나머지는 저장되"
+"지만 들리지 않습니다."
 
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Cannot normalise {file}: no signal between 400 Hz and 3 kHz."
-msgstr "{file}을(를) 정규화할 수 없습니다: 400 Hz~3 kHz 사이에 신호가 없습니다."
+msgstr ""
+"{file}을(를) 정규화할 수 없습니다: 400 Hz~3 kHz 사이에 신호가 없습니다."
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1299,8 +1486,13 @@ msgstr "{file}을(를) 정규화하면 부동 소수점 수의 범위를 초과�
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "정규화 후 IR의 피크가 {peak}입니다 (일반적인 IR은 10 미만): 파일의 400 Hz~3 kHz 사이에 매우 깊은 골이 있어 출력 레벨이 매우 높을 수 있습니다."
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"정규화 후 IR의 피크가 {peak}입니다 (일반적인 IR은 10 미만): 파일의 400 Hz~3 "
+"kHz 사이에 매우 깊은 골이 있어 출력 레벨이 매우 높을 수 있습니다."
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1503,8 +1695,12 @@ msgstr "데이터 블록: IR의 {size}바이트를 넘는 부분에 0이 아닌 
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "식별자 {value}이(가) 0~{max} 범위를 벗어났습니다: 비트 31은 공장 출하 IR용으로 예약되어 있으며, 기능이 아직 열려 있지 않습니다"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"식별자 {value}이(가) 0~{max} 범위를 벗어났습니다: 비트 31은 공장 출하 IR용으"
+"로 예약되어 있으며, 기능이 아직 열려 있지 않습니다"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1666,8 +1862,11 @@ msgstr "예기치 않은 버전 응답: {error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "명령 {command}: 슬롯 정보를 담는 것은 0x5c(정보 읽기)와 0x5b(이름 에코)뿐입니다"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"명령 {command}: 슬롯 정보를 담는 것은 0x5c(정보 읽기)와 0x5b(이름 에코)뿐입니"
+"다"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1812,8 +2011,12 @@ msgstr "읽을 수 없는 시험 등록부: {file} ({error})"
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "시험 등록부가 다른 프로세스에 의해 잠겨 있습니다 ({file}): 다른 명령이 끝난 뒤 다시 시도하세요."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"시험 등록부가 다른 프로세스에 의해 잠겨 있습니다 ({file}): 다른 명령이 끝난 "
+"뒤 다시 시도하세요."
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1822,7 +2025,9 @@ msgstr "{file}을(를) 잠글 수 없습니다: {error}"
 
 #: src/optima_air/transport.py
 msgid "Pedal not found: no “NAI5” sound card. Check the USB cable."
-msgstr "페달을 찾을 수 없습니다: “NAI5” 사운드 카드가 없습니다. USB 케이블을 확인하세요."
+msgstr ""
+"페달을 찾을 수 없습니다: “NAI5” 사운드 카드가 없습니다. USB 케이블을 확인하세"
+"요."
 
 #: src/optima_air/transport.py
 msgid "XDG_RUNTIME_DIR is not set: cannot take the lock."
@@ -1838,12 +2043,15 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "페달이 이미 다른 optima-air 인스턴스에서 사용 중입니다."
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "잠금이 이미 해제되었습니다: 더 이상 포트에 넘길 수 없습니다."
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
-msgstr "이 잠금은 이미 포트에 속해 있습니다: 두 번째 포트에는 넘길 수 없습니다."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
+msgstr ""
+"이 잠금은 이미 포트에 속해 있습니다: 두 번째 포트에는 넘길 수 없습니다."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1871,8 +2079,12 @@ msgstr "포트 {port}이(가) 존재하지 않습니다."
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
-msgstr "{port}에 대한 접근이 거부되었습니다. “audio” 그룹에 속해 있는지 확인하세요 (명령: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
+msgstr ""
+"{port}에 대한 접근이 거부되었습니다. “audio” 그룹에 속해 있는지 확인하세요 "
+"(명령: id)."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1905,8 +2117,12 @@ msgstr "포트 {port}에 쓰기 실패: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "포트 {port}의 드레인이 {count}회 연속으로 중단되었습니다: 메시지는 커널에 넘겨졌지만 전송 완료를 기다릴 수 없었습니다."
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"포트 {port}의 드레인이 {count}회 연속으로 중단되었습니다: 메시지는 커널에 넘"
+"겨졌지만 전송 완료를 기다릴 수 없었습니다."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1924,8 +2140,12 @@ msgstr "포트 {port}에서 읽기 실패: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "포트 {port}이(가) 입력 상태를 보고하지 않습니다 ({error}): 바이트 손실을 감지할 수 없으므로 여기서 중지합니다."
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"포트 {port}이(가) 입력 상태를 보고하지 않습니다 ({error}): 바이트 손실을 감지"
+"할 수 없으므로 여기서 중지합니다."
 
 #: src/optima_air/transport.py
 #, python-brace-format

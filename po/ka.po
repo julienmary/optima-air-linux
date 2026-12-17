@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,7 +78,9 @@ msgstr "სარეზერვო ასლის დაზიანებუ�
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
 msgstr "მიზეზი „{reason}“ განსხვავდება {name} ასლის მიზეზისგან („{expected}“)"
 
 #: src/optima_air/archives.py
@@ -104,8 +106,11 @@ msgstr "{field}: მოსალოდნელი იყო თარიღი,
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
-msgstr "{field}-ს უნდა ჰქონდეს დროის სარტყელი (მაგალითად, datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
+msgstr ""
+"{field}-ს უნდა ჰქონდეს დროის სარტყელი (მაგალითად, "
+"datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -139,8 +144,12 @@ msgstr "IR არის {expected} ბაიტი, მიღებულია 
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "სლოტი {slot} უკვე დაარქივებულია ასლში {backup}: სარეზერვო ასლი იწერება მხოლოდ ერთხელ, შექმენით ახალი ასლი."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"სლოტი {slot} უკვე დაარქივებულია ასლში {backup}: სარეზერვო ასლი იწერება "
+"მხოლოდ ერთხელ, შექმენით ახალი ასლი."
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -230,7 +239,9 @@ msgstr "არასწორი ანაბეჭდი: {file} არ იქ�
 #: src/optima_air/archives.py
 #, python-brace-format
 msgid "identifier recomputed as {computed}, the record says {recorded}"
-msgstr "იდენტიფიკატორი ხელახლა გამოითვალა როგორც {computed}, ჩანაწერში წერია {recorded}"
+msgstr ""
+"იდენტიფიკატორი ხელახლა გამოითვალა როგორც {computed}, ჩანაწერში წერია "
+"{recorded}"
 
 #: src/optima_air/cli.py
 msgid "Active slot"
@@ -251,8 +262,12 @@ msgstr "„{text}“ არ არის სლოტის ნომერი"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "სლოტში {slot} ჩაწერა შეწყდა: პედალს კიდევ {seconds} წმ არ შეეხებიან. შემდეგ გაუშვით: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"სლოტში {slot} ჩაწერა შეწყდა: პედალს კიდევ {seconds} წმ არ შეეხებიან. შემდეგ "
+"გაუშვით: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +318,41 @@ msgid "Preamp: off"
 msgstr "პრეამპი: გამორთულია"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: „{value}“ არ არის მთელი რიცხვი 0-დან 100-მდე"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: „{value}“ არ არის ერთ-ერთი შემდეგიდან: {choices}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: „{value}“ არც on არის და არც off"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "სლოტი {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "აქტიური სლოტი: {slot} „{name}“"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "სახელი"
 
@@ -322,20 +372,16 @@ msgstr "დაბალი ჭრა"
 msgid "High cut"
 msgstr "მაღალი ჭრა"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "გაფრთხილება: პედლის მიერ გამოცხადებული იდენტიფიკატორი ({announced}) არ ემთხვევა წაკითხულ მონაცემებს ({computed}), ხელახლა წაკითხვის შემდეგაც. სარეზერვო ასლი მაინც იქმნება."
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"გაფრთხილება: პედლის მიერ გამოცხადებული იდენტიფიკატორი ({announced}) არ "
+"ემთხვევა წაკითხულ მონაცემებს ({computed}), ხელახლა წაკითხვის შემდეგაც. "
+"სარეზერვო ასლი მაინც იქმნება."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -381,7 +427,8 @@ msgstr[0] "გაფრთხილება: მიღებისას და
 #, python-brace-format
 msgid "Warning: {count} input buffer overflow, bytes were lost."
 msgid_plural "Warning: {count} input buffer overflows, bytes were lost."
-msgstr[0] "გაფრთხილება: შეყვანის ბუფერი {count}-ჯერ გადაივსო, ბაიტები დაიკარგა."
+msgstr[0] ""
+"გაფრთხილება: შეყვანის ბუფერი {count}-ჯერ გადაივსო, ბაიტები დაიკარგა."
 
 #: src/optima_air/cli.py
 msgid "y"
@@ -411,7 +458,8 @@ msgstr "გაუქმდა: არაფერი გაგზავნილ
 
 #: src/optima_air/cli.py
 msgid "Announcement already sent by the connection sequence: not sent twice."
-msgstr "შეტყობინება უკვე გაიგზავნა დაკავშირების თანმიმდევრობით: ორჯერ არ იგზავნება."
+msgstr ""
+"შეტყობინება უკვე გაიგზავნა დაკავშირების თანმიმდევრობით: ორჯერ არ იგზავნება."
 
 #: src/optima_air/cli.py
 msgid "Announcement sent: answer received"
@@ -483,8 +531,12 @@ msgstr "კითხვა: {done} / {total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "გაფრთხილება: სლოტისთვის {slot} გამოცხადებული იდენტიფიკატორი არ ემთხვევა წაკითხულ მონაცემებს, ხელახლა წაკითხვის შემდეგაც. მაინც დაარქივებულია."
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"გაფრთხილება: სლოტისთვის {slot} გამოცხადებული იდენტიფიკატორი არ ემთხვევა "
+"წაკითხულ მონაცემებს, ხელახლა წაკითხვის შემდეგაც. მაინც დაარქივებულია."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -516,9 +568,15 @@ msgstr "--name მხოლოდ ერთი სლოტის აღდგ�
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "დაუბრუნდეს პედალი ასლის {backup} მდგომარეობას ({count} სლოტი)? ხელახლა ჩაიწერება მხოლოდ განსხვავებული სლოტები, მათი შიგთავსის დაარქივების შემდეგ."
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"დაუბრუნდეს პედალი ასლის {backup} მდგომარეობას ({count} სლოტი)? ხელახლა "
+"ჩაიწერება მხოლოდ განსხვავებული სლოტები, მათი შიგთავსის დაარქივების შემდეგ."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -548,7 +606,8 @@ msgstr "ხელახლა ჩაიწეროს სლოტი {slot} �
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot} restored from {backup}, then read back identical."
-msgstr "სლოტი {slot} აღდგა ასლიდან {backup}, შემდეგ წაკითხვისას იდენტური აღმოჩნდა."
+msgstr ""
+"სლოტი {slot} აღდგა ასლიდან {backup}, შემდეგ წაკითხვისას იდენტური აღმოჩნდა."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -562,7 +621,8 @@ msgstr "შეწყვეტილი ჩაწერა არ არის."
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
 msgid "Slot {slot}: the interrupted write had completed. Nothing to do."
-msgstr "სლოტი {slot}: შეწყვეტილი ჩაწერა დასრულებული იყო. გასაკეთებელი არაფერია."
+msgstr ""
+"სლოტი {slot}: შეწყვეტილი ჩაწერა დასრულებული იყო. გასაკეთებელი არაფერია."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -571,8 +631,12 @@ msgstr "სლოტი {slot}: ის კვლავ ინახავს წ
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "სლოტი {slot}: მისი შიგთავსი არც ძველია, არც ახალი. პირვანდელი სახით დასაბრუნებლად: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"სლოტი {slot}: მისი შიგთავსი არც ძველია, არც ახალი. პირვანდელი სახით "
+"დასაბრუნებლად: optima-air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -606,6 +670,36 @@ msgstr "ფანჯრის გახსნა"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "ფირმვეარის ვერსია, პრესეტი და პარამეტრები"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "მდგომარეობისა და 23 სლოტის დაბეჭდვა JSON-ის სახით"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "პედლის პარამეტრის შეცვლა (მხოლოდ MANUAL-ში)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "ერთ-ერთი: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0-დან 100-მდე; routing: {routings}; ir, preamp: on ან off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "სლოტის ხმის დონის, დაბალი ჭრის ან მაღალი ჭრის შეცვლა"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0-დან 100-მდე"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "სლოტის გააქტიურება (მხოლოდ MANUAL-ში)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -686,8 +780,12 @@ msgstr "საცდელი ფუნქციების რეესტრ�
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "სლოტში {slot} ჩაწერა დაუსრულებელი დარჩა. პედალს გარკვეული დრო არ შეეხებიან; შემდეგ გაუშვით: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"სლოტში {slot} ჩაწერა დაუსრულებელი დარჩა. პედალს გარკვეული დრო არ შეეხებიან; "
+"შემდეგ გაუშვით: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -705,8 +803,12 @@ msgstr "ბაიტი {byte} გასულია 7 ბიტიდან"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "{count} 7-ბიტიანი ბაიტი ტოვებს {bits} შემავსებელ ბიტს, enc7 არასოდეს აწარმოებს 6-ზე მეტს"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"{count} 7-ბიტიანი ბაიტი ტოვებს {bits} შემავსებელ ბიტს, enc7 არასოდეს "
+"აწარმოებს 6-ზე მეტს"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -719,8 +821,12 @@ msgstr "ბლოკი არის {expected} ბაიტი, მიღებ
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "ბლოკის ჯამი {sum} ({hex}) აჭარბებს გადაცემულ 14 ბიტს (მაქს {max}): პედალზე არასოდეს ნანახა, დადასტურებამდე უარყოფილია"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"ბლოკის ჯამი {sum} ({hex}) აჭარბებს გადაცემულ 14 ბიტს (მაქს {max}): პედალზე "
+"არასოდეს ნანახა, დადასტურებამდე უარყოფილია"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -761,13 +867,18 @@ msgstr "ბაიტი {byte} გასულია 7 ბიტიდან 28-
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
 msgstr "ჩაწერა შეწყდა: პედალს კიდევ {seconds} წმ არ შეეხებიან."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "„{message}“: ჩაწერის შეტყობინების გაგზავნა მხოლოდ სლოტის სრულ ჩაწერას შეუძლია (ასლი, ჟურნალი, უკუკითხვა)."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"„{message}“: ჩაწერის შეტყობინების გაგზავნა მხოლოდ სლოტის სრულ ჩაწერას "
+"შეუძლია (ასლი, ჟურნალი, უკუკითხვა)."
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
@@ -775,13 +886,20 @@ msgstr "ფირმვეარის ვერსია ჯერ არ წ�
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "უცნობი ფირმვეარი {found} (პროტოკოლი დადასტურებულია {verified}-ზე): დაშვებულია მხოლოდ წაკითხვა."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"უცნობი ფირმვეარი {found} (პროტოკოლი დადასტურებულია {verified}-ზე): "
+"დაშვებულია მხოლოდ წაკითხვა."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
-msgstr "„{message}“ საცდელი ფუნქციაა („{function}“), პედალზე ჯერ არ დადასტურებულა."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
+msgstr ""
+"„{message}“ საცდელი ფუნქციაა („{function}“), პედალზე ჯერ არ დადასტურებულა."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -809,17 +927,28 @@ msgstr "სლოტის {slot} ორი წაკითხვა სხვ�
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
-msgstr "სლოტში {slot} ჩაწერა შეწყდა: რამის გაგზავნამდე დაელოდეთ კიდევ {seconds} წმ."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
+msgstr ""
+"სლოტში {slot} ჩაწერა შეწყდა: რამის გაგზავნამდე დაელოდეთ კიდევ {seconds} წმ."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "სლოტში {slot} ჩაწერა შეწყდა: სანამ ეს სლოტი არ გასწორდება, მხოლოდ მისი ჩაწერაა შესაძლებელი."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"სლოტში {slot} ჩაწერა შეწყდა: სანამ ეს სლოტი არ გასწორდება, მხოლოდ მისი "
+"ჩაწერაა შესაძლებელი."
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
-msgstr "ჩაწერა უარყოფილია: ფირმვეარი არ წაკითხულა ან ის არ არის ვერსია, რომელზეც პროტოკოლი დადასტურდა."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
+msgstr ""
+"ჩაწერა უარყოფილია: ფირმვეარი არ წაკითხულა ან ის არ არის ვერსია, რომელზეც "
+"პროტოკოლი დადასტურდა."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -848,7 +977,8 @@ msgstr "სათაურისა და ბოლოსართის და
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
 msgstr[0] "ჩაწერის შემდეგ სახელის ექო მოვიდა {count}-ჯერ ერთის ნაცვლად."
 
 #: src/optima_air/device.py
@@ -858,7 +988,8 @@ msgstr "ჩაწერის შემდეგ სახელის ექო
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
 msgstr[0] "ჩაწერის შემდეგ სლოტის ინფორმაცია მოვიდა {count}-ჯერ ერთის ნაცვლად."
 
 #: src/optima_air/device.py
@@ -876,8 +1007,12 @@ msgstr "შედარება"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "ასლის {backup} სლოტი {slot} განსხვავდება პედალისგან, მაგრამ ვერ ჩაიწერება ისე, როგორც არის ({error}). არაფერი ჩაწერილა."
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"ასლის {backup} სლოტი {slot} განსხვავდება პედალისგან, მაგრამ ვერ ჩაიწერება "
+"ისე, როგორც არის ({error}). არაფერი ჩაწერილა."
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -885,7 +1020,8 @@ msgstr "აღდგენა"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
 msgstr "პედალი აცხადებს სლოტს {announced}, მოთხოვნილი იყო სლოტი {requested}."
 
 #: src/optima_air/device.py
@@ -897,6 +1033,18 @@ msgstr "პედალმა არ გამოსცა ექო ცხრ�
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "ცხრილის {table} ექო განსხვავდება გაგზავნილისგან."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "პრესეტი {preset} აქტიურია: გლობალური პარამეტრები მხოლოდ MANUAL-ში იცვლება. არაფერი გაიგზავნა."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "პედალმა {name} პარამეტრისთვის დატოვა {retained} {requested}-ის ნაცვლად."
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1068,12 +1216,14 @@ msgstr "ეს სარეზერვო ასლი გამოუსად
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
 msgstr[0] "დაუბრუნდეს პედლის {count} სლოტი ამ ასლის მდგომარეობას?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
 msgstr "დაუბრუნდეს პედლის სლოტი {slot} ამ ასლის („{name}“) მდგომარეობას?"
 
 #: src/optima_air/gui/dialogues.py
@@ -1081,8 +1231,13 @@ msgstr "დაუბრუნდეს პედლის სლოტი {slot}
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}.\n\nხელახლა ჩაიწერება მხოლოდ ასლისგან განსხვავებული სლოტი და მისი მიმდინარე შიგთავსი ზუსტად მანამდე დაარქივდება."
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}.\n"
+"\n"
+"ხელახლა ჩაიწერება მხოლოდ ასლისგან განსხვავებული სლოტი და მისი მიმდინარე "
+"შიგთავსი ზუსტად მანამდე დაარქივდება."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1183,18 +1338,31 @@ msgstr "ექსპორტი WAV-ად"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "აღდგენა დასრულდა. ხელახლა ჩაწერილი და წაკითხვისას იდენტური სლოტები: {rewritten}. მხოლოდ პარამეტრები: {settings}. უკვე იდენტური ასლისა: {unchanged}."
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"აღდგენა დასრულდა. ხელახლა ჩაწერილი და წაკითხვისას იდენტური სლოტები: "
+"{rewritten}. მხოლოდ პარამეტრები: {settings}. უკვე იდენტური ასლისა: "
+"{unchanged}."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "სლოტი {slot}: შეწყვეტილი ჩაწერის შემდეგ ის კვლავ ინახავს წინა შიგთავსს. გასაკეთებელი არაფერია."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"სლოტი {slot}: შეწყვეტილი ჩაწერის შემდეგ ის კვლავ ინახავს წინა შიგთავსს. "
+"გასაკეთებელი არაფერია."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "სლოტი {slot}: შეწყვეტილი ჩაწერის შემდეგ მისი შიგთავსი არც ძველია, არც ახალი. სანამ არ გასწორდება, მხოლოდ ის სლოტია ჩასაწერად შესაძლებელი."
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"სლოტი {slot}: შეწყვეტილი ჩაწერის შემდეგ მისი შიგთავსი არც ძველია, არც ახალი. "
+"სანამ არ გასწორდება, მხოლოდ ის სლოტია ჩასაწერად შესაძლებელი."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1203,8 +1371,12 @@ msgstr "სლოტი {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "სლოტი {slot}: „{name}“ ჩაიწერა და ხელახლა წაკითხვისას იდენტურია. წინა შიგთავსი დაარქივებულია ასლში {backup}"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"სლოტი {slot}: „{name}“ ჩაიწერა და ხელახლა წაკითხვისას იდენტურია. წინა "
+"შიგთავსი დაარქივებულია ასლში {backup}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1213,8 +1385,12 @@ msgstr "სლოტში {slot} ჩაწერა…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "სლოტში {slot} ჩაწერა ვერ მოხერხდა: {reason} პედალს {seconds} წმ არ შეეხებიან, შემდეგ სლოტის მდგომარეობა შემოწმდება."
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"სლოტში {slot} ჩაწერა ვერ მოხერხდა: {reason} პედალს {seconds} წმ არ "
+"შეეხებიან, შემდეგ სლოტის მდგომარეობა შემოწმდება."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1223,8 +1399,12 @@ msgstr "დაარქივება ვერ მოხერხდა: {reas
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "აღდგენა შეწყდა: {reason} უკვე დამუშავებული სლოტები წესრიგშია; პედლის მდგომარეობა ხელახლა წაიკითხება."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"აღდგენა შეწყდა: {reason} უკვე დამუშავებული სლოტები წესრიგშია; პედლის "
+"მდგომარეობა ხელახლა წაიკითხება."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1237,8 +1417,11 @@ msgid "Disconnected: {reason}"
 msgstr "გათიშულია: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
-msgstr "გაფრთხილება: პედლის მიერ გამოცხადებული იდენტიფიკატორი არ ემთხვევა წაკითხულ მონაცემებს."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
+msgstr ""
+"გაფრთხილება: პედლის მიერ გამოცხადებული იდენტიფიკატორი არ ემთხვევა წაკითხულ "
+"მონაცემებს."
 
 #: src/optima_air/gui/travail.py
 msgid "Stop requested."
@@ -1275,22 +1458,33 @@ msgstr "ფაილი შეიცავს არაზღვრულ სე
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Sample rate of {rate} Hz: the file was resampled to {target} kHz."
-msgstr "სემპლირების სიხშირე {rate} Hz: ფაილი ხელახლა დისკრეტიზდა {target} kHz-ზე."
+msgstr ""
+"სემპლირების სიხშირე {rate} Hz: ფაილი ხელახლა დისკრეტიზდა {target} kHz-ზე."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "ფაილი გრძელდება {duration} ms: ინახება მხოლოდ პირველი {count} სემპლი ({limit} ms)."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"ფაილი გრძელდება {duration} ms: ინახება მხოლოდ პირველი {count} სემპლი "
+"({limit} ms)."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "პედალი უკრავს მხოლოდ პირველ {count} სემპლს ({limit} ms): ამ IR-ის დანარჩენი შეინახება, მაგრამ არ ისმება."
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"პედალი უკრავს მხოლოდ პირველ {count} სემპლს ({limit} ms): ამ IR-ის დანარჩენი "
+"შეინახება, მაგრამ არ ისმება."
 
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Cannot normalise {file}: no signal between 400 Hz and 3 kHz."
-msgstr "{file}-ის ნორმალიზება შეუძლებელია: 400 Hz-სა და 3 kHz-ს შორის სიგნალი არ არის."
+msgstr ""
+"{file}-ის ნორმალიზება შეუძლებელია: 400 Hz-სა და 3 kHz-ს შორის სიგნალი არ "
+"არის."
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1299,8 +1493,14 @@ msgstr "{file}-ის ნორმალიზება სცდება მ�
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "ნორმალიზების შემდეგ IR-ის პიკია {peak} (ჩვეულებრივი IR-ები 10-ზე დაბლა რჩება): ფაილს აქვს ძალიან ღრმა ჩავარდნა 400 Hz-სა და 3 kHz-ს შორის და გამოსავლის დონე შეიძლება ძალიან მაღალი იყოს."
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"ნორმალიზების შემდეგ IR-ის პიკია {peak} (ჩვეულებრივი IR-ები 10-ზე დაბლა "
+"რჩება): ფაილს აქვს ძალიან ღრმა ჩავარდნა 400 Hz-სა და 3 kHz-ს შორის და "
+"გამოსავლის დონე შეიძლება ძალიან მაღალი იყოს."
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1457,7 +1657,8 @@ msgstr "სლოტის არასწორი სახელი"
 
 #: src/optima_air/messages_emission.py
 msgid "identifier with bit 31 set (factory IR): function not yet open"
-msgstr "იდენტიფიკატორი დაყენებული 31-ე ბიტით (ქარხნული IR): ფუნქცია ჯერ არ არის ღია"
+msgstr ""
+"იდენტიფიკატორი დაყენებული 31-ე ბიტით (ქარხნული IR): ფუნქცია ჯერ არ არის ღია"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header: slot out of range"
@@ -1503,8 +1704,12 @@ msgstr "მონაცემთა ბლოკი: არანულოვა
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "იდენტიფიკატორი {value} გასულია 0..{max} დიაპაზონიდან: ბიტი 31 დაცულია ქარხნული IR-ებისთვის, ფუნქცია ჯერ არ არის ღია"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"იდენტიფიკატორი {value} გასულია 0..{max} დიაპაზონიდან: ბიტი 31 დაცულია "
+"ქარხნული IR-ებისთვის, ფუნქცია ჯერ არ არის ღია"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1561,7 +1766,8 @@ msgstr "უცნობი პარამეტრი „{name}“"
 
 #: src/optima_air/messages_emission.py
 msgid "setting “{name}”: value {value!r} out of 0..{max}"
-msgstr "პარამეტრი „{name}“: მნიშვნელობა {value!r} გასულია 0..{max} დიაპაზონიდან"
+msgstr ""
+"პარამეტრი „{name}“: მნიშვნელობა {value!r} გასულია 0..{max} დიაპაზონიდან"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1666,8 +1872,11 @@ msgstr "ვერსიის მოულოდნელი პასუხი:
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "ბრძანება {command}: სლოტის ინფორმაციას ატარებს მხოლოდ 0x5c (ინფორმაციის წაკითხვა) და 0x5b (სახელის ექო)"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"ბრძანება {command}: სლოტის ინფორმაციას ატარებს მხოლოდ 0x5c (ინფორმაციის "
+"წაკითხვა) და 0x5b (სახელის ექო)"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1812,8 +2021,12 @@ msgstr "წაუკითხავი საცდელი რეესტრ�
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "საცდელი რეესტრი დაბლოკილია სხვა პროცესის მიერ ({file}): სცადეთ ხელახლა, როცა მეორე ბრძანება დასრულდება."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"საცდელი რეესტრი დაბლოკილია სხვა პროცესის მიერ ({file}): სცადეთ ხელახლა, როცა "
+"მეორე ბრძანება დასრულდება."
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1838,11 +2051,13 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "პედალს უკვე იყენებს optima-air-ის სხვა ეგზემპლარი."
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "საკეტი უკვე გათავისუფლებულია: მისი პორტისთვის გადაცემა აღარ შეიძლება."
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
 msgstr "ეს საკეტი უკვე ეკუთვნის პორტს: მეორე პორტისთვის გადაცემა შეუძლებელია."
 
 #: src/optima_air/transport.py
@@ -1871,8 +2086,12 @@ msgstr "პორტი {port} არ არსებობს."
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
-msgstr "წვდომა {port}-ზე უარყოფილია. შეამოწმეთ, რომ ხართ „audio“ ჯგუფში (ბრძანება: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
+msgstr ""
+"წვდომა {port}-ზე უარყოფილია. შეამოწმეთ, რომ ხართ „audio“ ჯგუფში (ბრძანება: "
+"id)."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1905,8 +2124,12 @@ msgstr "პორტში {port} ჩაწერა ვერ მოხერ�
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "პორტის {port} დაცლა თანმიმდევრულად {count}-ჯერ შეწყდა: შეტყობინება გადაეცა ბირთვს, მაგრამ მისი გაგზავნის მოლოდინი ვერ მოხერხდა."
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"პორტის {port} დაცლა თანმიმდევრულად {count}-ჯერ შეწყდა: შეტყობინება გადაეცა "
+"ბირთვს, მაგრამ მისი გაგზავნის მოლოდინი ვერ მოხერხდა."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1924,8 +2147,12 @@ msgstr "პორტიდან {port} წაკითხვა ვერ მ�
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "პორტი {port} არ აცხადებს შესასვლელის მდგომარეობას ({error}): ბაიტების დაკარგვის აღმოჩენა შეუძლებელია, აქ ჩერდება."
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"პორტი {port} არ აცხადებს შესასვლელის მდგომარეობას ({error}): ბაიტების "
+"დაკარგვის აღმოჩენა შეუძლებელია, აქ ჩერდება."
 
 #: src/optima_air/transport.py
 #, python-brace-format

@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,7 +78,9 @@ msgstr "vigane varukoopia nimi “{name}”"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
 msgstr "põhjus “{reason}” erineb varukoopia {name} põhjusest “{expected}”"
 
 #: src/optima_air/archives.py
@@ -104,8 +106,10 @@ msgstr "{field}: oodati kuupäeva, saadi {type}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
-msgstr "{field} peab sisaldama ajavööndit (näiteks datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
+msgstr ""
+"{field} peab sisaldama ajavööndit (näiteks datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -139,8 +143,12 @@ msgstr "IR on {expected} baiti, saadi {got}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "pesa {slot} on juba varundatud kausta {backup}: varukoopia kirjutatakse ainult üks kord, tehke uus varukoopia."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"pesa {slot} on juba varundatud kausta {backup}: varukoopia kirjutatakse "
+"ainult üks kord, tehke uus varukoopia."
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -251,8 +259,12 @@ msgstr "“{text}” ei ole pesa number"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "Pesa {slot} kirjutamine katkestati: pedaali ei puututa veel {seconds} s. Seejärel käivitage: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"Pesa {slot} kirjutamine katkestati: pedaali ei puututa veel {seconds} s. "
+"Seejärel käivitage: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +315,41 @@ msgid "Preamp: off"
 msgstr "Eelvõimendi: väljas"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: “{value}” ei ole täisarv vahemikus 0 kuni 100"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: “{value}” ei ole ükski järgmistest: {choices}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: “{value}” ei ole on ega off"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "Pesa {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "Aktiivne pesa: {slot} “{name}”"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "Nimi"
 
@@ -322,20 +369,16 @@ msgstr "Madalalõige"
 msgid "High cut"
 msgstr "Kõrgalõige"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "Hoiatus: pedaali teatatud tunnus ({announced}) ei vasta loetud andmetele ({computed}), isegi pärast uuesti lugemist. Varukoopia tehakse sellegipoolest."
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"Hoiatus: pedaali teatatud tunnus ({announced}) ei vasta loetud andmetele "
+"({computed}), isegi pärast uuesti lugemist. Varukoopia tehakse "
+"sellegipoolest."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -485,8 +528,12 @@ msgstr "Lugemine: {done} / {total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "Hoiatus: pesa {slot} jaoks teatatud tunnus ei vasta loetud andmetele, isegi pärast uuesti lugemist. See varundatakse sellegipoolest."
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"Hoiatus: pesa {slot} jaoks teatatud tunnus ei vasta loetud andmetele, isegi "
+"pärast uuesti lugemist. See varundatakse sellegipoolest."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -519,10 +566,18 @@ msgstr "--name kehtib ainult ühe pesa taastamisel."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "Kas viia pedaal tagasi varukoopia {backup} olekusse ({count} pesa)? Uuesti kirjutatakse ainult erinevad pesad ja nende sisu varundatakse enne."
-msgstr[1] "Kas viia pedaal tagasi varukoopia {backup} olekusse ({count} pesa)? Uuesti kirjutatakse ainult erinevad pesad ja nende sisu varundatakse enne."
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"Kas viia pedaal tagasi varukoopia {backup} olekusse ({count} pesa)? Uuesti "
+"kirjutatakse ainult erinevad pesad ja nende sisu varundatakse enne."
+msgstr[1] ""
+"Kas viia pedaal tagasi varukoopia {backup} olekusse ({count} pesa)? Uuesti "
+"kirjutatakse ainult erinevad pesad ja nende sisu varundatakse enne."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -547,12 +602,15 @@ msgstr "Pesad, mis olid varukoopiaga juba identsed: {slots}"
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Rewrite slot {slot} “{current}” from the backup {backup} (“{name}”)?"
-msgstr "Kas kirjutada pesa {slot} “{current}” varukoopiast {backup} uuesti (“{name}”)?"
+msgstr ""
+"Kas kirjutada pesa {slot} “{current}” varukoopiast {backup} uuesti "
+"(“{name}”)?"
 
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot} restored from {backup}, then read back identical."
-msgstr "Pesa {slot} taastatud varukoopiast {backup} ja identsena tagasi loetud."
+msgstr ""
+"Pesa {slot} taastatud varukoopiast {backup} ja identsena tagasi loetud."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -566,7 +624,8 @@ msgstr "Katkestatud kirjutamist pole."
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
 msgid "Slot {slot}: the interrupted write had completed. Nothing to do."
-msgstr "Pesa {slot}: katkestatud kirjutamine oli lõpule jõudnud. Pole midagi teha."
+msgstr ""
+"Pesa {slot}: katkestatud kirjutamine oli lõpule jõudnud. Pole midagi teha."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -575,8 +634,12 @@ msgstr "Pesa {slot}: selles on endiselt sama, mis enne. Pole midagi teha."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "Pesa {slot}: selle sisu ei ole ei vana ega uus. Algseisu taastamiseks: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"Pesa {slot}: selle sisu ei ole ei vana ega uus. Algseisu taastamiseks: "
+"optima-air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -610,6 +673,36 @@ msgstr "ava aken"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "püsivara versioon, eelseadistus ja seaded"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "prindi olek ja 23 pesa JSON-vormingus"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "muuda pedaali seadet (ainult režiimis MANUAL)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "üks järgmistest: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0 kuni 100; routing: {routings}; ir, preamp: on või off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "muuda pesa helitugevust, madalalõiget või kõrgalõiget"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0 kuni 100"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "tee pesa aktiivseks (ainult režiimis MANUAL)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -690,8 +783,12 @@ msgstr "katsefunktsioonide register"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "Pesa {slot} kirjutamine jäi pooleli. Pedaali ei puututa mõnda aega; seejärel käivitage: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"Pesa {slot} kirjutamine jäi pooleli. Pedaali ei puututa mõnda aega; seejärel "
+"käivitage: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -709,8 +806,11 @@ msgstr "bait {byte} ületab 7 bitti"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "{count} 7-bitist baiti jätab {bits} täitebitti, enc7 ei tekita kunagi üle 6"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"{count} 7-bitist baiti jätab {bits} täitebitti, enc7 ei tekita kunagi üle 6"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -723,8 +823,12 @@ msgstr "plokk on {expected} baiti, saadi {got}"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "ploki summa {sum} ({hex}) ületab 14 edastatud bitti (max {max}): pedaalil pole seda kunagi nähtud, tagasi lükatud kuni kontrollimiseni"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"ploki summa {sum} ({hex}) ületab 14 edastatud bitti (max {max}): pedaalil "
+"pole seda kunagi nähtud, tagasi lükatud kuni kontrollimiseni"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -765,13 +869,18 @@ msgstr "bait {byte} ületab 28-bitises summas 7 bitti"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
 msgstr "Kirjutamine katkestati: pedaali ei puututa veel {seconds} s."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "“{message}”: kirjutamissõnumi võib saata ainult täielik pesa kirjutamine (varukoopia, logi, tagasilugemine)."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"“{message}”: kirjutamissõnumi võib saata ainult täielik pesa kirjutamine "
+"(varukoopia, logi, tagasilugemine)."
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
@@ -779,13 +888,21 @@ msgstr "Püsivara versiooni pole veel loetud: lubatud on ainult lugemine."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "Tundmatu püsivara {found} (protokoll kontrollitud versioonil {verified}): lubatud on ainult lugemine."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"Tundmatu püsivara {found} (protokoll kontrollitud versioonil {verified}): "
+"lubatud on ainult lugemine."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
-msgstr "“{message}” on katsefunktsioon (“{function}”), mida pole pedaalil veel kinnitatud."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
+msgstr ""
+"“{message}” on katsefunktsioon (“{function}”), mida pole pedaalil veel "
+"kinnitatud."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -813,17 +930,29 @@ msgstr "Pesa {slot} kaks lugemist annavad erinevad andmed."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
-msgstr "Pesa {slot} kirjutamine katkestati: oodake veel {seconds} s enne millegi saatmist."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
+msgstr ""
+"Pesa {slot} kirjutamine katkestati: oodake veel {seconds} s enne millegi "
+"saatmist."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "Pesa {slot} kirjutamine katkestati: kuni see pesa on korda tehtud, on see ainus, millesse saab kirjutada."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"Pesa {slot} kirjutamine katkestati: kuni see pesa on korda tehtud, on see "
+"ainus, millesse saab kirjutada."
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
-msgstr "Kirjutamine lükati tagasi: püsivara pole loetud või see ei ole see, millel protokoll kontrolliti."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
+msgstr ""
+"Kirjutamine lükati tagasi: püsivara pole loetud või see ei ole see, millel "
+"protokoll kontrolliti."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -853,7 +982,8 @@ msgstr "Päise ja jaluse kinnitused puuduvad või on ootamatud."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
 msgstr[0] "Pärast kirjutamist tuli nime kaja {count} kord, mitte ühe korra."
 msgstr[1] "Pärast kirjutamist tuli nime kaja {count} korda, mitte ühe korra."
 
@@ -864,7 +994,8 @@ msgstr "Pärast kirjutamist ei vasta nime kaja saadetule."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
 msgstr[0] "Pärast kirjutamist tuli pesa teave {count} kord, mitte ühe korra."
 msgstr[1] "Pärast kirjutamist tuli pesa teave {count} korda, mitte ühe korra."
 
@@ -883,8 +1014,12 @@ msgstr "Võrdlemine"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "Varukoopia {backup} pesa {slot} erineb pedaalil olevast, kuid seda ei saa sellisena uuesti kirjutada ({error}). Midagi ei kirjutatud."
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"Varukoopia {backup} pesa {slot} erineb pedaalil olevast, kuid seda ei saa "
+"sellisena uuesti kirjutada ({error}). Midagi ei kirjutatud."
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -892,7 +1027,8 @@ msgstr "Taastamine"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
 msgstr "Pedaal teatab pesa {announced} pärast pesa {requested} taotlemist."
 
 #: src/optima_air/device.py
@@ -904,6 +1040,18 @@ msgstr "Pedaal ei kaja tabeli {table} kirjutamist."
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "Tabeli {table} kaja erineb saadetust."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "Eelseadistus {preset} on aktiivne: üldseadeid saab muuta ainult režiimis MANUAL. Midagi ei saadetud."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "Pedaal jättis seadele {name} väärtuse {retained} soovitud väärtuse {requested} asemel."
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1076,22 +1224,30 @@ msgstr "Seda varukoopiat ei saa kasutada: {error}"
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
 msgstr[0] "Kas viia pedaali {count} pesa tagasi selle varukoopia olekusse?"
 msgstr[1] "Kas viia pedaali {count} pesa tagasi selle varukoopia olekusse?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
-msgstr "Kas viia pedaali pesa {slot} tagasi selle varukoopia olekusse (“{name}”)?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgstr ""
+"Kas viia pedaali pesa {slot} tagasi selle varukoopia olekusse (“{name}”)?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}.\n\nUuesti kirjutatakse ainult varukoopiast erinev pesa ja selle praegune sisu varundatakse vahetult enne."
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}.\n"
+"\n"
+"Uuesti kirjutatakse ainult varukoopiast erinev pesa ja selle praegune sisu "
+"varundatakse vahetult enne."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1192,18 +1348,31 @@ msgstr "Ekspordi WAV-failina"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "Taastamine lõpetatud. Uuesti kirjutatud ja identsena tagasi loetud pesad: {rewritten}. Ainult seaded: {settings}. Varukoopiaga juba identsed: {unchanged}."
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"Taastamine lõpetatud. Uuesti kirjutatud ja identsena tagasi loetud pesad: "
+"{rewritten}. Ainult seaded: {settings}. Varukoopiaga juba identsed: "
+"{unchanged}."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "Pesa {slot}: pärast katkestatud kirjutamist on selles endiselt sama, mis enne. Pole midagi teha."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"Pesa {slot}: pärast katkestatud kirjutamist on selles endiselt sama, mis "
+"enne. Pole midagi teha."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "Pesa {slot}: pärast katkestatud kirjutamist ei ole selles ei vana ega uut sisu. Kuni see on korda tehtud, on see ainus pesa, millesse saab kirjutada."
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"Pesa {slot}: pärast katkestatud kirjutamist ei ole selles ei vana ega uut "
+"sisu. Kuni see on korda tehtud, on see ainus pesa, millesse saab kirjutada."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1212,8 +1381,12 @@ msgstr "Pesa {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "Pesa {slot}: “{name}” kirjutatud ja identsena tagasi loetud. Eelmine sisu varundati kausta {backup}"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"Pesa {slot}: “{name}” kirjutatud ja identsena tagasi loetud. Eelmine sisu "
+"varundati kausta {backup}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1222,8 +1395,12 @@ msgstr "Pesa {slot} kirjutamine…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "Pesa {slot} kirjutamine ebaõnnestus: {reason} Pedaali ei puututa {seconds} s, seejärel kontrollitakse pesa olekut."
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"Pesa {slot} kirjutamine ebaõnnestus: {reason} Pedaali ei puututa {seconds} "
+"s, seejärel kontrollitakse pesa olekut."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1232,8 +1409,12 @@ msgstr "Varundamine ebaõnnestus: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "Taastamine peatus: {reason} Juba töödeldud pesad on korras; pedaali olek loetakse uuesti."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"Taastamine peatus: {reason} Juba töödeldud pesad on korras; pedaali olek "
+"loetakse uuesti."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1246,7 +1427,8 @@ msgid "Disconnected: {reason}"
 msgstr "Ühendus katkes: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
 msgstr "Hoiatus: pedaali teatatud tunnus ei vasta loetud andmetele."
 
 #: src/optima_air/gui/travail.py
@@ -1284,22 +1466,34 @@ msgstr "Fail sisaldab mittelõplikke näidiseid: {file}"
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Sample rate of {rate} Hz: the file was resampled to {target} kHz."
-msgstr "Diskreetimissagedus {rate} Hz: fail diskreetiti uuesti sagedusele {target} kHz."
+msgstr ""
+"Diskreetimissagedus {rate} Hz: fail diskreetiti uuesti sagedusele {target} "
+"kHz."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "Faili kestus on {duration} ms: säilitatakse ainult esimesed {count} näidist ({limit} ms)."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"Faili kestus on {duration} ms: säilitatakse ainult esimesed {count} näidist "
+"({limit} ms)."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "Pedaal esitab ainult esimesed {count} näidist ({limit} ms): selle IR-i ülejäänud osa salvestatakse, kuid seda ei kuulda."
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"Pedaal esitab ainult esimesed {count} näidist ({limit} ms): selle IR-i "
+"ülejäänud osa salvestatakse, kuid seda ei kuulda."
 
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Cannot normalise {file}: no signal between 400 Hz and 3 kHz."
-msgstr "Faili {file} ei saa normaliseerida: signaali pole vahemikus 400 Hz kuni 3 kHz."
+msgstr ""
+"Faili {file} ei saa normaliseerida: signaali pole vahemikus 400 Hz kuni 3 "
+"kHz."
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1308,8 +1502,14 @@ msgstr "Faili {file} normaliseerimine ületab ujukomaarvude vahemiku."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "Pärast normaliseerimist on IR-i tipp {peak} (tavalised IR-id jäävad alla 10): failis on vahemikus 400 Hz kuni 3 kHz väga sügav lohk ja väljundtase võib olla väga kõrge."
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"Pärast normaliseerimist on IR-i tipp {peak} (tavalised IR-id jäävad alla "
+"10): failis on vahemikus 400 Hz kuni 3 kHz väga sügav lohk ja väljundtase "
+"võib olla väga kõrge."
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1466,7 +1666,8 @@ msgstr "vigane pesa nimi"
 
 #: src/optima_air/messages_emission.py
 msgid "identifier with bit 31 set (factory IR): function not yet open"
-msgstr "tunnus, mille bitt 31 on seatud (tehase IR): funktsioon pole veel avatud"
+msgstr ""
+"tunnus, mille bitt 31 on seatud (tehase IR): funktsioon pole veel avatud"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header: slot out of range"
@@ -1474,7 +1675,8 @@ msgstr "üleslaadimise päis: pesa väljaspool vahemikku"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header: MD5 outside lowercase hexadecimal digits"
-msgstr "üleslaadimise päis: MD5 ei koosne kuueteistkümnendnumbritest väiketähtedega"
+msgstr ""
+"üleslaadimise päis: MD5 ei koosne kuueteistkümnendnumbritest väiketähtedega"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header outside the observed form"
@@ -1512,8 +1714,12 @@ msgstr "andmeplokk: nullist erinev täide IR-i {size} baidi järel"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "tunnus {value} väljaspool vahemikku 0..{max}: bitt 31 on varutud tehase IR-idele, funktsioon pole veel avatud"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"tunnus {value} väljaspool vahemikku 0..{max}: bitt 31 on varutud tehase IR-"
+"idele, funktsioon pole veel avatud"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1675,8 +1881,11 @@ msgstr "ootamatu versioonivastus: {error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "käsk {command}: pesa teavet kannavad ainult 0x5c (teabe lugemine) ja 0x5b (nime kaja)"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"käsk {command}: pesa teavet kannavad ainult 0x5c (teabe lugemine) ja 0x5b "
+"(nime kaja)"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1821,8 +2030,12 @@ msgstr "Katseregistrit ei saa lugeda: {file} ({error})"
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "Katseregister on teise protsessi poolt lukustatud ({file}): proovige uuesti, kui teine käsk on lõppenud."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"Katseregister on teise protsessi poolt lukustatud ({file}): proovige uuesti, "
+"kui teine käsk on lõppenud."
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1847,11 +2060,13 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "Pedaali kasutab juba teine optima-air eksemplar."
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "Lukk on juba vabastatud: seda ei saa enam pordile anda."
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
 msgstr "See lukk kuulub juba pordile: seda ei saa anda teisele."
 
 #: src/optima_air/transport.py
@@ -1880,8 +2095,12 @@ msgstr "Porti {port} ei ole olemas."
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
-msgstr "Juurdepääs pordile {port} keelatud. Kontrollige, et kuulute rühma “audio” (käsk: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
+msgstr ""
+"Juurdepääs pordile {port} keelatud. Kontrollige, et kuulute rühma “audio” "
+"(käsk: id)."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1914,8 +2133,12 @@ msgstr "Kirjutamine porti {port} ebaõnnestus: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "Pordi {port} tühjendamine katkestati {count} korda järjest: sõnum on antud tuumale, kuid selle väljumist ei saanud oodata."
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"Pordi {port} tühjendamine katkestati {count} korda järjest: sõnum on antud "
+"tuumale, kuid selle väljumist ei saanud oodata."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1933,8 +2156,12 @@ msgstr "Lugemine pordist {port} ebaõnnestus: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "Port {port} ei teata oma sisendi olekut ({error}): baitide kadu ei saa tuvastada, peatutakse siin."
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"Port {port} ei teata oma sisendi olekut ({error}): baitide kadu ei saa "
+"tuvastada, peatutakse siin."
 
 #: src/optima_air/transport.py
 #, python-brace-format

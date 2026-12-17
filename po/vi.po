@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,8 +78,11 @@ msgstr "tên bản sao lưu không hợp lệ “{name}”"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
-msgstr "lý do “{reason}” khác với lý do của bản sao lưu {name}, là “{expected}”"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
+msgstr ""
+"lý do “{reason}” khác với lý do của bản sao lưu {name}, là “{expected}”"
 
 #: src/optima_air/archives.py
 msgid "unreadable date {date!r}"
@@ -104,7 +107,8 @@ msgstr "{field}: cần ngày, nhận được {type}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
 msgstr "{field} phải có múi giờ (ví dụ datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
@@ -139,8 +143,12 @@ msgstr "một IR có {expected} byte, nhận được {got}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "ô nhớ {slot} đã được sao lưu trong {backup}: một bản sao lưu chỉ được ghi một lần, hãy tạo bản sao lưu mới."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"ô nhớ {slot} đã được sao lưu trong {backup}: một bản sao lưu chỉ được ghi "
+"một lần, hãy tạo bản sao lưu mới."
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -251,8 +259,12 @@ msgstr "“{text}” không phải là số ô nhớ"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "Việc ghi vào ô nhớ {slot} đã bị gián đoạn: pedal sẽ được để yên thêm {seconds} giây. Sau đó chạy: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"Việc ghi vào ô nhớ {slot} đã bị gián đoạn: pedal sẽ được để yên thêm "
+"{seconds} giây. Sau đó chạy: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +315,41 @@ msgid "Preamp: off"
 msgstr "Preamp: tắt"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: “{value}” không phải là số nguyên từ 0 đến 100"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: “{value}” không nằm trong {choices}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: “{value}” không phải on cũng không phải off"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "Ô nhớ {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "Ô nhớ đang dùng: {slot} “{name}”"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "Tên"
 
@@ -322,20 +369,16 @@ msgstr "Cắt thấp"
 msgid "High cut"
 msgstr "Cắt cao"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "Cảnh báo: mã định danh do pedal thông báo ({announced}) không khớp với dữ liệu đã đọc ({computed}), kể cả sau khi đọc lại. Bản sao lưu vẫn được thực hiện."
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"Cảnh báo: mã định danh do pedal thông báo ({announced}) không khớp với dữ "
+"liệu đã đọc ({computed}), kể cả sau khi đọc lại. Bản sao lưu vẫn được thực "
+"hiện."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -483,8 +526,12 @@ msgstr "Đang đọc: {done}/{total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "Cảnh báo: mã định danh được thông báo cho ô nhớ {slot} không khớp với dữ liệu đã đọc, kể cả sau khi đọc lại. Ô nhớ vẫn được sao lưu."
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"Cảnh báo: mã định danh được thông báo cho ô nhớ {slot} không khớp với dữ "
+"liệu đã đọc, kể cả sau khi đọc lại. Ô nhớ vẫn được sao lưu."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -516,9 +563,15 @@ msgstr "--name chỉ áp dụng khi khôi phục một ô nhớ duy nhất."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "Đưa pedal về trạng thái của bản sao lưu {backup} ({count} ô nhớ)? Chỉ những ô nhớ khác biệt mới được ghi lại, sau khi nội dung của chúng được sao lưu."
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"Đưa pedal về trạng thái của bản sao lưu {backup} ({count} ô nhớ)? Chỉ những "
+"ô nhớ khác biệt mới được ghi lại, sau khi nội dung của chúng được sao lưu."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -548,7 +601,8 @@ msgstr "Ghi lại ô nhớ {slot} “{current}” từ bản sao lưu {backup} (
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot} restored from {backup}, then read back identical."
-msgstr "Ô nhớ {slot} đã được khôi phục từ {backup}, rồi đọc lại thấy giống hệt."
+msgstr ""
+"Ô nhớ {slot} đã được khôi phục từ {backup}, rồi đọc lại thấy giống hệt."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -571,8 +625,12 @@ msgstr "Ô nhớ {slot}: vẫn giữ nội dung như trước. Không cần làm
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "Ô nhớ {slot}: nội dung không phải bản cũ cũng không phải bản mới. Để đưa về như trước: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"Ô nhớ {slot}: nội dung không phải bản cũ cũng không phải bản mới. Để đưa về "
+"như trước: optima-air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -606,6 +664,36 @@ msgstr "mở cửa sổ"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "phiên bản firmware, preset và cài đặt"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "in trạng thái và 23 ô nhớ dưới dạng JSON"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "đổi một cài đặt của pedal (chỉ trong MANUAL)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "một trong: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0 đến 100; routing: {routings}; ir, preamp: on hoặc off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "đổi âm lượng, cắt thấp hoặc cắt cao của một ô nhớ"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0 đến 100"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "đặt một ô nhớ làm ô đang dùng (chỉ trong MANUAL)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -686,8 +774,12 @@ msgstr "sổ đăng ký các chức năng thử nghiệm"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "Một lần ghi vào ô nhớ {slot} chưa hoàn tất. Pedal sẽ được để yên một lúc; sau đó chạy: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"Một lần ghi vào ô nhớ {slot} chưa hoàn tất. Pedal sẽ được để yên một lúc; "
+"sau đó chạy: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -705,8 +797,11 @@ msgstr "byte {byte} nằm ngoài 7 bit"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "{count} byte 7 bit để lại {bits} bit đệm, enc7 không bao giờ tạo ra quá 6"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"{count} byte 7 bit để lại {bits} bit đệm, enc7 không bao giờ tạo ra quá 6"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -719,8 +814,12 @@ msgstr "một khối có {expected} byte, nhận được {got}"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "tổng khối {sum} ({hex}) vượt quá 14 bit được truyền (tối đa {max}): chưa từng thấy trên pedal, bị từ chối cho đến khi được xác minh"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"tổng khối {sum} ({hex}) vượt quá 14 bit được truyền (tối đa {max}): chưa "
+"từng thấy trên pedal, bị từ chối cho đến khi được xác minh"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -761,13 +860,18 @@ msgstr "byte {byte} nằm ngoài 7 bit trong một tổng 28 bit"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
 msgstr "Một lần ghi đã bị gián đoạn: pedal sẽ được để yên thêm {seconds} giây."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "“{message}”: một thông điệp ghi chỉ có thể được gửi bởi một lần ghi ô nhớ hoàn chỉnh (sao lưu, nhật ký, đọc lại)."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"“{message}”: một thông điệp ghi chỉ có thể được gửi bởi một lần ghi ô nhớ "
+"hoàn chỉnh (sao lưu, nhật ký, đọc lại)."
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
@@ -775,13 +879,21 @@ msgstr "Chưa đọc phiên bản firmware: chỉ được phép đọc."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "Firmware không xác định {found} (giao thức đã được xác minh trên {verified}): chỉ được phép đọc."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"Firmware không xác định {found} (giao thức đã được xác minh trên "
+"{verified}): chỉ được phép đọc."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
-msgstr "“{message}” là một chức năng thử nghiệm (“{function}”), chưa được xác thực trên pedal."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
+msgstr ""
+"“{message}” là một chức năng thử nghiệm (“{function}”), chưa được xác thực "
+"trên pedal."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -809,17 +921,29 @@ msgstr "Hai lần đọc ô nhớ {slot} cho dữ liệu khác nhau."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
-msgstr "Một lần ghi vào ô nhớ {slot} đã bị gián đoạn: hãy chờ thêm {seconds} giây trước khi gửi bất cứ thứ gì."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
+msgstr ""
+"Một lần ghi vào ô nhớ {slot} đã bị gián đoạn: hãy chờ thêm {seconds} giây "
+"trước khi gửi bất cứ thứ gì."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "Một lần ghi vào ô nhớ {slot} đã bị gián đoạn: cho đến khi ô nhớ đó được xử lý xong, nó là ô nhớ duy nhất có thể ghi."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"Một lần ghi vào ô nhớ {slot} đã bị gián đoạn: cho đến khi ô nhớ đó được xử "
+"lý xong, nó là ô nhớ duy nhất có thể ghi."
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
-msgstr "Ghi bị từ chối: firmware chưa được đọc, hoặc không phải là firmware mà giao thức đã được xác minh."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
+msgstr ""
+"Ghi bị từ chối: firmware chưa được đọc, hoặc không phải là firmware mà giao "
+"thức đã được xác minh."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -848,7 +972,8 @@ msgstr "Thiếu hoặc không mong đợi các xác nhận phần đầu và ph�
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
 msgstr[0] "Sau khi ghi, phản hồi tên đến {count} lần thay vì một lần."
 
 #: src/optima_air/device.py
@@ -858,7 +983,8 @@ msgstr "Sau khi ghi, phản hồi tên không khớp với những gì đã gử
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
 msgstr[0] "Sau khi ghi, thông tin ô nhớ đến {count} lần thay vì một lần."
 
 #: src/optima_air/device.py
@@ -876,8 +1002,12 @@ msgstr "Đang so sánh"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "Ô nhớ {slot} của bản sao lưu {backup} khác với pedal nhưng không thể ghi lại nguyên trạng ({error}). Không có gì được ghi."
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"Ô nhớ {slot} của bản sao lưu {backup} khác với pedal nhưng không thể ghi lại "
+"nguyên trạng ({error}). Không có gì được ghi."
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -885,8 +1015,10 @@ msgstr "Đang khôi phục"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
-msgstr "Pedal thông báo ô nhớ {announced} sau khi ô nhớ {requested} được yêu cầu."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
+msgstr ""
+"Pedal thông báo ô nhớ {announced} sau khi ô nhớ {requested} được yêu cầu."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -897,6 +1029,18 @@ msgstr "Pedal không phản hồi lại việc ghi bảng {table}."
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "Phản hồi của bảng {table} khác với những gì đã gửi."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "Preset {preset} đang được dùng: cài đặt chung chỉ đổi được trong MANUAL. Không có gì được gửi."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "Pedal giữ lại {retained} cho {name} thay vì {requested}."
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1068,21 +1212,29 @@ msgstr "Không thể dùng bản sao lưu này: {error}"
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
 msgstr[0] "Đưa {count} ô nhớ của pedal về trạng thái của bản sao lưu này?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
-msgstr "Đưa ô nhớ {slot} của pedal về trạng thái của bản sao lưu này (“{name}”)?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgstr ""
+"Đưa ô nhớ {slot} của pedal về trạng thái của bản sao lưu này (“{name}”)?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}.\n\nChỉ những ô nhớ khác với bản sao lưu mới được ghi lại, và nội dung hiện tại của chúng được sao lưu ngay trước đó."
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}.\n"
+"\n"
+"Chỉ những ô nhớ khác với bản sao lưu mới được ghi lại, và nội dung hiện tại "
+"của chúng được sao lưu ngay trước đó."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1183,18 +1335,31 @@ msgstr "Xuất ra WAV"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "Khôi phục xong. Ô nhớ đã ghi lại và đọc lại thấy giống hệt: {rewritten}. Chỉ phần cài đặt: {settings}. Đã giống hệt bản sao lưu: {unchanged}."
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"Khôi phục xong. Ô nhớ đã ghi lại và đọc lại thấy giống hệt: {rewritten}. Chỉ "
+"phần cài đặt: {settings}. Đã giống hệt bản sao lưu: {unchanged}."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "Ô nhớ {slot}: sau lần ghi bị gián đoạn, nó vẫn giữ nội dung như trước. Không cần làm gì."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"Ô nhớ {slot}: sau lần ghi bị gián đoạn, nó vẫn giữ nội dung như trước. Không "
+"cần làm gì."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "Ô nhớ {slot}: sau lần ghi bị gián đoạn, nó không chứa nội dung cũ cũng không chứa nội dung mới. Cho đến khi được xử lý xong, đây là ô nhớ duy nhất có thể ghi."
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"Ô nhớ {slot}: sau lần ghi bị gián đoạn, nó không chứa nội dung cũ cũng không "
+"chứa nội dung mới. Cho đến khi được xử lý xong, đây là ô nhớ duy nhất có thể "
+"ghi."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1203,8 +1368,12 @@ msgstr "Ô nhớ {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "Ô nhớ {slot}: “{name}” đã được ghi và đọc lại thấy giống hệt. Nội dung trước đó đã được sao lưu trong {backup}"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"Ô nhớ {slot}: “{name}” đã được ghi và đọc lại thấy giống hệt. Nội dung trước "
+"đó đã được sao lưu trong {backup}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1213,8 +1382,12 @@ msgstr "Đang ghi ô nhớ {slot}…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "Ghi ô nhớ {slot} thất bại: {reason} Pedal sẽ được để yên trong {seconds} giây, sau đó trạng thái của ô nhớ sẽ được kiểm tra."
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"Ghi ô nhớ {slot} thất bại: {reason} Pedal sẽ được để yên trong {seconds} "
+"giây, sau đó trạng thái của ô nhớ sẽ được kiểm tra."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1223,8 +1396,12 @@ msgstr "Sao lưu thất bại: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "Khôi phục đã dừng: {reason} Các ô nhớ đã xử lý đều ổn; trạng thái của pedal sẽ được đọc lại."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"Khôi phục đã dừng: {reason} Các ô nhớ đã xử lý đều ổn; trạng thái của pedal "
+"sẽ được đọc lại."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1237,8 +1414,10 @@ msgid "Disconnected: {reason}"
 msgstr "Đã ngắt kết nối: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
-msgstr "Cảnh báo: mã định danh do pedal thông báo không khớp với dữ liệu đã đọc."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
+msgstr ""
+"Cảnh báo: mã định danh do pedal thông báo không khớp với dữ liệu đã đọc."
 
 #: src/optima_air/gui/travail.py
 msgid "Stop requested."
@@ -1279,18 +1458,25 @@ msgstr "Tốc độ lấy mẫu {rate} Hz: tệp đã được lấy mẫu lại
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
 msgstr "Tệp dài {duration} ms: chỉ giữ {count} mẫu đầu tiên ({limit} ms)."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "Pedal chỉ phát {count} mẫu đầu tiên ({limit} ms): phần còn lại của IR này sẽ được lưu nhưng không nghe thấy."
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"Pedal chỉ phát {count} mẫu đầu tiên ({limit} ms): phần còn lại của IR này sẽ "
+"được lưu nhưng không nghe thấy."
 
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Cannot normalise {file}: no signal between 400 Hz and 3 kHz."
-msgstr "Không thể chuẩn hóa {file}: không có tín hiệu trong khoảng 400 Hz đến 3 kHz."
+msgstr ""
+"Không thể chuẩn hóa {file}: không có tín hiệu trong khoảng 400 Hz đến 3 kHz."
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1299,8 +1485,13 @@ msgstr "Việc chuẩn hóa {file} vượt quá phạm vi của số dấu phẩ
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "Sau khi chuẩn hóa, IR có đỉnh {peak} (IR thông thường dưới 10): tệp có một chỗ lõm rất sâu trong khoảng 400 Hz đến 3 kHz, và mức đầu ra có thể rất cao."
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"Sau khi chuẩn hóa, IR có đỉnh {peak} (IR thông thường dưới 10): tệp có một "
+"chỗ lõm rất sâu trong khoảng 400 Hz đến 3 kHz, và mức đầu ra có thể rất cao."
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1457,7 +1648,8 @@ msgstr "tên ô nhớ không hợp lệ"
 
 #: src/optima_air/messages_emission.py
 msgid "identifier with bit 31 set (factory IR): function not yet open"
-msgstr "mã định danh có bit 31 được đặt (IR gốc nhà máy): chức năng chưa được mở"
+msgstr ""
+"mã định danh có bit 31 được đặt (IR gốc nhà máy): chức năng chưa được mở"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header: slot out of range"
@@ -1503,8 +1695,12 @@ msgstr "khối dữ liệu: có bit đệm khác không vượt quá {size} byte
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "mã định danh {value} nằm ngoài khoảng 0..{max}: bit 31 dành riêng cho IR gốc nhà máy, một chức năng chưa được mở"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"mã định danh {value} nằm ngoài khoảng 0..{max}: bit 31 dành riêng cho IR gốc "
+"nhà máy, một chức năng chưa được mở"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1666,8 +1862,11 @@ msgstr "phản hồi phiên bản không mong đợi: {error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "lệnh {command}: chỉ 0x5c (đọc thông tin) và 0x5b (phản hồi tên) mang thông tin ô nhớ"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"lệnh {command}: chỉ 0x5c (đọc thông tin) và 0x5b (phản hồi tên) mang thông "
+"tin ô nhớ"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1812,8 +2011,12 @@ msgstr "Không đọc được sổ đăng ký thử nghiệm: {file} ({error})"
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "Sổ đăng ký thử nghiệm đang bị khóa bởi một tiến trình khác ({file}): hãy thử lại khi lệnh kia đã chạy xong."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"Sổ đăng ký thử nghiệm đang bị khóa bởi một tiến trình khác ({file}): hãy thử "
+"lại khi lệnh kia đã chạy xong."
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1822,7 +2025,8 @@ msgstr "Không thể khóa {file}: {error}"
 
 #: src/optima_air/transport.py
 msgid "Pedal not found: no “NAI5” sound card. Check the USB cable."
-msgstr "Không tìm thấy pedal: không có card âm thanh “NAI5”. Hãy kiểm tra cáp USB."
+msgstr ""
+"Không tìm thấy pedal: không có card âm thanh “NAI5”. Hãy kiểm tra cáp USB."
 
 #: src/optima_air/transport.py
 msgid "XDG_RUNTIME_DIR is not set: cannot take the lock."
@@ -1838,11 +2042,13 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "Pedal đang được một phiên bản optima-air khác sử dụng."
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "Khóa đã được nhả: không thể giao cho một cổng nữa."
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
 msgstr "Khóa này đã thuộc về một cổng: không thể giao cho cổng thứ hai."
 
 #: src/optima_air/transport.py
@@ -1871,8 +2077,12 @@ msgstr "Cổng {port} không tồn tại."
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
-msgstr "Truy cập {port} bị từ chối. Hãy kiểm tra bạn có thuộc nhóm “audio” không (lệnh: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
+msgstr ""
+"Truy cập {port} bị từ chối. Hãy kiểm tra bạn có thuộc nhóm “audio” không "
+"(lệnh: id)."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1905,8 +2115,12 @@ msgstr "Ghi vào cổng {port} thất bại: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "Việc xả cổng {port} bị gián đoạn {count} lần liên tiếp: thông điệp đã được giao cho nhân hệ điều hành, nhưng không thể chờ nó được gửi đi."
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"Việc xả cổng {port} bị gián đoạn {count} lần liên tiếp: thông điệp đã được "
+"giao cho nhân hệ điều hành, nhưng không thể chờ nó được gửi đi."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1924,8 +2138,12 @@ msgstr "Đọc từ cổng {port} thất bại: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "Cổng {port} không báo cáo trạng thái đầu vào ({error}): không thể phát hiện mất byte, dừng tại đây."
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"Cổng {port} không báo cáo trạng thái đầu vào ({error}): không thể phát hiện "
+"mất byte, dừng tại đây."
 
 #: src/optima_air/transport.py
 #, python-brace-format

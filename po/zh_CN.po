@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,7 +78,9 @@ msgstr "备份名称“{name}”格式错误"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
 msgstr "原因“{reason}”与备份 {name} 的原因“{expected}”不一致"
 
 #: src/optima_air/archives.py
@@ -104,7 +106,8 @@ msgstr "{field}：应为日期，实际为 {type}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
 msgstr "{field} 必须带有时区（例如 datetime.now().astimezone()）"
 
 #: src/optima_air/archives.py
@@ -139,7 +142,9 @@ msgstr "IR 应为 {expected} 字节，实际为 {got} 字节"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
 msgstr "槽位 {slot} 已备份到 {backup}：备份只写入一次，请新建备份。"
 
 #: src/optima_air/archives.py
@@ -251,8 +256,12 @@ msgstr "“{text}”不是槽位编号"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "对槽位 {slot} 的写入被中断：接下来 {seconds} 秒内不会操作踏板。然后请运行：optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"对槽位 {slot} 的写入被中断：接下来 {seconds} 秒内不会操作踏板。然后请运行："
+"optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +312,41 @@ msgid "Preamp: off"
 msgstr "前级：关"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}：“{value}”不是 0 到 100 的整数"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing：“{value}”不是 {choices} 中的任何一个"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}：“{value}”既不是 on 也不是 off"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "槽位 {slot}：{setting} {value}（{physical}）"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "当前槽位：{slot}“{name}”"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "名称"
 
@@ -322,20 +366,15 @@ msgstr "低切"
 msgid "High cut"
 msgstr "高切"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "警告：踏板通告的标识符（{announced}）与读取的数据（{computed}）不符，重新读取后仍然如此。仍会进行备份。"
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"警告：踏板通告的标识符（{announced}）与读取的数据（{computed}）不符，重新读取"
+"后仍然如此。仍会进行备份。"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -483,8 +522,12 @@ msgstr "正在读取：{done} / {total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "警告：槽位 {slot} 通告的标识符与读取的数据不符，重新读取后仍然如此。仍会进行备份。"
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"警告：槽位 {slot} 通告的标识符与读取的数据不符，重新读取后仍然如此。仍会进行"
+"备份。"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -516,9 +559,15 @@ msgstr "--name 仅适用于恢复单个槽位。"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "将踏板恢复到备份 {backup} 的状态吗？（{count} 个槽位）只有内容不同的槽位才会被重写，且会先备份其内容。"
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"将踏板恢复到备份 {backup} 的状态吗？（{count} 个槽位）只有内容不同的槽位才会"
+"被重写，且会先备份其内容。"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -571,8 +620,12 @@ msgstr "槽位 {slot}：仍保持写入前的内容。无需处理。"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "槽位 {slot}：其内容既不是旧内容也不是新内容。要将其恢复原状，请运行：optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"槽位 {slot}：其内容既不是旧内容也不是新内容。要将其恢复原状，请运行：optima-"
+"air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -606,6 +659,36 @@ msgstr "打开窗口"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "固件版本、预设和设置"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "以 JSON 格式打印状态和 23 个槽位"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "更改踏板的一项设置（仅限 MANUAL）"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "可选值：{names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0 到 100；routing：{routings}；ir、preamp：on 或 off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "更改槽位的音量、低切或高切"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0 到 100"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "将某个槽位设为当前槽位（仅限 MANUAL）"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -686,8 +769,12 @@ msgstr "试验功能登记表"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "对槽位 {slot} 的写入未完成。踏板将被搁置一段时间；然后请运行：optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"对槽位 {slot} 的写入未完成。踏板将被搁置一段时间；然后请运行：optima-air "
+"resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -705,8 +792,11 @@ msgstr "字节 {byte} 超出 7 位"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "{count} 个 7 位字节留下 {bits} 个填充位，enc7 产生的填充位从不超过 6 个"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"{count} 个 7 位字节留下 {bits} 个填充位，enc7 产生的填充位从不超过 6 个"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -719,8 +809,12 @@ msgstr "一个块应为 {expected} 字节，实际为 {got} 字节"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "块总和 {sum}（{hex}）超出所传输的 14 位（最大 {max}）：踏板上从未出现过，在验证之前一律拒绝"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"块总和 {sum}（{hex}）超出所传输的 14 位（最大 {max}）：踏板上从未出现过，在验"
+"证之前一律拒绝"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -761,12 +855,15 @@ msgstr "28 位总和中的字节 {byte} 超出 7 位"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
 msgstr "一次写入被中断：接下来 {seconds} 秒内不会操作踏板。"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
 msgstr "“{message}”：写入消息只能由完整的槽位写入（备份、日志、回读）发出。"
 
 #: src/optima_air/device.py
@@ -775,12 +872,16 @@ msgstr "尚未读取固件版本：仅允许读取。"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
 msgstr "未知固件 {found}（协议已在 {verified} 上验证）：仅允许读取。"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
 msgstr "“{message}”是试验功能（“{function}”），尚未在踏板上验证。"
 
 #: src/optima_air/device.py
@@ -809,16 +910,22 @@ msgstr "两次读取槽位 {slot} 得到的数据不同。"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
 msgstr "对槽位 {slot} 的写入被中断：发送任何内容之前，请再等待 {seconds} 秒。"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
 msgstr "对槽位 {slot} 的写入被中断：在该槽位修复之前，只有它可以写入。"
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
 msgstr "写入被拒绝：尚未读取固件，或者固件不是协议所验证的版本。"
 
 #: src/optima_air/device.py
@@ -848,7 +955,8 @@ msgstr "头部和尾部的确认应答缺失或不符合预期。"
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
 msgstr[0] "写入之后，名称回显出现了 {count} 次，而不是 1 次。"
 
 #: src/optima_air/device.py
@@ -858,7 +966,8 @@ msgstr "写入之后，名称回显与所发送的不一致。"
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
 msgstr[0] "写入之后，槽位信息出现了 {count} 次，而不是 1 次。"
 
 #: src/optima_air/device.py
@@ -876,8 +985,12 @@ msgstr "比较中"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "备份 {backup} 的槽位 {slot} 与踏板不同，但无法按原样重写（{error}）。未写入任何内容。"
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"备份 {backup} 的槽位 {slot} 与踏板不同，但无法按原样重写（{error}）。未写入任"
+"何内容。"
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -885,7 +998,8 @@ msgstr "恢复中"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
 msgstr "请求槽位 {requested} 之后，踏板通告的却是槽位 {announced}。"
 
 #: src/optima_air/device.py
@@ -897,6 +1011,18 @@ msgstr "踏板对表 {table} 的写入没有回显。"
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "表 {table} 的回显与所发送的不一致。"
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "预设 {preset} 处于启用状态：全局设置只能在 MANUAL 下更改。未发送任何内容。"
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "踏板对 {name} 保留的是 {retained}，而不是 {requested}。"
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1068,12 +1194,14 @@ msgstr "此备份无法使用：{error}"
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
 msgstr[0] "将踏板的 {count} 个槽位恢复到此备份的状态吗？"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
 msgstr "将踏板的槽位 {slot} 恢复到此备份（“{name}”）的状态吗？"
 
 #: src/optima_air/gui/dialogues.py
@@ -1081,8 +1209,12 @@ msgstr "将踏板的槽位 {slot} 恢复到此备份（“{name}”）的状态�
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}。\n\n只有与备份不同的槽位才会被重写，且会在此之前先备份其当前内容。"
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}。\n"
+"\n"
+"只有与备份不同的槽位才会被重写，且会在此之前先备份其当前内容。"
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1183,18 +1315,28 @@ msgstr "导出为 WAV"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "恢复完成。已重写并回读确认一致的槽位：{rewritten}。仅设置：{settings}。已与备份一致：{unchanged}。"
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"恢复完成。已重写并回读确认一致的槽位：{rewritten}。仅设置：{settings}。已与备"
+"份一致：{unchanged}。"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
 msgstr "槽位 {slot}：写入被中断后，仍保持写入前的内容。无需处理。"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "槽位 {slot}：写入被中断后，其内容既不是旧内容也不是新内容。在修复之前，只有该槽位可以写入。"
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"槽位 {slot}：写入被中断后，其内容既不是旧内容也不是新内容。在修复之前，只有该"
+"槽位可以写入。"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1203,8 +1345,11 @@ msgstr "槽位 {slot}：{name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "槽位 {slot}：“{name}”已写入，并已回读确认一致。原有内容已备份到 {backup}"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"槽位 {slot}：“{name}”已写入，并已回读确认一致。原有内容已备份到 {backup}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1213,8 +1358,12 @@ msgstr "正在写入槽位 {slot}…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "写入槽位 {slot} 失败：{reason} 踏板将被搁置 {seconds} 秒，之后会检查该槽位的状态。"
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"写入槽位 {slot} 失败：{reason} 踏板将被搁置 {seconds} 秒，之后会检查该槽位的"
+"状态。"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1223,7 +1372,9 @@ msgstr "备份失败：{reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
 msgstr "恢复已停止：{reason} 已处理的槽位状态正常；将重新读取踏板的状态。"
 
 #: src/optima_air/gui/fenetre.py
@@ -1237,7 +1388,8 @@ msgid "Disconnected: {reason}"
 msgstr "已断开：{reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
 msgstr "警告：踏板通告的标识符与读取的数据不符。"
 
 #: src/optima_air/gui/travail.py
@@ -1279,13 +1431,19 @@ msgstr "采样率为 {rate} Hz：文件已重采样到 {target} kHz。"
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
 msgstr "文件时长为 {duration} ms：只保留前 {count} 个采样（{limit} ms）。"
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "踏板只播放前 {count} 个采样（{limit} ms）：此 IR 的其余部分会被存储，但听不到。"
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"踏板只播放前 {count} 个采样（{limit} ms）：此 IR 的其余部分会被存储，但听不"
+"到。"
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1299,8 +1457,13 @@ msgstr "对 {file} 归一化会超出浮点数的范围。"
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "归一化之后，IR 的峰值为 {peak}（常见的 IR 低于 10）：文件在 400 Hz 到 3 kHz 之间有很深的凹陷，输出电平可能非常高。"
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"归一化之后，IR 的峰值为 {peak}（常见的 IR 低于 10）：文件在 400 Hz 到 3 kHz "
+"之间有很深的凹陷，输出电平可能非常高。"
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1503,8 +1666,11 @@ msgstr "数据块：超出 IR 的 {size} 字节之外存在非零填充"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "标识符 {value} 超出 0..{max} 的范围：第 31 位保留给出厂 IR，该功能尚未开放"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"标识符 {value} 超出 0..{max} 的范围：第 31 位保留给出厂 IR，该功能尚未开放"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1666,7 +1832,8 @@ msgstr "意外的版本应答：{error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
 msgstr "命令 {command}：只有 0x5c（信息读取）和 0x5b（名称回显）携带槽位信息"
 
 #: src/optima_air/messages_reception.py
@@ -1812,7 +1979,9 @@ msgstr "无法读取的试验登记表：{file}（{error}）"
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
 msgstr "试验登记表被另一个进程锁定（{file}）：请在另一条命令结束后重试。"
 
 #: src/optima_air/registre.py
@@ -1838,11 +2007,13 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "踏板已被 optima-air 的另一个实例占用。"
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "该锁已被释放：不能再交给端口。"
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
 msgstr "该锁已属于某个端口：不能再交给第二个端口。"
 
 #: src/optima_air/transport.py
@@ -1871,7 +2042,9 @@ msgstr "端口 {port} 不存在。"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
 msgstr "无权访问 {port}。请检查您是否在“audio”组中（命令：id）。"
 
 #: src/optima_air/transport.py
@@ -1905,8 +2078,11 @@ msgstr "写入端口 {port} 失败：{error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "排空端口 {port} 连续 {count} 次被中断：消息已交给内核，但无法等待其发送完毕。"
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"排空端口 {port} 连续 {count} 次被中断：消息已交给内核，但无法等待其发送完毕。"
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1924,8 +2100,11 @@ msgstr "从端口 {port} 读取失败：{error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "端口 {port} 不报告其输入的状态（{error}）：无法检测字节丢失，在此停止。"
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"端口 {port} 不报告其输入的状态（{error}）：无法检测字节丢失，在此停止。"
 
 #: src/optima_air/transport.py
 #, python-brace-format

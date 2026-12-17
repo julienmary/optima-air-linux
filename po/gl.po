@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,8 +78,12 @@ msgstr "nome de copia de seguranza «{name}» mal formado"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
-msgstr "o motivo «{reason}» difire do da copia de seguranza {name}, motivo «{expected}»"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
+msgstr ""
+"o motivo «{reason}» difire do da copia de seguranza {name}, motivo "
+"«{expected}»"
 
 #: src/optima_air/archives.py
 msgid "unreadable date {date!r}"
@@ -104,8 +108,10 @@ msgstr "{field}: agardábase unha data, recibiuse {type}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
-msgstr "{field} debe levar un fuso horario (por exemplo datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
+msgstr ""
+"{field} debe levar un fuso horario (por exemplo datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -139,8 +145,12 @@ msgstr "unha IR ocupa {expected} bytes, recibíronse {got}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "slot {slot} xa gardado en {backup}: unha copia de seguranza escríbese só unha vez, fai unha copia nova."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"slot {slot} xa gardado en {backup}: unha copia de seguranza escríbese só "
+"unha vez, fai unha copia nova."
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -251,8 +261,12 @@ msgstr "«{text}» non é un número de slot"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "Interrompeuse unha escritura no slot {slot}: o pedal queda en repouso outros {seconds} s. Despois executa: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"Interrompeuse unha escritura no slot {slot}: o pedal queda en repouso outros "
+"{seconds} s. Despois executa: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +317,41 @@ msgid "Preamp: off"
 msgstr "Preamp: desactivado"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: «{value}» non é un número enteiro de 0 a 100"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: «{value}» non é un de {choices}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: «{value}» non é nin on nin off"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "Slot {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "Slot activo: {slot} «{name}»"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "Nome"
 
@@ -322,20 +371,16 @@ msgstr "Corte de graves"
 msgid "High cut"
 msgstr "Corte de agudos"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "Advertencia: o identificador anunciado polo pedal ({announced}) non coincide cos datos lidos ({computed}), mesmo tras volver ler. A copia de seguranza faise igualmente."
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"Advertencia: o identificador anunciado polo pedal ({announced}) non coincide "
+"cos datos lidos ({computed}), mesmo tras volver ler. A copia de seguranza "
+"faise igualmente."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -382,8 +427,10 @@ msgstr[1] "Advertencia: {count} SysEx descartados durante a recepción."
 #, python-brace-format
 msgid "Warning: {count} input buffer overflow, bytes were lost."
 msgid_plural "Warning: {count} input buffer overflows, bytes were lost."
-msgstr[0] "Advertencia: {count} desbordamento do búfer de entrada, perdéronse bytes."
-msgstr[1] "Advertencia: {count} desbordamentos do búfer de entrada, perdéronse bytes."
+msgstr[0] ""
+"Advertencia: {count} desbordamento do búfer de entrada, perdéronse bytes."
+msgstr[1] ""
+"Advertencia: {count} desbordamentos do búfer de entrada, perdéronse bytes."
 
 #: src/optima_air/cli.py
 msgid "y"
@@ -413,7 +460,8 @@ msgstr "Cancelado: non se enviou nada."
 
 #: src/optima_air/cli.py
 msgid "Announcement already sent by the connection sequence: not sent twice."
-msgstr "Anuncio xa enviado pola secuencia de conexión: non se envía dúas veces."
+msgstr ""
+"Anuncio xa enviado pola secuencia de conexión: non se envía dúas veces."
 
 #: src/optima_air/cli.py
 msgid "Announcement sent: answer received"
@@ -485,8 +533,12 @@ msgstr "Lectura: {done} de {total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "Advertencia: o identificador anunciado para o slot {slot} non coincide cos datos lidos, mesmo tras volver ler. Gárdase igualmente."
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"Advertencia: o identificador anunciado para o slot {slot} non coincide cos "
+"datos lidos, mesmo tras volver ler. Gárdase igualmente."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -519,10 +571,18 @@ msgstr "--name só se aplica á restauración dun único slot."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "Devolver o pedal ao estado da copia de seguranza {backup} ({count} slot)? Só se reescribirán os slots que difiran, tras gardar o seu contido."
-msgstr[1] "Devolver o pedal ao estado da copia de seguranza {backup} ({count} slots)? Só se reescribirán os slots que difiran, tras gardar o seu contido."
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"Devolver o pedal ao estado da copia de seguranza {backup} ({count} slot)? Só "
+"se reescribirán os slots que difiran, tras gardar o seu contido."
+msgstr[1] ""
+"Devolver o pedal ao estado da copia de seguranza {backup} ({count} slots)? "
+"Só se reescribirán os slots que difiran, tras gardar o seu contido."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -547,7 +607,9 @@ msgstr "Slots xa idénticos á copia de seguranza: {slots}"
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Rewrite slot {slot} “{current}” from the backup {backup} (“{name}”)?"
-msgstr "Reescribir o slot {slot} «{current}» desde a copia de seguranza {backup} («{name}»)?"
+msgstr ""
+"Reescribir o slot {slot} «{current}» desde a copia de seguranza {backup} "
+"(«{name}»)?"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -575,8 +637,12 @@ msgstr "Slot {slot}: segue contendo o que contiña antes. Nada que facer."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "Slot {slot}: o seu contido non é nin o antigo nin o novo. Para deixalo como estaba: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"Slot {slot}: o seu contido non é nin o antigo nin o novo. Para deixalo como "
+"estaba: optima-air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -610,6 +676,36 @@ msgstr "abre a xanela"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "versión do firmware, preset e axustes"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "amosa o estado e os 23 slots en JSON"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "cambia un axuste do pedal (só en MANUAL)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "un de: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0 a 100; routing: {routings}; ir, preamp: on ou off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "cambia o volume, o corte de graves ou o corte de agudos dun slot"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0 a 100"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "converte un slot no activo (só en MANUAL)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -690,8 +786,12 @@ msgstr "rexistro das funcións en proba"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "Unha escritura no slot {slot} quedou sen rematar. O pedal queda en repouso un momento; despois executa: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"Unha escritura no slot {slot} quedou sen rematar. O pedal queda en repouso "
+"un momento; despois executa: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -709,8 +809,12 @@ msgstr "byte {byte} fóra de 7 bits"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "{count} bytes de 7 bits deixan {bits} bits de énchido, enc7 nunca produce máis de 6"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"{count} bytes de 7 bits deixan {bits} bits de énchido, enc7 nunca produce "
+"máis de 6"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -723,8 +827,12 @@ msgstr "un bloque ocupa {expected} bytes, recibíronse {got}"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "suma de bloque {sum} ({hex}) máis aló dos 14 bits transmitidos (máx. {max}): caso nunca observado no pedal, rexeitado ata que se verifique"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"suma de bloque {sum} ({hex}) máis aló dos 14 bits transmitidos (máx. {max}): "
+"caso nunca observado no pedal, rexeitado ata que se verifique"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -765,13 +873,19 @@ msgstr "byte {byte} fóra de 7 bits nunha suma de 28 bits"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
-msgstr "Interrompeuse unha escritura: o pedal queda en repouso outros {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
+msgstr ""
+"Interrompeuse unha escritura: o pedal queda en repouso outros {seconds} s."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "«{message}»: unha mensaxe de escritura só pode enviarse nunha escritura de slot completa (copia de seguranza, diario, relectura)."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"«{message}»: unha mensaxe de escritura só pode enviarse nunha escritura de "
+"slot completa (copia de seguranza, diario, relectura)."
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
@@ -779,13 +893,21 @@ msgstr "Aínda non se leu a versión do firmware: só se permiten lecturas."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "Firmware {found} descoñecido (protocolo verificado en {verified}): só se permiten lecturas."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"Firmware {found} descoñecido (protocolo verificado en {verified}): só se "
+"permiten lecturas."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
-msgstr "«{message}» é unha función en proba («{function}»), aínda non validada no pedal."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
+msgstr ""
+"«{message}» é unha función en proba («{function}»), aínda non validada no "
+"pedal."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -813,17 +935,29 @@ msgstr "Dúas lecturas do slot {slot} dan datos distintos."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
-msgstr "Interrompeuse unha escritura no slot {slot}: agarda outros {seconds} s antes de enviar nada."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
+msgstr ""
+"Interrompeuse unha escritura no slot {slot}: agarda outros {seconds} s antes "
+"de enviar nada."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "Interrompeuse unha escritura no slot {slot}: mentres non se corrixa ese slot, é o único no que se pode escribir."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"Interrompeuse unha escritura no slot {slot}: mentres non se corrixa ese "
+"slot, é o único no que se pode escribir."
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
-msgstr "Escritura rexeitada: non se leu o firmware, ou non é aquel no que se verificou o protocolo."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
+msgstr ""
+"Escritura rexeitada: non se leu o firmware, ou non é aquel no que se "
+"verificou o protocolo."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -853,9 +987,12 @@ msgstr "Confirmacións de cabeceira e de pé ausentes ou inesperadas."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
-msgstr[0] "Tras a escritura, o eco do nome chegou {count} vez en lugar de unha."
-msgstr[1] "Tras a escritura, o eco do nome chegou {count} veces en lugar de unha."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
+msgstr[0] ""
+"Tras a escritura, o eco do nome chegou {count} vez en lugar de unha."
+msgstr[1] ""
+"Tras a escritura, o eco do nome chegou {count} veces en lugar de unha."
 
 #: src/optima_air/device.py
 msgid "After the write, the name echo does not match what was sent."
@@ -864,9 +1001,13 @@ msgstr "Tras a escritura, o eco do nome non coincide co enviado."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
-msgstr[0] "Tras a escritura, a información do slot chegou {count} vez en lugar de unha."
-msgstr[1] "Tras a escritura, a información do slot chegou {count} veces en lugar de unha."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
+msgstr[0] ""
+"Tras a escritura, a información do slot chegou {count} vez en lugar de unha."
+msgstr[1] ""
+"Tras a escritura, a información do slot chegou {count} veces en lugar de "
+"unha."
 
 #: src/optima_air/device.py
 msgid "After the write, the slot info does not match what was sent."
@@ -883,8 +1024,12 @@ msgstr "Comparando"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "O slot {slot} da copia de seguranza {backup} difire do pedal pero non pode reescribirse tal cal ({error}). Non se escribiu nada."
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"O slot {slot} da copia de seguranza {backup} difire do pedal pero non pode "
+"reescribirse tal cal ({error}). Non se escribiu nada."
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -892,7 +1037,8 @@ msgstr "Restaurando"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
 msgstr "O pedal anuncia o slot {announced} tras pedirse o slot {requested}."
 
 #: src/optima_air/device.py
@@ -904,6 +1050,18 @@ msgstr "Sen eco do pedal á escritura da táboa {table}."
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "O eco da táboa {table} difire do enviado."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "O preset {preset} está activo: os axustes globais só se cambian en MANUAL. Non se enviou nada."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "O pedal reteu {retained} para {name} en lugar de {requested}."
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1076,22 +1234,33 @@ msgstr "Esta copia de seguranza non se pode usar: {error}"
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
-msgstr[0] "Devolver o {count} slot do pedal ao estado desta copia de seguranza?"
-msgstr[1] "Devolver os {count} slots do pedal ao estado desta copia de seguranza?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
+msgstr[0] ""
+"Devolver o {count} slot do pedal ao estado desta copia de seguranza?"
+msgstr[1] ""
+"Devolver os {count} slots do pedal ao estado desta copia de seguranza?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
-msgstr "Devolver o slot {slot} do pedal ao estado desta copia de seguranza («{name}»)?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgstr ""
+"Devolver o slot {slot} do pedal ao estado desta copia de seguranza "
+"(«{name}»)?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}.\n\nSó se reescribe un slot que difira da copia de seguranza, e o seu contido actual gárdase xusto antes."
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}.\n"
+"\n"
+"Só se reescribe un slot que difira da copia de seguranza, e o seu contido "
+"actual gárdase xusto antes."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1192,18 +1361,30 @@ msgstr "Exportar como WAV"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "Restauración rematada. Slots reescritos e relidos idénticos: {rewritten}. Só axustes: {settings}. Xa idénticos á copia de seguranza: {unchanged}."
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"Restauración rematada. Slots reescritos e relidos idénticos: {rewritten}. Só "
+"axustes: {settings}. Xa idénticos á copia de seguranza: {unchanged}."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "Slot {slot}: tras a escritura interrompida, segue contendo o que contiña antes. Nada que facer."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"Slot {slot}: tras a escritura interrompida, segue contendo o que contiña "
+"antes. Nada que facer."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "Slot {slot}: tras a escritura interrompida, non contén nin o contido antigo nin o novo. Mentres non se corrixa, é o único slot no que se pode escribir."
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"Slot {slot}: tras a escritura interrompida, non contén nin o contido antigo "
+"nin o novo. Mentres non se corrixa, é o único slot no que se pode escribir."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1212,8 +1393,12 @@ msgstr "Slot {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "Slot {slot}: «{name}» escrito e relido idéntico. Contido anterior gardado en {backup}"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"Slot {slot}: «{name}» escrito e relido idéntico. Contido anterior gardado en "
+"{backup}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1222,8 +1407,12 @@ msgstr "Escribindo o slot {slot}…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "Fallou a escritura do slot {slot}: {reason} O pedal queda en repouso {seconds} s e despois comprobarase o estado do slot."
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"Fallou a escritura do slot {slot}: {reason} O pedal queda en repouso "
+"{seconds} s e despois comprobarase o estado do slot."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1232,8 +1421,12 @@ msgstr "Fallou a copia de seguranza: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "A restauración detívose: {reason} Os slots xa tratados están en orde; volverase ler o estado do pedal."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"A restauración detívose: {reason} Os slots xa tratados están en orde; "
+"volverase ler o estado do pedal."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1246,8 +1439,11 @@ msgid "Disconnected: {reason}"
 msgstr "Desconectado: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
-msgstr "Advertencia: o identificador anunciado polo pedal non coincide cos datos lidos."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
+msgstr ""
+"Advertencia: o identificador anunciado polo pedal non coincide cos datos "
+"lidos."
 
 #: src/optima_air/gui/travail.py
 msgid "Stop requested."
@@ -1284,17 +1480,26 @@ msgstr "O arquivo contén mostras non finitas: {file}"
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Sample rate of {rate} Hz: the file was resampled to {target} kHz."
-msgstr "Frecuencia de mostraxe de {rate} Hz: o arquivo remostrouse a {target} kHz."
+msgstr ""
+"Frecuencia de mostraxe de {rate} Hz: o arquivo remostrouse a {target} kHz."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "O arquivo dura {duration} ms: só se conservan as primeiras {count} mostras ({limit} ms)."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"O arquivo dura {duration} ms: só se conservan as primeiras {count} mostras "
+"({limit} ms)."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "O pedal só reproduce as primeiras {count} mostras ({limit} ms): o resto desta IR almacenarase pero non se oirá."
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"O pedal só reproduce as primeiras {count} mostras ({limit} ms): o resto "
+"desta IR almacenarase pero non se oirá."
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1304,12 +1509,19 @@ msgstr "Non se pode normalizar {file}: non hai sinal entre 400 Hz e 3 kHz."
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Normalising {file} exceeds the range of floating-point numbers."
-msgstr "A normalización de {file} supera o intervalo dos números de coma flotante."
+msgstr ""
+"A normalización de {file} supera o intervalo dos números de coma flotante."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "Tras a normalización, a IR alcanza un pico de {peak} (as IR habituais quedan por debaixo de 10): o arquivo ten un val moi profundo entre 400 Hz e 3 kHz, e o nivel de saída pode ser moi alto."
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"Tras a normalización, a IR alcanza un pico de {peak} (as IR habituais quedan "
+"por debaixo de 10): o arquivo ten un val moi profundo entre 400 Hz e 3 kHz, "
+"e o nivel de saída pode ser moi alto."
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1466,7 +1678,8 @@ msgstr "nome de slot mal formado"
 
 #: src/optima_air/messages_emission.py
 msgid "identifier with bit 31 set (factory IR): function not yet open"
-msgstr "identificador co bit 31 activado (IR de fábrica): función aínda non aberta"
+msgstr ""
+"identificador co bit 31 activado (IR de fábrica): función aínda non aberta"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header: slot out of range"
@@ -1508,12 +1721,17 @@ msgstr "bloque de datos: carga útil fóra da forma producida por enc_msb"
 #: src/optima_air/messages_emission.py
 #, python-brace-format
 msgid "data block: non-zero padding beyond the {size} bytes of the IR"
-msgstr "bloque de datos: énchido distinto de cero máis aló dos {size} bytes da IR"
+msgstr ""
+"bloque de datos: énchido distinto de cero máis aló dos {size} bytes da IR"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "identificador {value} fóra do intervalo 0..{max}: o bit 31 está reservado ás IR de fábrica, unha función aínda non aberta"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"identificador {value} fóra do intervalo 0..{max}: o bit 31 está reservado ás "
+"IR de fábrica, unha función aínda non aberta"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1675,8 +1893,11 @@ msgstr "resposta de versión inesperada: {error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "comando {command}: só 0x5c (lectura de información) e 0x5b (eco do nome) levan información de slot"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"comando {command}: só 0x5c (lectura de información) e 0x5b (eco do nome) "
+"levan información de slot"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1821,8 +2042,12 @@ msgstr "Rexistro de probas ilexible: {file} ({error})"
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "Rexistro de probas bloqueado por outro proceso ({file}): volve tentalo cando remate o outro comando."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"Rexistro de probas bloqueado por outro proceso ({file}): volve tentalo cando "
+"remate o outro comando."
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1831,7 +2056,8 @@ msgstr "Non se pode bloquear {file}: {error}"
 
 #: src/optima_air/transport.py
 msgid "Pedal not found: no “NAI5” sound card. Check the USB cable."
-msgstr "Pedal non atopado: ningunha tarxeta de son «NAI5». Comproba o cable USB."
+msgstr ""
+"Pedal non atopado: ningunha tarxeta de son «NAI5». Comproba o cable USB."
 
 #: src/optima_air/transport.py
 msgid "XDG_RUNTIME_DIR is not set: cannot take the lock."
@@ -1847,11 +2073,13 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "O pedal xa o utiliza outra instancia de optima-air."
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "O bloqueo xa se liberou: xa non se pode asignar a un porto."
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
 msgstr "Este bloqueo xa pertence a un porto: non se pode asignar a un segundo."
 
 #: src/optima_air/transport.py
@@ -1880,8 +2108,12 @@ msgstr "O porto {port} non existe."
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
-msgstr "Acceso denegado a {port}. Comproba que pertences ao grupo «audio» (comando: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
+msgstr ""
+"Acceso denegado a {port}. Comproba que pertences ao grupo «audio» (comando: "
+"id)."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1914,8 +2146,12 @@ msgstr "Fallou a escritura no porto {port}: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "O baleirado do porto {port} interrompeuse {count} veces seguidas: a mensaxe entregouse ao kernel, pero non se puido agardar pola súa saída."
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"O baleirado do porto {port} interrompeuse {count} veces seguidas: a mensaxe "
+"entregouse ao kernel, pero non se puido agardar pola súa saída."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1933,8 +2169,12 @@ msgstr "Fallou a lectura do porto {port}: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "O porto {port} non informa do estado da súa entrada ({error}): non se pode detectar a perda de bytes, detense aquí."
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"O porto {port} non informa do estado da súa entrada ({error}): non se pode "
+"detectar a perda de bytes, detense aquí."
 
 #: src/optima_air/transport.py
 #, python-brace-format

@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,8 +78,11 @@ msgstr "ugyldig namn på sikkerheitskopi “{name}”"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
-msgstr "årsaka “{reason}” avvik frå sikkerheitskopien {name}, årsak “{expected}”"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
+msgstr ""
+"årsaka “{reason}” avvik frå sikkerheitskopien {name}, årsak “{expected}”"
 
 #: src/optima_air/archives.py
 msgid "unreadable date {date!r}"
@@ -104,7 +107,8 @@ msgstr "{field}: dato venta, fekk {type}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
 msgstr "{field} må ha ei tidssone (til dømes datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
@@ -139,8 +143,12 @@ msgstr "ein IR er {expected} byte, fekk {got}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "plass {slot} er allereie sikkerheitskopiert i {backup}: ei sikkerheitskopi blir berre skriven éin gong, ta ei ny sikkerheitskopi."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"plass {slot} er allereie sikkerheitskopiert i {backup}: ei sikkerheitskopi "
+"blir berre skriven éin gong, ta ei ny sikkerheitskopi."
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -230,7 +238,8 @@ msgstr "Feil fingeravtrykk: {file} blir ikkje brukt."
 #: src/optima_air/archives.py
 #, python-brace-format
 msgid "identifier recomputed as {computed}, the record says {recorded}"
-msgstr "identifikator rekna ut på nytt til {computed}, posten oppgir {recorded}"
+msgstr ""
+"identifikator rekna ut på nytt til {computed}, posten oppgir {recorded}"
 
 #: src/optima_air/cli.py
 msgid "Active slot"
@@ -251,8 +260,12 @@ msgstr "“{text}” er ikkje eit plassnummer"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "Ei skriving til plass {slot} vart avbroten: pedalen blir late i fred i ytterlegare {seconds} s. Køyr deretter: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"Ei skriving til plass {slot} vart avbroten: pedalen blir late i fred i "
+"ytterlegare {seconds} s. Køyr deretter: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +316,41 @@ msgid "Preamp: off"
 msgstr "Preamp: av"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: “{value}” er ikkje eit heilt tal frå 0 til 100"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: “{value}” er ikkje ein av {choices}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: “{value}” er verken on eller off"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "Plass {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "Aktiv plass: {slot} “{name}”"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "Namn"
 
@@ -322,20 +370,16 @@ msgstr "Low cut"
 msgid "High cut"
 msgstr "High cut"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "Åtvaring: identifikatoren pedalen oppgav ({announced}) stemmer ikkje med dataa som vart leste ({computed}), heller ikkje etter ny lesing. Sikkerheitskopien blir teken likevel."
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"Åtvaring: identifikatoren pedalen oppgav ({announced}) stemmer ikkje med "
+"dataa som vart leste ({computed}), heller ikkje etter ny lesing. "
+"Sikkerheitskopien blir teken likevel."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -413,7 +457,9 @@ msgstr "Avbrote: ingenting vart sendt."
 
 #: src/optima_air/cli.py
 msgid "Announcement already sent by the connection sequence: not sent twice."
-msgstr "Kunngjeringa er allereie sendt av tilkoplingssekvensen: blir ikkje sendt to gonger."
+msgstr ""
+"Kunngjeringa er allereie sendt av tilkoplingssekvensen: blir ikkje sendt to "
+"gonger."
 
 #: src/optima_air/cli.py
 msgid "Announcement sent: answer received"
@@ -485,8 +531,13 @@ msgstr "Les: {done} av {total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "Åtvaring: identifikatoren som vart oppgitt for plass {slot} stemmer ikkje med dataa som vart leste, heller ikkje etter ny lesing. Sikkerheitskopi blir teken likevel."
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"Åtvaring: identifikatoren som vart oppgitt for plass {slot} stemmer ikkje "
+"med dataa som vart leste, heller ikkje etter ny lesing. Sikkerheitskopi blir "
+"teken likevel."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -519,10 +570,20 @@ msgstr "--name gjeld berre ved gjenoppretting av éin plass."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "Setje pedalen tilbake til tilstanden i sikkerheitskopien {backup} ({count} plass)? Berre plassane som avvik blir skrivne om, etter at innhaldet deira er sikkerheitskopiert."
-msgstr[1] "Setje pedalen tilbake til tilstanden i sikkerheitskopien {backup} ({count} plassar)? Berre plassane som avvik blir skrivne om, etter at innhaldet deira er sikkerheitskopiert."
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"Setje pedalen tilbake til tilstanden i sikkerheitskopien {backup} ({count} "
+"plass)? Berre plassane som avvik blir skrivne om, etter at innhaldet deira "
+"er sikkerheitskopiert."
+msgstr[1] ""
+"Setje pedalen tilbake til tilstanden i sikkerheitskopien {backup} ({count} "
+"plassar)? Berre plassane som avvik blir skrivne om, etter at innhaldet deira "
+"er sikkerheitskopiert."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -547,12 +608,14 @@ msgstr "Plassar som allereie er identiske med sikkerheitskopien: {slots}"
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Rewrite slot {slot} “{current}” from the backup {backup} (“{name}”)?"
-msgstr "Skrive om plass {slot} “{current}” frå sikkerheitskopien {backup} (“{name}”)?"
+msgstr ""
+"Skrive om plass {slot} “{current}” frå sikkerheitskopien {backup} (“{name}”)?"
 
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot} restored from {backup}, then read back identical."
-msgstr "Plass {slot} gjenoppretta frå {backup} og deretter lesen tilbake identisk."
+msgstr ""
+"Plass {slot} gjenoppretta frå {backup} og deretter lesen tilbake identisk."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -571,12 +634,17 @@ msgstr "Plass {slot}: den avbrotne skrivinga var fullført. Ingenting å gjere."
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot}: it still holds what it held before. Nothing to do."
-msgstr "Plass {slot}: inneheld framleis det ho inneheldt før. Ingenting å gjere."
+msgstr ""
+"Plass {slot}: inneheld framleis det ho inneheldt før. Ingenting å gjere."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "Plass {slot}: innhaldet er verken det gamle eller det nye. For å setje ho tilbake som ho var: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"Plass {slot}: innhaldet er verken det gamle eller det nye. For å setje ho "
+"tilbake som ho var: optima-air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -610,6 +678,36 @@ msgstr "opne vindauget"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "firmwareversjon, preset og innstillingar"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "skriv ut tilstanden og dei 23 plassane som JSON"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "endre ei innstilling på pedalen (berre i MANUAL)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "ein av: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0 til 100; routing: {routings}; ir, preamp: on eller off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "endre volumet, low cut eller high cut for ein plass"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0 til 100"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "gjer ein plass til den aktive (berre i MANUAL)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -690,8 +788,12 @@ msgstr "register over prøvefunksjonane"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "Ei skriving til plass {slot} vart ikkje fullført. Pedalen blir late i fred ei stund; køyr deretter: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"Ei skriving til plass {slot} vart ikkje fullført. Pedalen blir late i fred "
+"ei stund; køyr deretter: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -709,8 +811,12 @@ msgstr "byte {byte} utanfor 7 bitar"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "{count} 7-bits byte let att {bits} utfyllingsbitar, enc7 gjev aldri fleire enn 6"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"{count} 7-bits byte let att {bits} utfyllingsbitar, enc7 gjev aldri fleire "
+"enn 6"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -723,8 +829,12 @@ msgstr "ein blokk er {expected} byte, fekk {got}"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "blokksum {sum} ({hex}) utover dei 14 overførte bitane (maks {max}): aldri sett på pedalen, avvist til det er verifisert"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"blokksum {sum} ({hex}) utover dei 14 overførte bitane (maks {max}): aldri "
+"sett på pedalen, avvist til det er verifisert"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -765,13 +875,20 @@ msgstr "byte {byte} utanfor 7 bitar i ein sum på 28 bitar"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
-msgstr "Ei skriving vart avbroten: pedalen blir late i fred i ytterlegare {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
+msgstr ""
+"Ei skriving vart avbroten: pedalen blir late i fred i ytterlegare {seconds} "
+"s."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "“{message}”: ei skrivemelding kan berre sendast av ei fullstendig skriving til ein plass (sikkerheitskopi, journal, tilbakelesing)."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"“{message}”: ei skrivemelding kan berre sendast av ei fullstendig skriving "
+"til ein plass (sikkerheitskopi, journal, tilbakelesing)."
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
@@ -779,13 +896,21 @@ msgstr "Firmwareversjonen er ikkje lesen enno: berre lesing er tillaten."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "Ukjend firmware {found} (protokollen er verifisert på {verified}): berre lesing er tillaten."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"Ukjend firmware {found} (protokollen er verifisert på {verified}): berre "
+"lesing er tillaten."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
-msgstr "“{message}” er ei prøvefunksjon (“{function}”), enno ikkje validert på pedalen."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
+msgstr ""
+"“{message}” er ei prøvefunksjon (“{function}”), enno ikkje validert på "
+"pedalen."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -813,17 +938,29 @@ msgstr "To lesingar av plass {slot} gjev ulike data."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
-msgstr "Ei skriving til plass {slot} vart avbroten: vent ytterlegare {seconds} s før du sender noko."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
+msgstr ""
+"Ei skriving til plass {slot} vart avbroten: vent ytterlegare {seconds} s før "
+"du sender noko."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "Ei skriving til plass {slot} vart avbroten: til den plassen er retta opp, er det den einaste som kan skrivast til."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"Ei skriving til plass {slot} vart avbroten: til den plassen er retta opp, er "
+"det den einaste som kan skrivast til."
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
-msgstr "Skriving avvist: firmwaren er ikkje lesen, eller er ikkje den protokollen er verifisert på."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
+msgstr ""
+"Skriving avvist: firmwaren er ikkje lesen, eller er ikkje den protokollen er "
+"verifisert på."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -853,9 +990,11 @@ msgstr "Kvitteringar for header og footer manglar eller er uventa."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
 msgstr[0] "Etter skrivinga kom namneekkoet {count} gong i staden for éin gong."
-msgstr[1] "Etter skrivinga kom namneekkoet {count} gonger i staden for éin gong."
+msgstr[1] ""
+"Etter skrivinga kom namneekkoet {count} gonger i staden for éin gong."
 
 #: src/optima_air/device.py
 msgid "After the write, the name echo does not match what was sent."
@@ -864,9 +1003,11 @@ msgstr "Etter skrivinga stemmer namneekkoet ikkje med det som vart sendt."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
 msgstr[0] "Etter skrivinga kom plassinfoen {count} gong i staden for éin gong."
-msgstr[1] "Etter skrivinga kom plassinfoen {count} gonger i staden for éin gong."
+msgstr[1] ""
+"Etter skrivinga kom plassinfoen {count} gonger i staden for éin gong."
 
 #: src/optima_air/device.py
 msgid "After the write, the slot info does not match what was sent."
@@ -883,8 +1024,12 @@ msgstr "Samanliknar"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "Plass {slot} i sikkerheitskopien {backup} avvik frå pedalen, men kan ikkje skrivast om slik ho er ({error}). Ingenting vart skrive."
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"Plass {slot} i sikkerheitskopien {backup} avvik frå pedalen, men kan ikkje "
+"skrivast om slik ho er ({error}). Ingenting vart skrive."
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -892,8 +1037,10 @@ msgstr "Gjenopprettar"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
-msgstr "Pedalen oppgir plass {announced} etter at plass {requested} vart førespurd."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
+msgstr ""
+"Pedalen oppgir plass {announced} etter at plass {requested} vart førespurd."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -904,6 +1051,18 @@ msgstr "Inkje ekko frå pedalen på skrivinga av tabell {table}."
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "Ekkoet av tabell {table} avvik frå det som vart sendt."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "Preset {preset} er aktiv: globale innstillingar blir berre endra i MANUAL. Ingenting vart sendt."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "Pedalen behaldt {retained} for {name} i staden for {requested}."
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1012,7 +1171,8 @@ msgstr "Overskrive plass <b>{slot}</b> “{name}” med <b>{file}</b>?"
 
 #: src/optima_air/gui/dialogues.py
 msgid "The current content of the slot will be backed up before the write."
-msgstr "Det noverande innhaldet på plassen blir sikkerheitskopiert før skrivinga."
+msgstr ""
+"Det noverande innhaldet på plassen blir sikkerheitskopiert før skrivinga."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Slot name"
@@ -1076,25 +1236,35 @@ msgstr "Denne sikkerheitskopien kan ikkje brukast: {error}"
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
-msgstr[0] "Setje pedalens {count} plass tilbake til tilstanden i denne sikkerheitskopien?"
-msgstr[1] "Setje pedalens {count} plassar tilbake til tilstanden i denne sikkerheitskopien?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
+msgstr[0] ""
+"Setje pedalens {count} plass tilbake til tilstanden i denne "
+"sikkerheitskopien?"
+msgstr[1] ""
+"Setje pedalens {count} plassar tilbake til tilstanden i denne "
+"sikkerheitskopien?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
-msgstr "Setje pedalens plass {slot} tilbake til tilstanden i denne sikkerheitskopien (“{name}”)?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgstr ""
+"Setje pedalens plass {slot} tilbake til tilstanden i denne sikkerheitskopien "
+"(“{name}”)?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
 msgstr ""
 "{backup}.\n"
 "\n"
-"Berre ein plass som avvik frå sikkerheitskopien blir skriven om, og det noverande innhaldet blir sikkerheitskopiert rett før."
+"Berre ein plass som avvik frå sikkerheitskopien blir skriven om, og det "
+"noverande innhaldet blir sikkerheitskopiert rett før."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1195,18 +1365,32 @@ msgstr "Eksporter som WAV"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "Gjenopprettinga er ferdig. Plassar skrivne om og lesne tilbake identisk: {rewritten}. Berre innstillingar: {settings}. Allereie identiske med sikkerheitskopien: {unchanged}."
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"Gjenopprettinga er ferdig. Plassar skrivne om og lesne tilbake identisk: "
+"{rewritten}. Berre innstillingar: {settings}. Allereie identiske med "
+"sikkerheitskopien: {unchanged}."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "Plass {slot}: etter den avbrotne skrivinga inneheld ho framleis det ho inneheldt før. Ingenting å gjere."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"Plass {slot}: etter den avbrotne skrivinga inneheld ho framleis det ho "
+"inneheldt før. Ingenting å gjere."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "Plass {slot}: etter den avbrotne skrivinga inneheld ho verken det gamle eller det nye innhaldet. Til ho er retta opp, er ho den einaste plassen som kan skrivast til."
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"Plass {slot}: etter den avbrotne skrivinga inneheld ho verken det gamle "
+"eller det nye innhaldet. Til ho er retta opp, er ho den einaste plassen som "
+"kan skrivast til."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1215,8 +1399,12 @@ msgstr "Plass {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "Plass {slot}: “{name}” skriven og lesen tilbake identisk. Tidlegare innhald sikkerheitskopiert i {backup}"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"Plass {slot}: “{name}” skriven og lesen tilbake identisk. Tidlegare innhald "
+"sikkerheitskopiert i {backup}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1225,8 +1413,12 @@ msgstr "Skriv plass {slot}…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "Skrivinga av plass {slot} mislukkast: {reason} Pedalen blir late i fred i {seconds} s, deretter blir tilstanden til plassen kontrollert."
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"Skrivinga av plass {slot} mislukkast: {reason} Pedalen blir late i fred i "
+"{seconds} s, deretter blir tilstanden til plassen kontrollert."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1235,8 +1427,12 @@ msgstr "Sikkerheitskopieringa mislukkast: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "Gjenopprettinga stogga: {reason} Plassane som allereie er handsama, er i orden; tilstanden til pedalen blir lesen på nytt."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"Gjenopprettinga stogga: {reason} Plassane som allereie er handsama, er i "
+"orden; tilstanden til pedalen blir lesen på nytt."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1249,8 +1445,11 @@ msgid "Disconnected: {reason}"
 msgstr "Fråkopla: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
-msgstr "Åtvaring: identifikatoren pedalen oppgav, stemmer ikkje med dataa som vart leste."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
+msgstr ""
+"Åtvaring: identifikatoren pedalen oppgav, stemmer ikkje med dataa som vart "
+"leste."
 
 #: src/optima_air/gui/travail.py
 msgid "Stop requested."
@@ -1291,13 +1490,21 @@ msgstr "Samplingsfrekvens på {rate} Hz: fila vart resampla til {target} kHz."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "Fila varer {duration} ms: berre dei første {count} sampla ({limit} ms) blir behaldne."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"Fila varer {duration} ms: berre dei første {count} sampla ({limit} ms) blir "
+"behaldne."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "Pedalen speler berre av dei første {count} sampla ({limit} ms): resten av denne IR-en blir lagra, men blir ikkje høyrd."
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"Pedalen speler berre av dei første {count} sampla ({limit} ms): resten av "
+"denne IR-en blir lagra, men blir ikkje høyrd."
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1311,8 +1518,14 @@ msgstr "Normaliseringa av {file} overskrid området for flyttal."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "Etter normalisering toppar IR-en på {peak} (vanlege IR-ar held seg under 10): fila har eit svært djupt dykk mellom 400 Hz og 3 kHz, og utgangsnivået kan bli svært høgt."
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"Etter normalisering toppar IR-en på {peak} (vanlege IR-ar held seg under "
+"10): fila har eit svært djupt dykk mellom 400 Hz og 3 kHz, og utgangsnivået "
+"kan bli svært høgt."
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1477,7 +1690,9 @@ msgstr "opplastingshovud: plass utanfor området"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header: MD5 outside lowercase hexadecimal digits"
-msgstr "opplastingshovud: MD5 inneheld noko anna enn heksadesimale siffer med små bokstavar"
+msgstr ""
+"opplastingshovud: MD5 inneheld noko anna enn heksadesimale siffer med små "
+"bokstavar"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header outside the observed form"
@@ -1515,8 +1730,12 @@ msgstr "datablokk: utfylling som ikkje er null utover dei {size} byta i IR-en"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "identifikator {value} utanfor 0..{max}: bit 31 er reservert for fabrikk-IR-ar, ei funksjon som enno ikkje er open"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"identifikator {value} utanfor 0..{max}: bit 31 er reservert for fabrikk-IR-"
+"ar, ei funksjon som enno ikkje er open"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1678,8 +1897,10 @@ msgstr "uventa versjonssvar: {error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "kommando {command}: berre 0x5c (infolesing) og 0x5b (namneekko) bær plassinfo"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"kommando {command}: berre 0x5c (infolesing) og 0x5b (namneekko) bær plassinfo"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1824,8 +2045,12 @@ msgstr "Uleseleg register over prøvefunksjonar: {file} ({error})"
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "Registeret over prøvefunksjonar er låst av ein annan prosess ({file}): prøv igjen når den andre kommandoen er ferdig."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"Registeret over prøvefunksjonar er låst av ein annan prosess ({file}): prøv "
+"igjen når den andre kommandoen er ferdig."
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1850,12 +2075,15 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "Pedalen blir allereie brukt av ein annan instans av optima-air."
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "Låsen er allereie frigjord: ho kan ikkje lenger givast til ein port."
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
-msgstr "Denne låsen høyrer allereie til ein port: ho kan ikkje givast til ein annan."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
+msgstr ""
+"Denne låsen høyrer allereie til ein port: ho kan ikkje givast til ein annan."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1883,8 +2111,12 @@ msgstr "Porten {port} finst ikkje."
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
-msgstr "Tilgang til {port} nekta. Kontroller at du er med i gruppa “audio” (kommando: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
+msgstr ""
+"Tilgang til {port} nekta. Kontroller at du er med i gruppa “audio” "
+"(kommando: id)."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1917,8 +2149,12 @@ msgstr "Skriving til porten {port} mislukkast: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "Tøminga av porten {port} vart avbroten {count} gonger på rad: meldinga er overlevert til kjernen, men avsendinga kunne ikkje ventast på."
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"Tøminga av porten {port} vart avbroten {count} gonger på rad: meldinga er "
+"overlevert til kjernen, men avsendinga kunne ikkje ventast på."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1936,8 +2172,12 @@ msgstr "Lesing frå porten {port} mislukkast: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "Porten {port} rapporterer ikkje tilstanden til inngangen sin ({error}): bytetap kan ikkje oppdagast, stoppar her."
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"Porten {port} rapporterer ikkje tilstanden til inngangen sin ({error}): "
+"bytetap kan ikkje oppdagast, stoppar her."
 
 #: src/optima_air/transport.py
 #, python-brace-format

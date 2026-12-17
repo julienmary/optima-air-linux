@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,8 +78,11 @@ msgstr "billašuvvan várrekopiija nama “{name}”"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
-msgstr "sivva “{reason}” ii leat seamma go várrekopiija {name} sivva, “{expected}”"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
+msgstr ""
+"sivva “{reason}” ii leat seamma go várrekopiija {name} sivva, “{expected}”"
 
 #: src/optima_air/archives.py
 msgid "unreadable date {date!r}"
@@ -104,8 +107,10 @@ msgstr "{field}: vuordojuvvui beaivi, gávnnahuvvui {type}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
-msgstr "{field} ferte sisttisdoallat áigesullo (omd. datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
+msgstr ""
+"{field} ferte sisttisdoallat áigesullo (omd. datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -139,8 +144,12 @@ msgstr "IR lea {expected} byte, gávnnahuvvui {got}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "Slot {slot} lea juo várrekopierejuvvon {backup}:i: várrekopiija čállojuvvo dušše oktii, dagat odđa várrekopiija."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"Slot {slot} lea juo várrekopierejuvvon {backup}:i: várrekopiija čállojuvvo "
+"dušše oktii, dagat odđa várrekopiija."
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -166,7 +175,8 @@ msgstr "Ii sáhte rehkenastit sigelta: {error}"
 #: src/optima_air/archives.py
 #, python-brace-format
 msgid "Slot record altered or damaged: {file} (wrong seal)"
-msgstr "Slot-čállosa lea rievdaduvvon dahje billašuvvan: {file} (boasttu sigel)"
+msgstr ""
+"Slot-čállosa lea rievdaduvvon dahje billašuvvan: {file} (boasttu sigel)"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -230,7 +240,8 @@ msgstr "Boasttu čiehkárbáddi: {file} ii geavahuvvo."
 #: src/optima_air/archives.py
 #, python-brace-format
 msgid "identifier recomputed as {computed}, the record says {recorded}"
-msgstr "identifikáhtor rehkenastojuvvui ođđasit {computed}, čállosis lea {recorded}"
+msgstr ""
+"identifikáhtor rehkenastojuvvui ođđasit {computed}, čállosis lea {recorded}"
 
 #: src/optima_air/cli.py
 msgid "Active slot"
@@ -251,8 +262,12 @@ msgstr "“{text}” ii leat slot-nummir"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "Čálus slot {slot}:ii gaskkalduhttojuvvui: pedála báhcá ovtta {seconds} s ain. Dasto ruovdde: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"Čálus slot {slot}:ii gaskkalduhttojuvvui: pedála báhcá ovtta {seconds} s "
+"ain. Dasto ruovdde: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +318,41 @@ msgid "Preamp: off"
 msgstr "Preamp: olggos"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: “{value}” ii leat ollesnummir 0 ja 100 gaskkas"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: “{value}” ii leat okta dain: {choices}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: “{value}” ii leat on iige off"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "Slot {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "Aktiivvalaš slot: {slot} “{name}”"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "Namma"
 
@@ -322,20 +372,16 @@ msgstr "Vuolit čuohppan"
 msgid "High cut"
 msgstr "Alit čuohppan"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "Váruhus: identifikáhtor maid pedála almmuhii ({announced}) ii leat seamma go lohkkojuvvon dáhtát ({computed}), vaikko lohkkojuvvui ođđasit. Várrekopiija dahkko dattetge."
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"Váruhus: identifikáhtor maid pedála almmuhii ({announced}) ii leat seamma go "
+"lohkkojuvvon dáhtát ({computed}), vaikko lohkkojuvvui ođđasit. Várrekopiija "
+"dahkko dattetge."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -382,8 +428,10 @@ msgstr[1] "Váruhus: {count} SysEx massojuvvui vuostáiválddi áigge."
 #, python-brace-format
 msgid "Warning: {count} input buffer overflow, bytes were lost."
 msgid_plural "Warning: {count} input buffer overflows, bytes were lost."
-msgstr[0] "Váruhus: sisabuffer ollii {count} geardde dievvai, bytet massojuvvojedje."
-msgstr[1] "Váruhus: sisabuffer ollii {count} geardde dievvai, bytet massojuvvojedje."
+msgstr[0] ""
+"Váruhus: sisabuffer ollii {count} geardde dievvai, bytet massojuvvojedje."
+msgstr[1] ""
+"Váruhus: sisabuffer ollii {count} geardde dievvai, bytet massojuvvojedje."
 
 #: src/optima_air/cli.py
 msgid "y"
@@ -413,7 +461,8 @@ msgstr "Gaskkalduhttojuvvui: ii maidege sáddejuvvon."
 
 #: src/optima_air/cli.py
 msgid "Announcement already sent by the connection sequence: not sent twice."
-msgstr "Almmuhus lea juo sáddejuvvon oktavuođa čuovvusii: ii sáddejuvvo guktii."
+msgstr ""
+"Almmuhus lea juo sáddejuvvon oktavuođa čuovvusii: ii sáddejuvvo guktii."
 
 #: src/optima_air/cli.py
 msgid "Announcement sent: answer received"
@@ -485,8 +534,12 @@ msgstr "Lohkan: {done} / {total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "Váruhus: slot {slot} identifikáhtor ii leat seamma go lohkkojuvvon dáhtát, vaikko lohkkojuvvui ođđasit. Várrekopierejuvvui dattetge."
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"Váruhus: slot {slot} identifikáhtor ii leat seamma go lohkkojuvvon dáhtát, "
+"vaikko lohkkojuvvui ođđasit. Várrekopierejuvvui dattetge."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -519,10 +572,20 @@ msgstr "--name guoská dušše ovtta slot máhcahit."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "Máhcahit pedála várrekopiija {backup} dillái ({count} slot)? Dušše slot mat eai leat seamma čállojuvvojit ođđasit, maŋŋá go sisdoallu lea várrekopierejuvvon."
-msgstr[1] "Máhcahit pedála várrekopiija {backup} dillái ({count} slot)? Dušše slot mat eai leat seamma čállojuvvojit ođđasit, maŋŋá go sisdoallu lea várrekopierejuvvon."
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"Máhcahit pedála várrekopiija {backup} dillái ({count} slot)? Dušše slot mat "
+"eai leat seamma čállojuvvojit ođđasit, maŋŋá go sisdoallu lea "
+"várrekopierejuvvon."
+msgstr[1] ""
+"Máhcahit pedála várrekopiija {backup} dillái ({count} slot)? Dušše slot mat "
+"eai leat seamma čállojuvvojit ođđasit, maŋŋá go sisdoallu lea "
+"várrekopierejuvvon."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -547,12 +610,14 @@ msgstr "Slot mat leat juo seamma go várrekopiija: {slots}"
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Rewrite slot {slot} “{current}” from the backup {backup} (“{name}”)?"
-msgstr "Čállet slot {slot} “{current}” ođđasit várrekopiijas {backup} (“{name}”)?"
+msgstr ""
+"Čállet slot {slot} “{current}” ođđasit várrekopiijas {backup} (“{name}”)?"
 
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot} restored from {backup}, then read back identical."
-msgstr "Slot {slot} máhcahuvvui {backup}:s, ja lei seamma ođđasit lohkkodettiin."
+msgstr ""
+"Slot {slot} máhcahuvvui {backup}:s, ja lei seamma ođđasit lohkkodettiin."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -566,7 +631,8 @@ msgstr "Ii gaskkalduhttojuvvon čálus."
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
 msgid "Slot {slot}: the interrupted write had completed. Nothing to do."
-msgstr "Slot {slot}: gaskkalduhttojuvvon čálus lei gárvvis. Ii mihkkige dahkat."
+msgstr ""
+"Slot {slot}: gaskkalduhttojuvvon čálus lei gárvvis. Ii mihkkige dahkat."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -575,8 +641,12 @@ msgstr "Slot {slot}: das lea ain dat mii das lei ovdal. Ii mihkkige dahkat."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "Slot {slot}: dan sisdoallu ii leat boares iige ođđa. Máhcahit dan ovddeš dillái: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"Slot {slot}: dan sisdoallu ii leat boares iige ođđa. Máhcahit dan ovddeš "
+"dillái: optima-air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -610,6 +680,36 @@ msgstr "rahpat ráiddu"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "firmware-veršuvdna, preset ja heivehusat"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "prentte dili ja 23 slota JSON-hámis"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "rievdadit pedála heivehusa (dušše MANUAL:s)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "okta dain: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0 gitta 100; routing: {routings}; ir, preamp: on dahje off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "rievdadit slota jietnadási, vuolit čuohppama dahje alit čuohppama"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0 gitta 100"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "dahkat slota aktiivan (dušše MANUAL:s)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -690,8 +790,12 @@ msgstr "geahččalandoaimmaid registtar"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "Čálus slot {slot}:ii báhtai gárvvihis. Pedála báhcá soames áiggi; dasto ruovdde: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"Čálus slot {slot}:ii báhtai gárvvihis. Pedála báhcá soames áiggi; dasto "
+"ruovdde: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -709,8 +813,12 @@ msgstr "byte {byte} lea olggobealde 7 bihtta"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "{count} 7-bihtta byte guođđá {bits} deaddobihtta, enc7 ii goassige duddjo eambbo go 6"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"{count} 7-bihtta byte guođđá {bits} deaddobihtta, enc7 ii goassige duddjo "
+"eambbo go 6"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -723,8 +831,12 @@ msgstr "blohkka lea {expected} byte, gávnnahuvvui {got}"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "blohka {sum} ({hex}) summa lea badjel sirdojuvvon 14 bihtta (max {max}): ii goassige oidnon pedálas, hilgojuvvo dassážii go dohkkehuvvo"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"blohka {sum} ({hex}) summa lea badjel sirdojuvvon 14 bihtta (max {max}): ii "
+"goassige oidnon pedálas, hilgojuvvo dassážii go dohkkehuvvo"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -765,27 +877,42 @@ msgstr "byte {byte} lea olggobealde 7 bihtta 28-bihtta summas"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
 msgstr "Čálus gaskkalduhttojuvvui: pedála báhcá ovtta {seconds} s ain."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "“{message}”: čállinreive sáddejuvvo dušše ollis slot-čállinis (várrekopiija, journála, ođđasit lohkan)."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"“{message}”: čállinreive sáddejuvvo dušše ollis slot-čállinis (várrekopiija, "
+"journála, ođđasit lohkan)."
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
-msgstr "Firmware-veršuvdna ii leat vel lohkkojuvvon: dušše lohkan lea sihkkelastojuvvon."
+msgstr ""
+"Firmware-veršuvdna ii leat vel lohkkojuvvon: dušše lohkan lea "
+"sihkkelastojuvvon."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "Dovdameahttun firmware {found} (protokolla dohkkehuvvui {verified}:s): dušše lohkan lea sihkkelastojuvvon."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"Dovdameahttun firmware {found} (protokolla dohkkehuvvui {verified}:s): dušše "
+"lohkan lea sihkkelastojuvvon."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
-msgstr "“{message}” lea geahččalandoaibma (“{function}”), mii ii leat vel dohkkehuvvon pedálas."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
+msgstr ""
+"“{message}” lea geahččalandoaibma (“{function}”), mii ii leat vel "
+"dohkkehuvvon pedálas."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -813,17 +940,29 @@ msgstr "Guokte lohkama slot {slot}:s addet iešguđetlágan dáhtá."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
-msgstr "Čálus slot {slot}:ii gaskkalduhttojuvvui: vuordde ovtta {seconds} s ain ovdal go sádde maidige."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
+msgstr ""
+"Čálus slot {slot}:ii gaskkalduhttojuvvui: vuordde ovtta {seconds} s ain "
+"ovdal go sádde maidige."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "Čálus slot {slot}:ii gaskkalduhttojuvvui: dassážii go dat slot lea divvojuvvon, dat lea áidna maid sáhttá čállit."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"Čálus slot {slot}:ii gaskkalduhttojuvvui: dassážii go dat slot lea "
+"divvojuvvon, dat lea áidna maid sáhttá čállit."
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
-msgstr "Čálus hilgojuvvui: firmware ii lean lohkkojuvvon, dahje dat ii leat dat veršuvdna masa protokolla dohkkehuvvui."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
+msgstr ""
+"Čálus hilgojuvvui: firmware ii lean lohkkojuvvon, dahje dat ii leat dat "
+"veršuvdna masa protokolla dohkkehuvvui."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -853,7 +992,8 @@ msgstr "Bajilčála ja vuolilčála nanneemat váilot dahje eai vuordojuvvon."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
 msgstr[0] "Čállima maŋŋá nama ekko bođii {count} geardde ovtta gerddi baikkis."
 msgstr[1] "Čállima maŋŋá nama ekko bođii {count} geardde ovtta gerddi baikkis."
 
@@ -864,9 +1004,12 @@ msgstr "Čállima maŋŋá nama ekko ii leat seamma go dat mii sáddejuvvui."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
-msgstr[0] "Čállima maŋŋá slot dieđut bohte {count} geardde ovtta gerddi baikkis."
-msgstr[1] "Čállima maŋŋá slot dieđut bohte {count} geardde ovtta gerddi baikkis."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
+msgstr[0] ""
+"Čállima maŋŋá slot dieđut bohte {count} geardde ovtta gerddi baikkis."
+msgstr[1] ""
+"Čállima maŋŋá slot dieđut bohte {count} geardde ovtta gerddi baikkis."
 
 #: src/optima_air/device.py
 msgid "After the write, the slot info does not match what was sent."
@@ -883,8 +1026,12 @@ msgstr "Veardádallá"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "Várrekopiija {backup} slot {slot} lea earálágan go pedála, muhto ii sáhte čállojuvvot ođđasit dego lea ({error}). Ii maidege čállojuvvon."
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"Várrekopiija {backup} slot {slot} lea earálágan go pedála, muhto ii sáhte "
+"čállojuvvot ođđasit dego lea ({error}). Ii maidege čállojuvvon."
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -892,7 +1039,8 @@ msgstr "Máhcaheapmi"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
 msgstr "Pedála almmuha slot {announced} maŋŋá go slot {requested} bivdojuvvui."
 
 #: src/optima_air/device.py
@@ -904,6 +1052,18 @@ msgstr "Pedála ii addán ekko tabeallaid {table} čállimii."
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "Tabeallaid {table} ekko lea earálágan go dat mii sáddejuvvui."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "Preset {preset} lea aktiivvalaš: globála heivehusat rievdaduvvojit dušše MANUAL:s. Mihkkege ii sáddejuvvon."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "Pedála doalai {retained} {name} várás {requested} baikkis."
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1076,13 +1236,15 @@ msgstr "Dát várrekopiija ii sáhte geavahuvvot: {error}"
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
 msgstr[0] "Máhcahit pedála {count} slot dán várrekopiija dillái?"
 msgstr[1] "Máhcahit pedála {count} slot dán várrekopiija dillái?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
 msgstr "Máhcahit pedála slot {slot} dán várrekopiija (“{name}”) dillái?"
 
 #: src/optima_air/gui/dialogues.py
@@ -1090,8 +1252,13 @@ msgstr "Máhcahit pedála slot {slot} dán várrekopiija (“{name}”) dillái?
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}.\n\nDušše slot mii lea earálágan go várrekopiija čállojuvvo ođđasit, ja dan dálá sisdoallu várrekopierejuvvo juste ovdal dan."
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}.\n"
+"\n"
+"Dušše slot mii lea earálágan go várrekopiija čállojuvvo ođđasit, ja dan dálá "
+"sisdoallu várrekopierejuvvo juste ovdal dan."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1192,18 +1359,31 @@ msgstr "Exporte WAV:ran"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "Máhcaheapmi gárvvis. Slot mat čállojuvvojedje ođđasit ja ledje seamma lohkkodettiin: {rewritten}. Dušše heivehusat: {settings}. Juo seamma go várrekopiija: {unchanged}."
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"Máhcaheapmi gárvvis. Slot mat čállojuvvojedje ođđasit ja ledje seamma "
+"lohkkodettiin: {rewritten}. Dušše heivehusat: {settings}. Juo seamma go "
+"várrekopiija: {unchanged}."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "Slot {slot}: gaskkalduhttojuvvon čállima maŋŋá das lea ain dat mii das lei ovdal. Ii mihkkige dahkat."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"Slot {slot}: gaskkalduhttojuvvon čállima maŋŋá das lea ain dat mii das lei "
+"ovdal. Ii mihkkige dahkat."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "Slot {slot}: gaskkalduhttojuvvon čállima maŋŋá dan sisdoallu ii leat boares iige ođđa. Dassážii go dat divvojuvvo, dat lea áidna slot maid sáhttá čállit."
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"Slot {slot}: gaskkalduhttojuvvon čállima maŋŋá dan sisdoallu ii leat boares "
+"iige ođđa. Dassážii go dat divvojuvvo, dat lea áidna slot maid sáhttá čállit."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1212,8 +1392,12 @@ msgstr "Slot {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "Slot {slot}: “{name}” čállojuvvui ja lei seamma ođđasit lohkkodettiin. Ovddit sisdoallu várrekopierejuvvui {backup}:i"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"Slot {slot}: “{name}” čállojuvvui ja lei seamma ođđasit lohkkodettiin. "
+"Ovddit sisdoallu várrekopierejuvvui {backup}:i"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1222,8 +1406,12 @@ msgstr "Čállá slot {slot}…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "Slot {slot} čállin ii lihkostuvvan: {reason} Pedála báhcá {seconds} s, ja dasto iskkahuvvo slot dilli."
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"Slot {slot} čállin ii lihkostuvvan: {reason} Pedála báhcá {seconds} s, ja "
+"dasto iskkahuvvo slot dilli."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1232,8 +1420,12 @@ msgstr "Várrekopierem ii lihkostuvvan: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "Máhcaheapmi bisánii: {reason} Slot mat leat juo gieldojuvvon leat ortnegis; pedála dilli lohkkojuvvo ođđasit."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"Máhcaheapmi bisánii: {reason} Slot mat leat juo gieldojuvvon leat ortnegis; "
+"pedála dilli lohkkojuvvo ođđasit."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1246,8 +1438,11 @@ msgid "Disconnected: {reason}"
 msgstr "Čadnojuvvon eret: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
-msgstr "Váruhus: identifikáhtor maid pedála almmuhii ii leat seamma go lohkkojuvvon dáhtát."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
+msgstr ""
+"Váruhus: identifikáhtor maid pedála almmuhii ii leat seamma go lohkkojuvvon "
+"dáhtát."
 
 #: src/optima_air/gui/travail.py
 msgid "Stop requested."
@@ -1284,17 +1479,26 @@ msgstr "Fiilla sisttisdoallá ii-ráddjejuvvon sámpalid: {file}"
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Sample rate of {rate} Hz: the file was resampled to {target} kHz."
-msgstr "Sámpalanfrekveansa {rate} Hz: fiilla lea ođđasit sámpaluvvon {target} kHz:ii."
+msgstr ""
+"Sámpalanfrekveansa {rate} Hz: fiilla lea ođđasit sámpaluvvon {target} kHz:ii."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "Fiilla bistá {duration} ms: dušše vuosttaš {count} sámpala ({limit} ms) doalahuvvojit."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"Fiilla bistá {duration} ms: dušše vuosttaš {count} sámpala ({limit} ms) "
+"doalahuvvojit."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "Pedála čuojaha dušše vuosttaš {count} sámpala ({limit} ms): dán IR:a eará oassi vurkejuvvo muhto ii gullo."
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"Pedála čuojaha dušše vuosttaš {count} sámpala ({limit} ms): dán IR:a eará "
+"oassi vurkejuvvo muhto ii gullo."
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1308,8 +1512,14 @@ msgstr "{file} normaliseren joavdá badjel jorgalanlohkuid viidodaga."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "Normaliserema maŋŋá IR badjelmearri lea {peak} (dábálaš IR:at orrot vuolil 10): fiillas lea hui čielgas luovva 400 Hz ja 3 kHz gaskkas, ja olggosčuovvaga dássi sáhttá leat hui alit."
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"Normaliserema maŋŋá IR badjelmearri lea {peak} (dábálaš IR:at orrot vuolil "
+"10): fiillas lea hui čielgas luovva 400 Hz ja 3 kHz gaskkas, ja "
+"olggosčuovvaga dássi sáhttá leat hui alit."
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1466,7 +1676,9 @@ msgstr "billašuvvan slot-namma"
 
 #: src/optima_air/messages_emission.py
 msgid "identifier with bit 31 set (factory IR): function not yet open"
-msgstr "identifikáhtor mas lea bihtta 31 biddjojuvvon (fabrihkka-IR): doaibma ii leat vel rabas"
+msgstr ""
+"identifikáhtor mas lea bihtta 31 biddjojuvvon (fabrihkka-IR): doaibma ii "
+"leat vel rabas"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header: slot out of range"
@@ -1512,8 +1724,12 @@ msgstr "dáhtáblohkka: ii-nolla deaddu IR {size} byte maŋŋá"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "identifikáhtor {value} lea olggobealde 0..{max}: bihtta 31 lea várrejuvvon fabrihkka-IR:aide, doaibma ii leat vel rabas"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"identifikáhtor {value} lea olggobealde 0..{max}: bihtta 31 lea várrejuvvon "
+"fabrihkka-IR:aide, doaibma ii leat vel rabas"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1675,8 +1891,11 @@ msgstr "vuordemeahttun veršuvdnavástádus: {error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "reive {command}: dušše 0x5c (dieđuid lohkan) ja 0x5b (nama ekko) guddet slot dieđuid"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"reive {command}: dušše 0x5c (dieđuid lohkan) ja 0x5b (nama ekko) guddet slot "
+"dieđuid"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1821,8 +2040,12 @@ msgstr "Lohkemeahttun geahččalanregisttar: {file} ({error})"
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "Geahččalanregisttar lea lohkkaduvvon eará proseassas ({file}): geahččal ođđasit go nubbi reive lea gárvvis."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"Geahččalanregisttar lea lohkkaduvvon eará proseassas ({file}): geahččal "
+"ođđasit go nubbi reive lea gárvvis."
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1847,11 +2070,13 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "Pedála lea juo geavahusas optima-air eará veršuvnnas."
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "Lohkki lea juo luoitojuvvon: ii šat sáhte addit ossui."
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
 msgstr "Dát lohkki gullá juo ovtta ossui: ii sáhte addit nubbái."
 
 #: src/optima_air/transport.py
@@ -1880,8 +2105,11 @@ msgstr "Ossi {port} ii gávdno."
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
-msgstr "Beassan biehttaluvvui {port}:i. Iska ahte leat joavkkus “audio” (reive: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
+msgstr ""
+"Beassan biehttaluvvui {port}:i. Iska ahte leat joavkkus “audio” (reive: id)."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1914,8 +2142,12 @@ msgstr "Čálus osi {port}:ii ii lihkostuvvan: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "Osi {port} gearggusmahttin gaskkalduhttojuvvui {count} geardde čuovvovaččat: reive lea addojuvvon ytimii, muhto dan vuolggaha ii sáhttán vuordit."
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"Osi {port} gearggusmahttin gaskkalduhttojuvvui {count} geardde čuovvovaččat: "
+"reive lea addojuvvon ytimii, muhto dan vuolggaha ii sáhttán vuordit."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1933,8 +2165,12 @@ msgstr "Lohkan osis {port} ii lihkostuvvan: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "Ossi {port} ii dieđit sisa dili ({error}): byte-massin ii sáhte gávdnot, bisána dás."
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"Ossi {port} ii dieđit sisa dili ({error}): byte-massin ii sáhte gávdnot, "
+"bisána dás."
 
 #: src/optima_air/transport.py
 #, python-brace-format

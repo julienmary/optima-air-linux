@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,8 +78,11 @@ msgstr "hibás biztonsági mentés neve: “{name}”"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
-msgstr "a(z) “{reason}” ok eltér a(z) {name} biztonsági mentés okától: “{expected}”"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
+msgstr ""
+"a(z) “{reason}” ok eltér a(z) {name} biztonsági mentés okától: “{expected}”"
 
 #: src/optima_air/archives.py
 msgid "unreadable date {date!r}"
@@ -104,8 +107,10 @@ msgstr "{field}: dátum várt, ez érkezett: {type}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
-msgstr "{field}: időzóna megadása kötelező (például datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
+msgstr ""
+"{field}: időzóna megadása kötelező (például datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -139,8 +144,12 @@ msgstr "egy IR {expected} bájt, ez érkezett: {got}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "a(z) {slot}. memóriahely már mentve van ide: {backup}: egy biztonsági mentés csak egyszer íródik, készítsen újat."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"a(z) {slot}. memóriahely már mentve van ide: {backup}: egy biztonsági mentés "
+"csak egyszer íródik, készítsen újat."
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -186,7 +195,9 @@ msgstr "“{field}” mező: egész szám vagy null várt"
 #: src/optima_air/archives.py
 #, python-brace-format
 msgid "record of slot {record} filed under slot {slot}"
-msgstr "a(z) {record}. memóriahely rekordja a(z) {slot}. memóriahely alatt van tárolva"
+msgstr ""
+"a(z) {record}. memóriahely rekordja a(z) {slot}. memóriahely alatt van "
+"tárolva"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -251,8 +262,12 @@ msgstr "A(z) “{text}” nem memóriahely-szám"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "A(z) {slot}. memóriahely írása megszakadt: a pedált még {seconds} mp-ig békén hagyjuk. Ezután futtassa: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"A(z) {slot}. memóriahely írása megszakadt: a pedált még {seconds} mp-ig "
+"békén hagyjuk. Ezután futtassa: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +318,41 @@ msgid "Preamp: off"
 msgstr "Előerősítő: ki"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: “{value}” nem 0 és 100 közötti egész szám"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: “{value}” nem tartozik a következők közé: {choices}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: “{value}” sem on, sem off"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "Memóriahely {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "Aktív memóriahely: {slot} “{name}”"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "Név"
 
@@ -322,20 +372,16 @@ msgstr "Mélyvágás"
 msgid "High cut"
 msgstr "Magasvágás"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "Figyelem: a pedál által jelzett azonosító ({announced}) nem egyezik az olvasott adattal ({computed}), újraolvasás után sem. A biztonsági mentés ennek ellenére elkészül."
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"Figyelem: a pedál által jelzett azonosító ({announced}) nem egyezik az "
+"olvasott adattal ({computed}), újraolvasás után sem. A biztonsági mentés "
+"ennek ellenére elkészül."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -413,7 +459,8 @@ msgstr "Megszakítva: semmi sem lett elküldve."
 
 #: src/optima_air/cli.py
 msgid "Announcement already sent by the connection sequence: not sent twice."
-msgstr "A bejelentést a csatlakozási sorozat már elküldte: nem küldjük el kétszer."
+msgstr ""
+"A bejelentést a csatlakozási sorozat már elküldte: nem küldjük el kétszer."
 
 #: src/optima_air/cli.py
 msgid "Announcement sent: answer received"
@@ -441,7 +488,8 @@ msgstr "A “trials {action}” egy funkció nevét várja."
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Name “{name}” refused ({error}). Give one with --name."
-msgstr "A(z) “{name}” név elutasítva ({error}). Adjon meg egyet a --name kapcsolóval."
+msgstr ""
+"A(z) “{name}” név elutasítva ({error}). Adjon meg egyet a --name kapcsolóval."
 
 #: src/optima_air/cli.py src/optima_air/gui/dialogues.py
 #, python-brace-format
@@ -451,7 +499,8 @@ msgstr "Figyelem: {warning}"
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Overwrite slot {slot} “{current}” with “{name}” ({file})?"
-msgstr "Felülírja a(z) {slot}. memóriahelyet (“{current}”) ezzel: “{name}” ({file})?"
+msgstr ""
+"Felülírja a(z) {slot}. memóriahelyet (“{current}”) ezzel: “{name}” ({file})?"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -485,8 +534,12 @@ msgstr "Olvasás: {done} / {total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "Figyelem: a(z) {slot}. memóriahelyhez jelzett azonosító nem egyezik az olvasott adattal, újraolvasás után sem. Ennek ellenére mentésre kerül."
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"Figyelem: a(z) {slot}. memóriahelyhez jelzett azonosító nem egyezik az "
+"olvasott adattal, újraolvasás után sem. Ennek ellenére mentésre kerül."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -519,10 +572,20 @@ msgstr "A --name csak egyetlen memóriahely visszaállítására vonatkozik."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "Visszaállítja a pedált a(z) {backup} biztonsági mentés állapotára ({count} memóriahely)? Csak az eltérő memóriahelyek íródnak újra, tartalmuk előzetes mentése után."
-msgstr[1] "Visszaállítja a pedált a(z) {backup} biztonsági mentés állapotára ({count} memóriahely)? Csak az eltérő memóriahelyek íródnak újra, tartalmuk előzetes mentése után."
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"Visszaállítja a pedált a(z) {backup} biztonsági mentés állapotára ({count} "
+"memóriahely)? Csak az eltérő memóriahelyek íródnak újra, tartalmuk előzetes "
+"mentése után."
+msgstr[1] ""
+"Visszaállítja a pedált a(z) {backup} biztonsági mentés állapotára ({count} "
+"memóriahely)? Csak az eltérő memóriahelyek íródnak újra, tartalmuk előzetes "
+"mentése után."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -547,12 +610,16 @@ msgstr "A biztonsági mentéssel már azonos memóriahelyek: {slots}"
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Rewrite slot {slot} “{current}” from the backup {backup} (“{name}”)?"
-msgstr "Újraírja a(z) {slot}. memóriahelyet (“{current}”) a(z) {backup} biztonsági mentésből (“{name}”)?"
+msgstr ""
+"Újraírja a(z) {slot}. memóriahelyet (“{current}”) a(z) {backup} biztonsági "
+"mentésből (“{name}”)?"
 
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot} restored from {backup}, then read back identical."
-msgstr "A(z) {slot}. memóriahely visszaállítva innen: {backup}, majd azonosan visszaolvasva."
+msgstr ""
+"A(z) {slot}. memóriahely visszaállítva innen: {backup}, majd azonosan "
+"visszaolvasva."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -575,8 +642,12 @@ msgstr "Memóriahely {slot}: még mindig a korábbi tartalmat őrzi. Nincs teend
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "Memóriahely {slot}: tartalma sem a régi, sem az új. Az eredeti állapot visszaállításához: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"Memóriahely {slot}: tartalma sem a régi, sem az új. Az eredeti állapot "
+"visszaállításához: optima-air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -610,6 +681,36 @@ msgstr "az ablak megnyitása"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "firmware-verzió, előbeállítás és beállítások"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "az állapot és a 23 memóriahely kiírása JSON-ként"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "a pedál egy beállításának módosítása (csak MANUAL módban)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "a következők egyike: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0-tól 100-ig; routing: {routings}; ir, preamp: on vagy off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "egy memóriahely hangerejének, mélyvágásának vagy magasvágásának módosítása"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0-tól 100-ig"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "egy memóriahely aktívvá tétele (csak MANUAL módban)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -690,8 +791,12 @@ msgstr "a kísérleti funkciók nyilvántartása"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "A(z) {slot}. memóriahely írása félbemaradt. A pedált egy ideig békén hagyjuk; ezután futtassa: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"A(z) {slot}. memóriahely írása félbemaradt. A pedált egy ideig békén "
+"hagyjuk; ezután futtassa: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -709,8 +814,12 @@ msgstr "a(z) {byte} bájt túllépi a 7 bitet"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "{count} 7 bites bájt {bits} kitöltő bitet hagy, az enc7 soha nem állít elő 6-nál többet"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"{count} 7 bites bájt {bits} kitöltő bitet hagy, az enc7 soha nem állít elő 6-"
+"nál többet"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -723,8 +832,12 @@ msgstr "egy blokk {expected} bájt, ez érkezett: {got}"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "a(z) {sum} ({hex}) blokkösszeg meghaladja a 14 átvitt bitet (max {max}): a pedálon sosem látták, ellenőrzésig elutasítva"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"a(z) {sum} ({hex}) blokkösszeg meghaladja a 14 átvitt bitet (max {max}): a "
+"pedálon sosem látták, ellenőrzésig elutasítva"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -765,13 +878,18 @@ msgstr "a(z) {byte} bájt túllépi a 7 bitet egy 28 bites összegben"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
 msgstr "Egy írás megszakadt: a pedált még {seconds} mp-ig békén hagyjuk."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "“{message}”: írási üzenetet csak teljes memóriahely-írás küldhet (biztonsági mentés, napló, visszaolvasás)."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"“{message}”: írási üzenetet csak teljes memóriahely-írás küldhet (biztonsági "
+"mentés, napló, visszaolvasás)."
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
@@ -779,13 +897,21 @@ msgstr "A firmware verzióját még nem olvasták be: csak olvasás engedélyeze
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "Ismeretlen firmware: {found} (a protokoll ezen ellenőrzött: {verified}): csak olvasás engedélyezett."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"Ismeretlen firmware: {found} (a protokoll ezen ellenőrzött: {verified}): "
+"csak olvasás engedélyezett."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
-msgstr "A(z) “{message}” kísérleti funkció (“{function}”), amelyet a pedálon még nem hagytak jóvá."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
+msgstr ""
+"A(z) “{message}” kísérleti funkció (“{function}”), amelyet a pedálon még nem "
+"hagytak jóvá."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -795,7 +921,8 @@ msgstr "“{message}”: csak olvasás küldhető el újra."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "No answer from the pedal to “{message}” after {count} attempts."
-msgstr "A pedál nem válaszol a(z) “{message}” üzenetre {count} próbálkozás után."
+msgstr ""
+"A pedál nem válaszol a(z) “{message}” üzenetre {count} próbálkozás után."
 
 #: src/optima_air/device.py
 msgid "The pedal keeps sending SysEx without a break."
@@ -813,22 +940,35 @@ msgstr "A(z) {slot}. memóriahely két olvasása eltérő adatot ad."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
-msgstr "A(z) {slot}. memóriahely írása megszakadt: várjon még {seconds} mp-et bármi küldése előtt."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
+msgstr ""
+"A(z) {slot}. memóriahely írása megszakadt: várjon még {seconds} mp-et bármi "
+"küldése előtt."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "A(z) {slot}. memóriahely írása megszakadt: amíg ezt a memóriahelyet nem hozzák rendbe, ez az egyetlen, amelyre írni lehet."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"A(z) {slot}. memóriahely írása megszakadt: amíg ezt a memóriahelyet nem "
+"hozzák rendbe, ez az egyetlen, amelyre írni lehet."
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
-msgstr "Írás elutasítva: a firmware-t nem olvasták be, vagy nem az, amelyen a protokollt ellenőrizték."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
+msgstr ""
+"Írás elutasítva: a firmware-t nem olvasták be, vagy nem az, amelyen a "
+"protokollt ellenőrizték."
 
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, slot {slot} does not hold what was sent."
-msgstr "Az írás után a(z) {slot}. memóriahely nem azt tartalmazza, amit elküldtek."
+msgstr ""
+"Az írás után a(z) {slot}. memóriahely nem azt tartalmazza, amit elküldtek."
 
 #: src/optima_air/device.py
 msgid "The pedal reports an error while writing the IR."
@@ -853,9 +993,12 @@ msgstr "A fejléc és a lábléc visszaigazolása hiányzik vagy váratlan."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
-msgstr[0] "Az írás után a név visszhangja {count} alkalommal érkezett egy helyett."
-msgstr[1] "Az írás után a név visszhangja {count} alkalommal érkezett egy helyett."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
+msgstr[0] ""
+"Az írás után a név visszhangja {count} alkalommal érkezett egy helyett."
+msgstr[1] ""
+"Az írás után a név visszhangja {count} alkalommal érkezett egy helyett."
 
 #: src/optima_air/device.py
 msgid "After the write, the name echo does not match what was sent."
@@ -864,9 +1007,14 @@ msgstr "Az írás után a név visszhangja nem egyezik az elküldöttel."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
-msgstr[0] "Az írás után a memóriahely-információ {count} alkalommal érkezett egy helyett."
-msgstr[1] "Az írás után a memóriahely-információ {count} alkalommal érkezett egy helyett."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
+msgstr[0] ""
+"Az írás után a memóriahely-információ {count} alkalommal érkezett egy "
+"helyett."
+msgstr[1] ""
+"Az írás után a memóriahely-információ {count} alkalommal érkezett egy "
+"helyett."
 
 #: src/optima_air/device.py
 msgid "After the write, the slot info does not match what was sent."
@@ -883,8 +1031,12 @@ msgstr "Összehasonlítás"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "A(z) {backup} biztonsági mentés {slot}. memóriahelye eltér a pedálétól, de így nem írható újra ({error}). Semmi sem lett írva."
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"A(z) {backup} biztonsági mentés {slot}. memóriahelye eltér a pedálétól, de "
+"így nem írható újra ({error}). Semmi sem lett írva."
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -892,8 +1044,11 @@ msgstr "Visszaállítás"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
-msgstr "A pedál a(z) {announced}. memóriahelyet jelzi a(z) {requested}. memóriahely kérése után."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
+msgstr ""
+"A pedál a(z) {announced}. memóriahelyet jelzi a(z) {requested}. memóriahely "
+"kérése után."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -904,6 +1059,18 @@ msgstr "A pedál nem visszhangozza a(z) {table} tábla írását."
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "A(z) {table} tábla visszhangja eltér az elküldöttől."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "A(z) {preset} előbeállítás aktív: a globális beállítások csak MANUAL módban módosíthatók. Semmi sem lett elküldve."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "A pedál {retained} értéket tartott meg a(z) {name} esetében a kért {requested} helyett."
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1008,7 +1175,8 @@ msgstr "WAV betöltése"
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Overwrite slot <b>{slot}</b> “{name}” with <b>{file}</b>?"
-msgstr "Felülírja a(z) <b>{slot}</b>. memóriahelyet (“{name}”) ezzel: <b>{file}</b>?"
+msgstr ""
+"Felülírja a(z) <b>{slot}</b>. memóriahelyet (“{name}”) ezzel: <b>{file}</b>?"
 
 #: src/optima_air/gui/dialogues.py
 msgid "The current content of the slot will be backed up before the write."
@@ -1076,22 +1244,33 @@ msgstr "Ez a biztonsági mentés nem használható: {error}"
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
-msgstr[0] "Visszaállítja a pedál {count} memóriahelyét e biztonsági mentés állapotára?"
-msgstr[1] "Visszaállítja a pedál {count} memóriahelyét e biztonsági mentés állapotára?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
+msgstr[0] ""
+"Visszaállítja a pedál {count} memóriahelyét e biztonsági mentés állapotára?"
+msgstr[1] ""
+"Visszaállítja a pedál {count} memóriahelyét e biztonsági mentés állapotára?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
-msgstr "Visszaállítja a pedál {slot}. memóriahelyét e biztonsági mentés állapotára (“{name}”)?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgstr ""
+"Visszaállítja a pedál {slot}. memóriahelyét e biztonsági mentés állapotára "
+"(“{name}”)?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}.\n\nCsak a biztonsági mentéstől eltérő memóriahely íródik újra, és jelenlegi tartalma közvetlenül előtte mentésre kerül."
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}.\n"
+"\n"
+"Csak a biztonsági mentéstől eltérő memóriahely íródik újra, és jelenlegi "
+"tartalma közvetlenül előtte mentésre kerül."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1192,18 +1371,32 @@ msgstr "Exportálás WAV-ként"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "A visszaállítás befejeződött. Újraírt és azonosan visszaolvasott memóriahelyek: {rewritten}. Csak beállítások: {settings}. A biztonsági mentéssel már azonosak: {unchanged}."
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"A visszaállítás befejeződött. Újraírt és azonosan visszaolvasott "
+"memóriahelyek: {rewritten}. Csak beállítások: {settings}. A biztonsági "
+"mentéssel már azonosak: {unchanged}."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "Memóriahely {slot}: a megszakadt írás után még mindig a korábbi tartalmat őrzi. Nincs teendő."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"Memóriahely {slot}: a megszakadt írás után még mindig a korábbi tartalmat "
+"őrzi. Nincs teendő."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "Memóriahely {slot}: a megszakadt írás után sem a régi, sem az új tartalmat nem őrzi. Amíg rendbe nem hozzák, ez az egyetlen memóriahely, amelyre írni lehet."
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"Memóriahely {slot}: a megszakadt írás után sem a régi, sem az új tartalmat "
+"nem őrzi. Amíg rendbe nem hozzák, ez az egyetlen memóriahely, amelyre írni "
+"lehet."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1212,8 +1405,12 @@ msgstr "Memóriahely {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "Memóriahely {slot}: “{name}” kiírva és azonosan visszaolvasva. Az előző tartalom mentve ide: {backup}"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"Memóriahely {slot}: “{name}” kiírva és azonosan visszaolvasva. Az előző "
+"tartalom mentve ide: {backup}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1222,8 +1419,12 @@ msgstr "A(z) {slot}. memóriahely írása…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "A(z) {slot}. memóriahely írása sikertelen: {reason} A pedált {seconds} mp-ig békén hagyjuk, majd ellenőrizzük a memóriahely állapotát."
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"A(z) {slot}. memóriahely írása sikertelen: {reason} A pedált {seconds} mp-ig "
+"békén hagyjuk, majd ellenőrizzük a memóriahely állapotát."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1232,8 +1433,12 @@ msgstr "A biztonsági mentés sikertelen: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "A visszaállítás leállt: {reason} A már feldolgozott memóriahelyek rendben vannak; a pedál állapotát újra beolvassuk."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"A visszaállítás leállt: {reason} A már feldolgozott memóriahelyek rendben "
+"vannak; a pedál állapotát újra beolvassuk."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1246,8 +1451,10 @@ msgid "Disconnected: {reason}"
 msgstr "Leválasztva: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
-msgstr "Figyelem: a pedál által jelzett azonosító nem egyezik az olvasott adattal."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
+msgstr ""
+"Figyelem: a pedál által jelzett azonosító nem egyezik az olvasott adattal."
 
 #: src/optima_air/gui/travail.py
 msgid "Stop requested."
@@ -1284,17 +1491,26 @@ msgstr "A fájl nem véges mintákat tartalmaz: {file}"
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Sample rate of {rate} Hz: the file was resampled to {target} kHz."
-msgstr "Mintavételi frekvencia: {rate} Hz: a fájl újramintavételezve {target} kHz-re."
+msgstr ""
+"Mintavételi frekvencia: {rate} Hz: a fájl újramintavételezve {target} kHz-re."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "A fájl hossza {duration} ms: csak az első {count} minta ({limit} ms) marad meg."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"A fájl hossza {duration} ms: csak az első {count} minta ({limit} ms) marad "
+"meg."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "A pedál csak az első {count} mintát ({limit} ms) játssza le: az IR többi része tárolásra kerül, de nem hallható."
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"A pedál csak az első {count} mintát ({limit} ms) játssza le: az IR többi "
+"része tárolásra kerül, de nem hallható."
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1308,8 +1524,14 @@ msgstr "A normalizálás túllépi a lebegőpontos számok tartományát: {file}
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "A normalizálás után az IR csúcsa {peak} (a szokásos IR-ek 10 alatt maradnak): a fájlban nagyon mély bemélyedés van 400 Hz és 3 kHz között, és a kimeneti szint nagyon magas lehet."
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"A normalizálás után az IR csúcsa {peak} (a szokásos IR-ek 10 alatt "
+"maradnak): a fájlban nagyon mély bemélyedés van 400 Hz és 3 kHz között, és a "
+"kimeneti szint nagyon magas lehet."
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1512,8 +1734,12 @@ msgstr "adatblokk: nem nulla kitöltés az IR {size} bájtján túl"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "a(z) {value} azonosító kívül esik a 0..{max} tartományon: a 31. bit a gyári IR-ek számára fenntartott, a funkció még nem nyitott"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"a(z) {value} azonosító kívül esik a 0..{max} tartományon: a 31. bit a gyári "
+"IR-ek számára fenntartott, a funkció még nem nyitott"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1570,7 +1796,8 @@ msgstr "ismeretlen beállítás: “{name}”"
 
 #: src/optima_air/messages_emission.py
 msgid "setting “{name}”: value {value!r} out of 0..{max}"
-msgstr "“{name}” beállítás: a(z) {value!r} érték kívül esik a 0..{max} tartományon"
+msgstr ""
+"“{name}” beállítás: a(z) {value!r} érték kívül esik a 0..{max} tartományon"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1675,8 +1902,11 @@ msgstr "váratlan verziófelelet: {error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "{command} parancs: memóriahely-információt csak a 0x5c (információ olvasása) és a 0x5b (név visszhangja) hordoz"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"{command} parancs: memóriahely-információt csak a 0x5c (információ olvasása) "
+"és a 0x5b (név visszhangja) hordoz"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1821,8 +2051,12 @@ msgstr "Olvashatatlan kísérleti nyilvántartás: {file} ({error})"
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "A kísérleti nyilvántartást másik folyamat zárolta ({file}): próbálja újra, ha a másik parancs befejeződött."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"A kísérleti nyilvántartást másik folyamat zárolta ({file}): próbálja újra, "
+"ha a másik parancs befejeződött."
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1831,7 +2065,8 @@ msgstr "Nem zárolható: {file}: {error}"
 
 #: src/optima_air/transport.py
 msgid "Pedal not found: no “NAI5” sound card. Check the USB cable."
-msgstr "A pedál nem található: nincs “NAI5” hangkártya. Ellenőrizze az USB-kábelt."
+msgstr ""
+"A pedál nem található: nincs “NAI5” hangkártya. Ellenőrizze az USB-kábelt."
 
 #: src/optima_air/transport.py
 msgid "XDG_RUNTIME_DIR is not set: cannot take the lock."
@@ -1847,11 +2082,13 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "A pedált már használja az optima-air egy másik példánya."
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "A zárolást már felszabadították: nem adható oda többé egy portnak."
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
 msgstr "Ez a zárolás már egy porthoz tartozik: nem adható oda egy másodiknak."
 
 #: src/optima_air/transport.py
@@ -1880,8 +2117,12 @@ msgstr "A(z) {port} port nem létezik."
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
-msgstr "Hozzáférés megtagadva ehhez: {port}. Ellenőrizze, hogy tagja-e az “audio” csoportnak (parancs: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
+msgstr ""
+"Hozzáférés megtagadva ehhez: {port}. Ellenőrizze, hogy tagja-e az “audio” "
+"csoportnak (parancs: id)."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1914,8 +2155,12 @@ msgstr "Írás a(z) {port} portra sikertelen: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "A(z) {port} port ürítése {count} egymást követő alkalommal megszakadt: az üzenet átkerült a kernelhez, de elküldését nem lehetett kivárni."
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"A(z) {port} port ürítése {count} egymást követő alkalommal megszakadt: az "
+"üzenet átkerült a kernelhez, de elküldését nem lehetett kivárni."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1933,8 +2178,12 @@ msgstr "Olvasás a(z) {port} portról sikertelen: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "A(z) {port} port nem jelzi bemenetének állapotát ({error}): a bájtvesztés nem észlelhető, itt megállunk."
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"A(z) {port} port nem jelzi bemenetének állapotát ({error}): a bájtvesztés "
+"nem észlelhető, itt megállunk."
 
 #: src/optima_air/transport.py
 #, python-brace-format

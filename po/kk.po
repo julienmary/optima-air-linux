@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,8 +78,11 @@ msgstr "сақтық көшірме атауы бұзылған “{name}”"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
-msgstr "“{reason}” себебі {name} сақтық көшірмесінің себебінен (“{expected}”) өзгеше"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
+msgstr ""
+"“{reason}” себебі {name} сақтық көшірмесінің себебінен (“{expected}”) өзгеше"
 
 #: src/optima_air/archives.py
 msgid "unreadable date {date!r}"
@@ -104,8 +107,10 @@ msgstr "{field}: күн күтілді, {type} алынды"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
-msgstr "{field} уақыт белдеуін қамтуы керек (мысалы, datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
+msgstr ""
+"{field} уақыт белдеуін қамтуы керек (мысалы, datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -139,8 +144,12 @@ msgstr "IR {expected} байт болуы керек, {got} алынды"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "{slot} слоты {backup} сақтық көшірмесіне бұрын көшірілген: сақтық көшірме бір-ақ рет жазылады, жаңа сақтық көшірме жасаңыз."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"{slot} слоты {backup} сақтық көшірмесіне бұрын көшірілген: сақтық көшірме "
+"бір-ақ рет жазылады, жаңа сақтық көшірме жасаңыз."
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -230,7 +239,9 @@ msgstr "Саусақ ізі қате: {file} пайдаланылмайды."
 #: src/optima_air/archives.py
 #, python-brace-format
 msgid "identifier recomputed as {computed}, the record says {recorded}"
-msgstr "идентификатор {computed} болып қайта есептелді, жазбада {recorded} көрсетілген"
+msgstr ""
+"идентификатор {computed} болып қайта есептелді, жазбада {recorded} "
+"көрсетілген"
 
 #: src/optima_air/cli.py
 msgid "Active slot"
@@ -251,8 +262,12 @@ msgstr "“{text}” слот нөмірі емес"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "{slot} слотына жазу үзілді: педальға тағы {seconds} с тиіспейді. Содан кейін мынаны іске қосыңыз: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"{slot} слотына жазу үзілді: педальға тағы {seconds} с тиіспейді. Содан кейін "
+"мынаны іске қосыңыз: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +318,41 @@ msgid "Preamp: off"
 msgstr "Алдын ала күшейткіш: өшірулі"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: “{value}” 0-ден 100-ге дейінгі бүтін сан емес"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: “{value}” {choices} мәндерінің бірі емес"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: “{value}” on да, off та емес"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "{slot} слоты: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "Белсенді слот: {slot} “{name}”"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "Атауы"
 
@@ -322,20 +372,16 @@ msgstr "Төменгі кесу"
 msgid "High cut"
 msgstr "Жоғарғы кесу"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "Ескерту: педаль хабарлаған идентификатор ({announced}) қайта оқығанда да оқылған деректермен ({computed}) сәйкес келмейді. Сақтық көшірме бәрібір жасалады."
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"Ескерту: педаль хабарлаған идентификатор ({announced}) қайта оқығанда да "
+"оқылған деректермен ({computed}) сәйкес келмейді. Сақтық көшірме бәрібір "
+"жасалады."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -485,8 +531,12 @@ msgstr "Оқылуда: {done} / {total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "Ескерту: {slot} слоты үшін хабарланған идентификатор қайта оқығанда да оқылған деректермен сәйкес келмейді. Бәрібір сақтық көшірмесі жасалды."
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"Ескерту: {slot} слоты үшін хабарланған идентификатор қайта оқығанда да "
+"оқылған деректермен сәйкес келмейді. Бәрібір сақтық көшірмесі жасалды."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -519,10 +569,20 @@ msgstr "--name тек бір слотты қалпына келтіруге қо
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "Педаль {backup} сақтық көшірмесінің күйіне қайтарылсын ба ({count} слот)? Тек өзгеше слоттар, мазмұны сақтық көшірмеге алынғаннан кейін, қайта жазылады."
-msgstr[1] "Педаль {backup} сақтық көшірмесінің күйіне қайтарылсын ба ({count} слот)? Тек өзгеше слоттар, мазмұны сақтық көшірмеге алынғаннан кейін, қайта жазылады."
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"Педаль {backup} сақтық көшірмесінің күйіне қайтарылсын ба ({count} слот)? "
+"Тек өзгеше слоттар, мазмұны сақтық көшірмеге алынғаннан кейін, қайта "
+"жазылады."
+msgstr[1] ""
+"Педаль {backup} сақтық көшірмесінің күйіне қайтарылсын ба ({count} слот)? "
+"Тек өзгеше слоттар, мазмұны сақтық көшірмеге алынғаннан кейін, қайта "
+"жазылады."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -547,12 +607,16 @@ msgstr "Сақтық көшірмемен бұрыннан бірдей слот
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Rewrite slot {slot} “{current}” from the backup {backup} (“{name}”)?"
-msgstr "{slot} слоты “{current}” {backup} сақтық көшірмесінен (“{name}”) қайта жазылсын ба?"
+msgstr ""
+"{slot} слоты “{current}” {backup} сақтық көшірмесінен (“{name}”) қайта "
+"жазылсын ба?"
 
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot} restored from {backup}, then read back identical."
-msgstr "{slot} слоты {backup} сақтық көшірмесінен қалпына келтірілді, содан кейін қайта оқығанда бірдей болды."
+msgstr ""
+"{slot} слоты {backup} сақтық көшірмесінен қалпына келтірілді, содан кейін "
+"қайта оқығанда бірдей болды."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -575,8 +639,12 @@ msgstr "{slot} слоты: ол әлі бұрынғы мазмұнын сақт�
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "{slot} слоты: оның мазмұны ескі де, жаңа да емес. Оны бұрынғы қалпына келтіру үшін: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"{slot} слоты: оның мазмұны ескі де, жаңа да емес. Оны бұрынғы қалпына "
+"келтіру үшін: optima-air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -610,6 +678,36 @@ msgstr "терезені ашу"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "микробағдарлама нұсқасы, пресет және параметрлер"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "күйді және 23 слотты JSON ретінде басып шығару"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "педальдың параметрін өзгерту (тек MANUAL режимінде)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "мыналардың бірі: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0-ден 100-ге дейін; routing: {routings}; ir, preamp: on немесе off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "слоттың дыбыс деңгейін, төменгі кесуін немесе жоғарғы кесуін өзгерту"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0-ден 100-ге дейін"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "слотты белсенді ету (тек MANUAL режимінде)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -690,8 +788,12 @@ msgstr "сынақ функцияларының тізілімі"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "{slot} слотына жазу аяқталмай қалды. Педальға біраз уақыт тиіспейді; содан кейін мынаны іске қосыңыз: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"{slot} слотына жазу аяқталмай қалды. Педальға біраз уақыт тиіспейді; содан "
+"кейін мынаны іске қосыңыз: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -709,8 +811,12 @@ msgstr "{byte} байты 7 биттен тыс"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "{count} 7 биттік байт {bits} толтыру битін қалдырады, enc7 6-дан көбін ешқашан шығармайды"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"{count} 7 биттік байт {bits} толтыру битін қалдырады, enc7 6-дан көбін "
+"ешқашан шығармайды"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -723,8 +829,12 @@ msgstr "блок {expected} байт болуы керек, {got} алынды"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "{sum} ({hex}) блок қосындысы берілетін 14 биттен асады (макс {max}): педальда ешқашан көрілмеген, расталғанға дейін бас тартылды"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"{sum} ({hex}) блок қосындысы берілетін 14 биттен асады (макс {max}): "
+"педальда ешқашан көрілмеген, расталғанға дейін бас тартылды"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -765,13 +875,18 @@ msgstr "28 биттік қосындыда {byte} байты 7 биттен ты
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
 msgstr "Жазу үзілді: педальға тағы {seconds} с тиіспейді."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "“{message}”: жазу хабарламасын тек толық слот жазуы (сақтық көшірме, журнал, қайта оқу) жібере алады."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"“{message}”: жазу хабарламасын тек толық слот жазуы (сақтық көшірме, журнал, "
+"қайта оқу) жібере алады."
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
@@ -779,12 +894,18 @@ msgstr "Микробағдарлама нұсқасы әлі оқылмаған:
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "Белгісіз микробағдарлама {found} (протокол {verified} нұсқасында расталған): тек оқуға рұқсат етіледі."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"Белгісіз микробағдарлама {found} (протокол {verified} нұсқасында расталған): "
+"тек оқуға рұқсат етіледі."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
 msgstr "“{message}” сынақ функциясы (“{function}”), педальда әлі расталмаған."
 
 #: src/optima_air/device.py
@@ -813,17 +934,28 @@ msgstr "{slot} слотын екі рет оқу әртүрлі деректер
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
-msgstr "{slot} слотына жазу үзілді: бірдеңе жібермес бұрын тағы {seconds} с күтіңіз."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
+msgstr ""
+"{slot} слотына жазу үзілді: бірдеңе жібермес бұрын тағы {seconds} с күтіңіз."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "{slot} слотына жазу үзілді: бұл слот түзетілгенге дейін тек сол ғана жазыла алады."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"{slot} слотына жазу үзілді: бұл слот түзетілгенге дейін тек сол ғана жазыла "
+"алады."
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
-msgstr "Жазудан бас тартылды: микробағдарлама оқылмаған немесе протокол расталған нұсқа емес."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
+msgstr ""
+"Жазудан бас тартылды: микробағдарлама оқылмаған немесе протокол расталған "
+"нұсқа емес."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -853,7 +985,8 @@ msgstr "Тақырып пен төменгі деректемені растау
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
 msgstr[0] "Жазғаннан кейін атау жаңғырығы бір рет емес, {count} рет келді."
 msgstr[1] "Жазғаннан кейін атау жаңғырығы бір рет емес, {count} рет келді."
 
@@ -864,9 +997,12 @@ msgstr "Жазғаннан кейін атау жаңғырығы жіберіл
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
-msgstr[0] "Жазғаннан кейін слот туралы ақпарат бір рет емес, {count} рет келді."
-msgstr[1] "Жазғаннан кейін слот туралы ақпарат бір рет емес, {count} рет келді."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
+msgstr[0] ""
+"Жазғаннан кейін слот туралы ақпарат бір рет емес, {count} рет келді."
+msgstr[1] ""
+"Жазғаннан кейін слот туралы ақпарат бір рет емес, {count} рет келді."
 
 #: src/optima_air/device.py
 msgid "After the write, the slot info does not match what was sent."
@@ -883,8 +1019,12 @@ msgstr "Салыстыру"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "{backup} сақтық көшірмесінің {slot} слоты педальдікінен өзгеше, бірақ қазіргі қалпында қайта жазылмайды ({error}). Ештеңе жазылмады."
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"{backup} сақтық көшірмесінің {slot} слоты педальдікінен өзгеше, бірақ "
+"қазіргі қалпында қайта жазылмайды ({error}). Ештеңе жазылмады."
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -892,8 +1032,10 @@ msgstr "Қалпына келтіру"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
-msgstr "{requested} слоты сұралғаннан кейін педаль {announced} слотын хабарлайды."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
+msgstr ""
+"{requested} слоты сұралғаннан кейін педаль {announced} слотын хабарлайды."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -904,6 +1046,18 @@ msgstr "Педаль {table} кестесінің жазылуына жаңғы�
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "{table} кестесінің жаңғырығы жіберілгеннен өзгеше."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "{preset} пресеті белсенді: ғаламдық параметрлер тек MANUAL режимінде өзгертіледі. Ештеңе жіберілмеді."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "Педаль {name} үшін {requested} орнына {retained} мәнін сақтады."
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1076,22 +1230,33 @@ msgstr "Бұл сақтық көшірмені пайдалану мүмкін �
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
-msgstr[0] "Педальдің {count} слоты осы сақтық көшірменің күйіне қайтарылсын ба?"
-msgstr[1] "Педальдің {count} слоты осы сақтық көшірменің күйіне қайтарылсын ба?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
+msgstr[0] ""
+"Педальдің {count} слоты осы сақтық көшірменің күйіне қайтарылсын ба?"
+msgstr[1] ""
+"Педальдің {count} слоты осы сақтық көшірменің күйіне қайтарылсын ба?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
-msgstr "Педальдің {slot} слоты осы сақтық көшірменің (“{name}”) күйіне қайтарылсын ба?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgstr ""
+"Педальдің {slot} слоты осы сақтық көшірменің (“{name}”) күйіне қайтарылсын "
+"ба?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}.\n\nТек сақтық көшірмеден өзгеше слот қайта жазылады, ал оның ағымдағы мазмұны дәл алдында сақтық көшірмеге алынады."
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}.\n"
+"\n"
+"Тек сақтық көшірмеден өзгеше слот қайта жазылады, ал оның ағымдағы мазмұны "
+"дәл алдында сақтық көшірмеге алынады."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1192,18 +1357,31 @@ msgstr "WAV ретінде экспорттау"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "Қалпына келтіру аяқталды. Қайта жазылған және қайта оқығанда бірдей болған слоттар: {rewritten}. Тек параметрлер: {settings}. Сақтық көшірмемен бұрыннан бірдей: {unchanged}."
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"Қалпына келтіру аяқталды. Қайта жазылған және қайта оқығанда бірдей болған "
+"слоттар: {rewritten}. Тек параметрлер: {settings}. Сақтық көшірмемен "
+"бұрыннан бірдей: {unchanged}."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "{slot} слоты: үзілген жазудан кейін ол әлі бұрынғы мазмұнын сақтап тұр. Істейтін ештеңе жоқ."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"{slot} слоты: үзілген жазудан кейін ол әлі бұрынғы мазмұнын сақтап тұр. "
+"Істейтін ештеңе жоқ."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "{slot} слоты: үзілген жазудан кейін оның мазмұны ескі де, жаңа да емес. Ол түзетілгенге дейін тек сол ғана жазыла алады."
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"{slot} слоты: үзілген жазудан кейін оның мазмұны ескі де, жаңа да емес. Ол "
+"түзетілгенге дейін тек сол ғана жазыла алады."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1212,8 +1390,12 @@ msgstr "{slot} слоты: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "{slot} слоты: “{name}” жазылды және қайта оқығанда бірдей болды. Алдыңғы мазмұн {backup} сақтық көшірмесіне көшірілді"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"{slot} слоты: “{name}” жазылды және қайта оқығанда бірдей болды. Алдыңғы "
+"мазмұн {backup} сақтық көшірмесіне көшірілді"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1222,8 +1404,12 @@ msgstr "{slot} слоты жазылуда…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "{slot} слотына жазу сәтсіз аяқталды: {reason} Педальға {seconds} с тиіспейді, содан кейін слоттың күйі тексеріледі."
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"{slot} слотына жазу сәтсіз аяқталды: {reason} Педальға {seconds} с "
+"тиіспейді, содан кейін слоттың күйі тексеріледі."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1232,8 +1418,12 @@ msgstr "Сақтық көшірме жасау сәтсіз аяқталды: {r
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "Қалпына келтіру тоқтады: {reason} Қазірге дейін өңделген слоттар реттелген; педальдің күйі қайта оқылады."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"Қалпына келтіру тоқтады: {reason} Қазірге дейін өңделген слоттар реттелген; "
+"педальдің күйі қайта оқылады."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1246,8 +1436,10 @@ msgid "Disconnected: {reason}"
 msgstr "Ажыратылды: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
-msgstr "Ескерту: педаль хабарлаған идентификатор оқылған деректермен сәйкес келмейді."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
+msgstr ""
+"Ескерту: педаль хабарлаған идентификатор оқылған деректермен сәйкес келмейді."
 
 #: src/optima_air/gui/travail.py
 msgid "Stop requested."
@@ -1288,18 +1480,26 @@ msgstr "Дискреттеу жиілігі {rate} Hz: файл {target} kHz-к�
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "Файл {duration} ms созылады: тек алғашқы {count} үлгі ({limit} ms) сақталады."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"Файл {duration} ms созылады: тек алғашқы {count} үлгі ({limit} ms) сақталады."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "Педаль тек алғашқы {count} үлгіні ({limit} ms) ойнатады: осы IR-дің қалғаны сақталады, бірақ естілмейді."
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"Педаль тек алғашқы {count} үлгіні ({limit} ms) ойнатады: осы IR-дің қалғаны "
+"сақталады, бірақ естілмейді."
 
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Cannot normalise {file}: no signal between 400 Hz and 3 kHz."
-msgstr "{file} қалыпқа келтіру мүмкін емес: 400 Hz пен 3 kHz арасында сигнал жоқ."
+msgstr ""
+"{file} қалыпқа келтіру мүмкін емес: 400 Hz пен 3 kHz арасында сигнал жоқ."
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1308,8 +1508,14 @@ msgstr "{file} қалыпқа келтіру өзгермелі үтірлі с�
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "Қалыпқа келтіргеннен кейін IR шыңы {peak} (әдеттегі IR-лер 10-нан төмен болады): файлда 400 Hz пен 3 kHz арасында өте терең ойыс бар, шығыс деңгейі өте жоғары болуы мүмкін."
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"Қалыпқа келтіргеннен кейін IR шыңы {peak} (әдеттегі IR-лер 10-нан төмен "
+"болады): файлда 400 Hz пен 3 kHz арасында өте терең ойыс бар, шығыс деңгейі "
+"өте жоғары болуы мүмкін."
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1512,8 +1718,12 @@ msgstr "деректер блогы: IR-дің {size} байтынан әрі н
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "{value} идентификаторы 0..{max} ауқымынан тыс: 31-бит зауыттық IR-лерге резервтелген, функция әлі ашық емес"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"{value} идентификаторы 0..{max} ауқымынан тыс: 31-бит зауыттық IR-лерге "
+"резервтелген, функция әлі ашық емес"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1675,8 +1885,11 @@ msgstr "нұсқаның күтпеген жауабы: {error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "{command} пәрмені: слот туралы ақпаратты тек 0x5c (ақпаратты оқу) және 0x5b (атау жаңғырығы) тасымалдайды"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"{command} пәрмені: слот туралы ақпаратты тек 0x5c (ақпаратты оқу) және 0x5b "
+"(атау жаңғырығы) тасымалдайды"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1821,8 +2034,12 @@ msgstr "Оқылмайтын сынақ тізілімі: {file} ({error})"
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "Сынақ тізілімін басқа процесс құлыптаған ({file}): басқа пәрмен аяқталғаннан кейін қайталап көріңіз."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"Сынақ тізілімін басқа процесс құлыптаған ({file}): басқа пәрмен аяқталғаннан "
+"кейін қайталап көріңіз."
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1847,11 +2064,13 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "Педальді optima-air-дің басқа данасы пайдаланып жатыр."
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "Құлып бұрын босатылған: енді оны портқа беру мүмкін емес."
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
 msgstr "Бұл құлып бұрыннан портқа тиесілі: оны екінші портқа беру мүмкін емес."
 
 #: src/optima_air/transport.py
@@ -1880,8 +2099,12 @@ msgstr "{port} порты жоқ."
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
-msgstr "{port} портына кіруге тыйым салынды. “audio” тобында екеніңізді тексеріңіз (пәрмен: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
+msgstr ""
+"{port} портына кіруге тыйым салынды. “audio” тобында екеніңізді тексеріңіз "
+"(пәрмен: id)."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1914,8 +2137,12 @@ msgstr "{port} портына жазу сәтсіз аяқталды: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "{port} портын босату қатарынан {count} рет үзілді: хабар ядроға берілді, бірақ оның жөнелтілуін күтуге болмады."
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"{port} портын босату қатарынан {count} рет үзілді: хабар ядроға берілді, "
+"бірақ оның жөнелтілуін күтуге болмады."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1933,8 +2160,12 @@ msgstr "{port} портынан оқу сәтсіз аяқталды: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "{port} порты кірісінің күйін хабарламайды ({error}): байттардың жоғалуын анықтау мүмкін емес, осы жерде тоқтатылады."
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"{port} порты кірісінің күйін хабарламайды ({error}): байттардың жоғалуын "
+"анықтау мүмкін емес, осы жерде тоқтатылады."
 
 #: src/optima_air/transport.py
 #, python-brace-format

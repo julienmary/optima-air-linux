@@ -48,6 +48,7 @@ PATIENCE_SILENCE_S = 5.0
 LONGUEUR_REPONSE_ANNONCE = 14
 PAUSE_APRES_REGLAGE_S = 0.05
 RELECTURES_APRES_REGLAGE = 5
+PRESET_MANUAL = 0x7F  # octet 8 de l'état : aucun preset actif
 MASQUE_IDENTIFIANT = 0x7FFFFFFF  # le bit 31 marque une IR d'usine, pas les données
 DELAI_BILAN_S = 2.0  # attente des derniers accusés après la dernière trame d'un upload
 SILENCE_APRES_ECHEC_S = 35.0
@@ -794,6 +795,38 @@ class Session:
         jamais réémis : c'est à l'appelant de relire l'état pour connaître la valeur que
         la pédale a retenue."""
         self._emettre(emission.regler(nom, valeur))
+
+    def exiger_manual(self) -> Etat:
+        """Lit l'état et le rend si la pédale est en MANUAL ; sinon ErreurBornes. L'effet
+        d'un réglage global sous un preset n'a jamais été observé : on n'en émet pas."""
+        etat = self.lire_etat()
+        if etat.preset != PRESET_MANUAL:
+            raise ErreurBornes(
+                _(
+                    "Preset {preset} is active: global settings are only changed in MANUAL. "
+                    "Nothing was sent."
+                ).format(preset=etat.preset + 1)
+            )
+        return etat
+
+    def regler_verifie(self, nom: str, valeur: int) -> Etat:
+        """Un réglage par Control Change, en MANUAL seulement, puis relecture de l'état
+        jusqu'à ce que la pédale annonce la valeur demandée. L'ordre n'est jamais réémis ;
+        si la pédale retient autre chose, ErreurReponse."""
+        trame = emission.regler(nom, valeur)  # bornes contrôlées avant toute lecture
+        self.exiger_manual()
+        self._emettre(trame)
+        for _relecture in range(RELECTURES_APRES_REGLAGE):
+            self._attendre(lambda _message: False, PAUSE_APRES_REGLAGE_S)
+            etat = self.lire_etat()
+            retenue = int(getattr(etat, nom))
+            if retenue == valeur:
+                return etat
+        raise ErreurReponse(
+            _("The pedal retained {retained} for {name} instead of {requested}.").format(
+                retained=retenue, name=nom, requested=valeur
+            )
+        )
 
     # --- annonce (fonction à l'essai) ---
 

@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,7 +78,9 @@ msgstr "שם גיבוי פגום “{name}”"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
 msgstr "הסיבה “{reason}” שונה מזו של הגיבוי {name}, הסיבה “{expected}”"
 
 #: src/optima_air/archives.py
@@ -104,7 +106,8 @@ msgstr "{field}: צפוי תאריך, התקבל {type}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
 msgstr "{field} חייב לשאת אזור זמן (למשל datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
@@ -139,8 +142,11 @@ msgstr "IR הוא {expected} בתים, התקבלו {got}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "החריץ {slot} כבר גובה ב-{backup}: גיבוי נכתב פעם אחת בלבד, צור גיבוי חדש."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"החריץ {slot} כבר גובה ב-{backup}: גיבוי נכתב פעם אחת בלבד, צור גיבוי חדש."
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -251,8 +257,12 @@ msgstr "“{text}” אינו מספר חריץ"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "כתיבה לחריץ {slot} נקטעה: הפדאל נשאר לנפשו למשך {seconds} שניות נוספות. לאחר מכן הרץ: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"כתיבה לחריץ {slot} נקטעה: הפדאל נשאר לנפשו למשך {seconds} שניות נוספות. לאחר "
+"מכן הרץ: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +313,41 @@ msgid "Preamp: off"
 msgstr "Preamp: כבוי"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: “{value}” אינו מספר שלם בין 0 ל-100"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: “{value}” אינו אחד מ-{choices}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: “{value}” אינו on ואינו off"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "חריץ {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "החריץ הפעיל: {slot} “{name}”"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "שם"
 
@@ -322,20 +367,15 @@ msgstr "חיתוך נמוך"
 msgid "High cut"
 msgstr "חיתוך גבוה"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "אזהרה: המזהה שהפדאל הכריז עליו ({announced}) אינו תואם לנתונים שנקראו ({computed}), גם לאחר קריאה חוזרת. הגיבוי מתבצע בכל זאת."
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"אזהרה: המזהה שהפדאל הכריז עליו ({announced}) אינו תואם לנתונים שנקראו "
+"({computed}), גם לאחר קריאה חוזרת. הגיבוי מתבצע בכל זאת."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -485,8 +525,12 @@ msgstr "קריאה: {done} מתוך {total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "אזהרה: המזהה שהוכרז עבור החריץ {slot} אינו תואם לנתונים שנקראו, גם לאחר קריאה חוזרת. הגיבוי מתבצע בכל זאת."
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"אזהרה: המזהה שהוכרז עבור החריץ {slot} אינו תואם לנתונים שנקראו, גם לאחר "
+"קריאה חוזרת. הגיבוי מתבצע בכל זאת."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -519,10 +563,18 @@ msgstr "--name חל רק על שחזור חריץ בודד."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "להחזיר את הפדאל למצב הגיבוי {backup} (חריץ אחד)? רק החריצים השונים ייכתבו מחדש, לאחר גיבוי תוכנם."
-msgstr[1] "להחזיר את הפדאל למצב הגיבוי {backup} ({count} חריצים)? רק החריצים השונים ייכתבו מחדש, לאחר גיבוי תוכנם."
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"להחזיר את הפדאל למצב הגיבוי {backup} (חריץ אחד)? רק החריצים השונים ייכתבו "
+"מחדש, לאחר גיבוי תוכנם."
+msgstr[1] ""
+"להחזיר את הפדאל למצב הגיבוי {backup} ({count} חריצים)? רק החריצים השונים "
+"ייכתבו מחדש, לאחר גיבוי תוכנם."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -575,8 +627,12 @@ msgstr "חריץ {slot}: הוא עדיין מכיל את מה שהכיל קוד�
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "חריץ {slot}: תוכנו אינו הישן ואינו החדש. כדי להחזירו למצבו הקודם: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"חריץ {slot}: תוכנו אינו הישן ואינו החדש. כדי להחזירו למצבו הקודם: optima-air "
+"restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -610,6 +666,36 @@ msgstr "פתיחת החלון"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "גרסת קושחה, פריסט והגדרות"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "הדפסת המצב ו-23 החריצים כ-JSON"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "שינוי הגדרה של הפדאל (ב-MANUAL בלבד)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "אחת מאלה: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0 עד 100; routing: {routings}; ir, preamp: on או off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "שינוי עוצמת הקול, החיתוך הנמוך או החיתוך הגבוה של חריץ"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0 עד 100"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "הפיכת חריץ לפעיל (ב-MANUAL בלבד)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -690,8 +776,12 @@ msgstr "רישום פונקציות הניסוי"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "כתיבה לחריץ {slot} נשארה לא גמורה. הפדאל נשאר לנפשו לזמן מה; לאחר מכן הרץ: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"כתיבה לחריץ {slot} נשארה לא גמורה. הפדאל נשאר לנפשו לזמן מה; לאחר מכן הרץ: "
+"optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -709,8 +799,12 @@ msgstr "הבית {byte} מחוץ ל-7 ביט"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "{count} בתים של 7 ביט משאירים {bits} ביטי ריפוד, enc7 אינו מפיק לעולם יותר מ-6"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"{count} בתים של 7 ביט משאירים {bits} ביטי ריפוד, enc7 אינו מפיק לעולם יותר "
+"מ-6"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -723,8 +817,12 @@ msgstr "בלוק הוא {expected} בתים, התקבלו {got}"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "סכום הבלוק {sum} ({hex}) חורג מ-14 הביטים המועברים (מקסימום {max}): לא נראה מעולם על הפדאל, נדחה עד לאימות"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"סכום הבלוק {sum} ({hex}) חורג מ-14 הביטים המועברים (מקסימום {max}): לא נראה "
+"מעולם על הפדאל, נדחה עד לאימות"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -765,13 +863,18 @@ msgstr "הבית {byte} מחוץ ל-7 ביט בסכום של 28 ביט"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
 msgstr "כתיבה נקטעה: הפדאל נשאר לנפשו למשך {seconds} שניות נוספות."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "“{message}”: הודעת כתיבה יכולה להישלח רק על ידי כתיבה מלאה של חריץ (גיבוי, יומן, קריאה בחזרה)."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"“{message}”: הודעת כתיבה יכולה להישלח רק על ידי כתיבה מלאה של חריץ (גיבוי, "
+"יומן, קריאה בחזרה)."
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
@@ -779,12 +882,17 @@ msgstr "גרסת הקושחה טרם נקראה: מותרות קריאות בל�
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "קושחה לא ידועה {found} (הפרוטוקול אומת על {verified}): מותרות קריאות בלבד."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"קושחה לא ידועה {found} (הפרוטוקול אומת על {verified}): מותרות קריאות בלבד."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
 msgstr "“{message}” היא פונקציית ניסוי (“{function}”), שטרם אומתה על הפדאל."
 
 #: src/optima_air/device.py
@@ -813,16 +921,23 @@ msgstr "שתי קריאות של החריץ {slot} נותנות נתונים ש�
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
 msgstr "כתיבה לחריץ {slot} נקטעה: המתן עוד {seconds} שניות לפני שליחת כל דבר."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "כתיבה לחריץ {slot} נקטעה: עד שהחריץ הזה יתוקן, הוא היחיד שאפשר לכתוב אליו."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"כתיבה לחריץ {slot} נקטעה: עד שהחריץ הזה יתוקן, הוא היחיד שאפשר לכתוב אליו."
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
 msgstr "הכתיבה נדחתה: הקושחה לא נקראה, או שאינה זו שהפרוטוקול אומת עליה."
 
 #: src/optima_air/device.py
@@ -853,7 +968,8 @@ msgstr "אישורי הכותרת והסיום חסרים או לא צפויים
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
 msgstr[0] "לאחר הכתיבה, הד השם הגיע פעם אחת במקום פעם אחת."
 msgstr[1] "לאחר הכתיבה, הד השם הגיע {count} פעמים במקום פעם אחת."
 
@@ -864,7 +980,8 @@ msgstr "לאחר הכתיבה, הד השם אינו תואם למה שנשלח."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
 msgstr[0] "לאחר הכתיבה, מידע החריץ הגיע פעם אחת במקום פעם אחת."
 msgstr[1] "לאחר הכתיבה, מידע החריץ הגיע {count} פעמים במקום פעם אחת."
 
@@ -883,8 +1000,12 @@ msgstr "משווה"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "החריץ {slot} של הגיבוי {backup} שונה מהפדאל אך לא ניתן לכתוב אותו מחדש כפי שהוא ({error}). דבר לא נכתב."
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"החריץ {slot} של הגיבוי {backup} שונה מהפדאל אך לא ניתן לכתוב אותו מחדש כפי "
+"שהוא ({error}). דבר לא נכתב."
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -892,7 +1013,8 @@ msgstr "משחזר"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
 msgstr "הפדאל מכריז על החריץ {announced} לאחר שהתבקש החריץ {requested}."
 
 #: src/optima_air/device.py
@@ -904,6 +1026,18 @@ msgstr "אין הד מהפדאל לכתיבת הטבלה {table}."
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "ההד של הטבלה {table} שונה ממה שנשלח."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "פריסט {preset} פעיל: הגדרות גלובליות משתנות רק ב-MANUAL. דבר לא נשלח."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "הפדאל שמר {retained} עבור {name} במקום {requested}."
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1076,13 +1210,15 @@ msgstr "לא ניתן להשתמש בגיבוי הזה: {error}"
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
 msgstr[0] "להחזיר את חריץ הפדאל למצב הגיבוי הזה?"
 msgstr[1] "להחזיר את {count} חריצי הפדאל למצב הגיבוי הזה?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
 msgstr "להחזיר את החריץ {slot} של הפדאל למצב הגיבוי הזה (“{name}”)?"
 
 #: src/optima_air/gui/dialogues.py
@@ -1090,8 +1226,12 @@ msgstr "להחזיר את החריץ {slot} של הפדאל למצב הגיבו�
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}.\n\nרק חריץ השונה מהגיבוי נכתב מחדש, ותוכנו הנוכחי מגובה מיד לפני כן."
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}.\n"
+"\n"
+"רק חריץ השונה מהגיבוי נכתב מחדש, ותוכנו הנוכחי מגובה מיד לפני כן."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1192,18 +1332,30 @@ msgstr "ייצוא כ-WAV"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "השחזור הסתיים. חריצים שנכתבו מחדש ונקראו בחזרה זהים: {rewritten}. הגדרות בלבד: {settings}. כבר זהים לגיבוי: {unchanged}."
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"השחזור הסתיים. חריצים שנכתבו מחדש ונקראו בחזרה זהים: {rewritten}. הגדרות "
+"בלבד: {settings}. כבר זהים לגיבוי: {unchanged}."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "חריץ {slot}: לאחר הכתיבה שנקטעה, הוא עדיין מכיל את מה שהכיל קודם. אין מה לעשות."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"חריץ {slot}: לאחר הכתיבה שנקטעה, הוא עדיין מכיל את מה שהכיל קודם. אין מה "
+"לעשות."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "חריץ {slot}: לאחר הכתיבה שנקטעה, הוא אינו מכיל לא את התוכן הישן ולא את החדש. עד שיתוקן, הוא החריץ היחיד שאפשר לכתוב אליו."
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"חריץ {slot}: לאחר הכתיבה שנקטעה, הוא אינו מכיל לא את התוכן הישן ולא את החדש. "
+"עד שיתוקן, הוא החריץ היחיד שאפשר לכתוב אליו."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1212,8 +1364,11 @@ msgstr "חריץ {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "חריץ {slot}: “{name}” נכתב ונקרא בחזרה זהה. התוכן הקודם גובה ב-{backup}"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"חריץ {slot}: “{name}” נכתב ונקרא בחזרה זהה. התוכן הקודם גובה ב-{backup}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1222,8 +1377,12 @@ msgstr "כותב לחריץ {slot}…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "הכתיבה לחריץ {slot} נכשלה: {reason} הפדאל נשאר לנפשו למשך {seconds} שניות, ואז ייבדק מצב החריץ."
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"הכתיבה לחריץ {slot} נכשלה: {reason} הפדאל נשאר לנפשו למשך {seconds} שניות, "
+"ואז ייבדק מצב החריץ."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1232,7 +1391,9 @@ msgstr "הגיבוי נכשל: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
 msgstr "השחזור נעצר: {reason} החריצים שכבר טופלו תקינים; מצב הפדאל ייקרא מחדש."
 
 #: src/optima_air/gui/fenetre.py
@@ -1246,7 +1407,8 @@ msgid "Disconnected: {reason}"
 msgstr "מנותק: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
 msgstr "אזהרה: המזהה שהפדאל הכריז עליו אינו תואם לנתונים שנקראו."
 
 #: src/optima_air/gui/travail.py
@@ -1288,13 +1450,20 @@ msgstr "קצב דגימה של {rate} Hz: הקובץ נדגם מחדש ל-{targe
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "אורך הקובץ {duration} ms: רק {count} הדגימות הראשונות ({limit} ms) נשמרות."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"אורך הקובץ {duration} ms: רק {count} הדגימות הראשונות ({limit} ms) נשמרות."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "הפדאל מנגן רק את {count} הדגימות הראשונות ({limit} ms): שאר ה-IR הזה יישמר אך לא יישמע."
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"הפדאל מנגן רק את {count} הדגימות הראשונות ({limit} ms): שאר ה-IR הזה יישמר "
+"אך לא יישמע."
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1308,8 +1477,13 @@ msgstr "נרמול {file} חורג מטווח מספרי הנקודה הצפה."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "לאחר הנרמול, ה-IR מגיע לשיא של {peak} (IR רגילים נשארים מתחת ל-10): בקובץ שקע עמוק מאוד בין 400 Hz ל-3 kHz, ורמת הפלט עלולה להיות גבוהה מאוד."
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"לאחר הנרמול, ה-IR מגיע לשיא של {peak} (IR רגילים נשארים מתחת ל-10): בקובץ "
+"שקע עמוק מאוד בין 400 Hz ל-3 kHz, ורמת הפלט עלולה להיות גבוהה מאוד."
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1512,8 +1686,12 @@ msgstr "בלוק נתונים: ריפוד שאינו אפס מעבר ל-{size} �
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "המזהה {value} מחוץ לטווח 0..{max}: ביט 31 שמור ל-IR של היצרן, פונקציה שטרם נפתחה"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"המזהה {value} מחוץ לטווח 0..{max}: ביט 31 שמור ל-IR של היצרן, פונקציה שטרם "
+"נפתחה"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1675,8 +1853,10 @@ msgstr "תשובת גרסה לא צפויה: {error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "פקודה {command}: רק 0x5c (קריאת מידע) ו-0x5b (הד שם) נושאות מידע על חריץ"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"פקודה {command}: רק 0x5c (קריאת מידע) ו-0x5b (הד שם) נושאות מידע על חריץ"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1821,8 +2001,12 @@ msgstr "רישום הניסויים לא קריא: {file} ({error})"
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "רישום הניסויים נעול על ידי תהליך אחר ({file}): נסה שוב לאחר שהפקודה האחרת תסתיים."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"רישום הניסויים נעול על ידי תהליך אחר ({file}): נסה שוב לאחר שהפקודה האחרת "
+"תסתיים."
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1847,11 +2031,13 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "הפדאל כבר בשימוש על ידי מופע אחר של optima-air."
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "הנעילה כבר שוחררה: אי אפשר עוד למסור אותה ליציאה."
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
 msgstr "נעילה זו כבר שייכת ליציאה: אי אפשר למסור אותה ליציאה שנייה."
 
 #: src/optima_air/transport.py
@@ -1880,7 +2066,9 @@ msgstr "היציאה {port} אינה קיימת."
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
 msgstr "הגישה אל {port} נדחתה. בדוק שאתה בקבוצה “audio” (פקודה: id)."
 
 #: src/optima_air/transport.py
@@ -1914,8 +2102,12 @@ msgstr "הכתיבה ליציאה {port} נכשלה: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "ריקון היציאה {port} נקטע {count} פעמים ברציפות: ההודעה נמסרה לליבה, אך לא ניתן היה להמתין ליציאתה."
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"ריקון היציאה {port} נקטע {count} פעמים ברציפות: ההודעה נמסרה לליבה, אך לא "
+"ניתן היה להמתין ליציאתה."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1933,8 +2125,12 @@ msgstr "הקריאה מהיציאה {port} נכשלה: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "היציאה {port} אינה מדווחת על מצב הקלט שלה ({error}): לא ניתן לזהות אובדן בתים, עוצר כאן."
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"היציאה {port} אינה מדווחת על מצב הקלט שלה ({error}): לא ניתן לזהות אובדן "
+"בתים, עוצר כאן."
 
 #: src/optima_air/transport.py
 #, python-brace-format

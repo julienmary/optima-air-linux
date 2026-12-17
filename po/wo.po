@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,7 +78,9 @@ msgstr "tur bu backup “{name}” baaxul"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
 msgstr "lu tax “{reason}” wuute na ak lu tax backup {name}, “{expected}”"
 
 #: src/optima_air/archives.py
@@ -104,7 +106,8 @@ msgstr "{field}: ñu xaar bés, waaye {type} la ñu am"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
 msgstr "{field} war na am fuso-waxtu (ni: datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
@@ -139,8 +142,12 @@ msgstr "benn IR am na byte {expected}, waaye {got} la ñu am"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "slot {slot} backup nañu ko ba noppi ci {backup}: backup bind nañu ko benn yoon rekk, sos benn bu bees."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"slot {slot} backup nañu ko ba noppi ci {backup}: backup bind nañu ko benn "
+"yoon rekk, sos benn bu bees."
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -166,7 +173,8 @@ msgstr "Mënuñu xayma sele bi: {error}"
 #: src/optima_air/archives.py
 #, python-brace-format
 msgid "Slot record altered or damaged: {file} (wrong seal)"
-msgstr "Enregistrement bu slot bi soppeeku na walla yaxu na: {file} (sele bi baaxul)"
+msgstr ""
+"Enregistrement bu slot bi soppeeku na walla yaxu na: {file} (sele bi baaxul)"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -230,7 +238,9 @@ msgstr "Tëralinu kaalu baaxul: {file} dootu ñu ko jëfandikoo."
 #: src/optima_air/archives.py
 #, python-brace-format
 msgid "identifier recomputed as {computed}, the record says {recorded}"
-msgstr "identifiant bi ñu ko xayma ngi nekk {computed}, waaye enregistrement bi dafa wax {recorded}"
+msgstr ""
+"identifiant bi ñu ko xayma ngi nekk {computed}, waaye enregistrement bi dafa "
+"wax {recorded}"
 
 #: src/optima_air/cli.py
 msgid "Active slot"
@@ -251,8 +261,12 @@ msgstr "“{text}” nekkul nimeroy slot"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "Bind bu slot {slot} dàgg nañu ko: dootu ñu laal pedal bi ba ñu xaar {seconds} sekond. Gannaaw gi, defal: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"Bind bu slot {slot} dàgg nañu ko: dootu ñu laal pedal bi ba ñu xaar "
+"{seconds} sekond. Gannaaw gi, defal: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +317,41 @@ msgid "Preamp: off"
 msgstr "Preamp: tëj"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: “{value}” nekkul nombar bu mat ci 0 ba 100"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: “{value}” du benn ci {choices}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: “{value}” du on, du off"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "Slot {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "Slot bu doon liggéey: {slot} “{name}”"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "Tur"
 
@@ -322,20 +371,15 @@ msgstr "Low cut"
 msgid "High cut"
 msgstr "High cut"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "Bégal: identifiant bi pedal bi yégle ({announced}) jàppul ak data bi ñu jàng ({computed}), ba ci gannaaw jàng ju bees ji. Backup bi dina am ba tey."
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"Bégal: identifiant bi pedal bi yégle ({announced}) jàppul ak data bi ñu jàng "
+"({computed}), ba ci gannaaw jàng ju bees ji. Backup bi dina am ba tey."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -411,7 +455,9 @@ msgstr "Neenal nañu: dara yónnee nañu ko."
 
 #: src/optima_air/cli.py
 msgid "Announcement already sent by the connection sequence: not sent twice."
-msgstr "Yégle bi yónnee nañu ko ba noppi ci tëralin bi: dootu ñu ko yónnee ñaari yoon."
+msgstr ""
+"Yégle bi yónnee nañu ko ba noppi ci tëralin bi: dootu ñu ko yónnee ñaari "
+"yoon."
 
 #: src/optima_air/cli.py
 msgid "Announcement sent: answer received"
@@ -483,8 +529,12 @@ msgstr "Jàng: {done} ci {total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "Bégal: identifiant bi ñu yégle ngir slot {slot} jàppul ak data bi ñu jàng, ba ci gannaaw jàng ju bees ji. Backup bi dina am ba tey."
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"Bégal: identifiant bi ñu yégle ngir slot {slot} jàppul ak data bi ñu jàng, "
+"ba ci gannaaw jàng ju bees ji. Backup bi dina am ba tey."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -516,9 +566,15 @@ msgstr "--name dafay jëm rekk ci delloo benn slot."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "Delloo pedal bi ci anam bu backup {backup} (slot {count})? Slot yi wuute rekk ñooy bindaat, gannaaw ñu sàmm li ñu nekk."
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"Delloo pedal bi ci anam bu backup {backup} (slot {count})? Slot yi wuute "
+"rekk ñooy bindaat, gannaaw ñu sàmm li ñu nekk."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -571,8 +627,12 @@ msgstr "Slot {slot}: la mu amoon la mu am. Amul lu ñu war a def."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "Slot {slot}: li mu am du bu mag du bu bees. Ngir delloo ko ni mu doon: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"Slot {slot}: li mu am du bu mag du bu bees. Ngir delloo ko ni mu doon: "
+"optima-air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -606,6 +666,36 @@ msgstr "ubbi fenêtre bi"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "version firmware, preset ak tëralin yi"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "wane pexe bi ak slot yi 23 ci JSON"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "soppi benn tëralin bu pedal bi (MANUAL rekk)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "benn ci: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0 ba 100; routing: {routings}; ir, preamp: on walla off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "soppi volum, low cut walla high cut bu benn slot"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0 ba 100"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "def ab slot bu doon liggéey (MANUAL rekk)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -686,8 +776,12 @@ msgstr "rejisteer bu fonction yi ñuy jéem"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "Bind bu slot {slot} matagul. Pedal bi dootu ñu ko laal ci kanam ab diir; gannaaw gi, defal: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"Bind bu slot {slot} matagul. Pedal bi dootu ñu ko laal ci kanam ab diir; "
+"gannaaw gi, defal: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -705,8 +799,12 @@ msgstr "byte {byte} génn na ci 7 bit"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "byte yu 7 bit {count} ñuy def ba bit {bits} di des ngir feesal, enc7 du def ñu ëpp 6"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"byte yu 7 bit {count} ñuy def ba bit {bits} di des ngir feesal, enc7 du def "
+"ñu ëpp 6"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -719,8 +817,12 @@ msgstr "benn bloc am na byte {expected}, waaye {got} la ñu am"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "yokkute bu bloc {sum} ({hex}) dafa ëpp 14 bit yi ñu yónnee (ne ko {max}): gisunu ko ci pedal bi, nanu ko gàntal ba ñu dëggal ko"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"yokkute bu bloc {sum} ({hex}) dafa ëpp 14 bit yi ñu yónnee (ne ko {max}): "
+"gisunu ko ci pedal bi, nanu ko gàntal ba ñu dëggal ko"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -761,13 +863,18 @@ msgstr "byte {byte} génn na ci 7 bit ci yokkute bu 28 bit"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
 msgstr "Bind dàgg nañu ko: dootu ñu laal pedal bi ba ñu xaar {seconds} sekond."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "“{message}”: bataaxal bu bind ñu mën ko yónnee rekk ci bind bu slot bu mat (backup, journal, jàng ba mu yem)."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"“{message}”: bataaxal bu bind ñu mën ko yónnee rekk ci bind bu slot bu mat "
+"(backup, journal, jàng ba mu yem)."
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
@@ -775,13 +882,20 @@ msgstr "Version firmware jàngagul ba tey: jàng rekk lañu may."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "Firmware bu xamul {found} (protocole bi dëggal nañu ko ci {verified}): jàng rekk lañu may."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"Firmware bu xamul {found} (protocole bi dëggal nañu ko ci {verified}): jàng "
+"rekk lañu may."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
-msgstr "“{message}” fonction bu ñuy jéem la (“{function}”), dëggalagul ci pedal bi."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
+msgstr ""
+"“{message}” fonction bu ñuy jéem la (“{function}”), dëggalagul ci pedal bi."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -809,17 +923,28 @@ msgstr "Ñaari jàng yu slot {slot} jox nañu data yu wuute."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
-msgstr "Bind bu slot {slot} dàgg nañu ko: xaar {seconds} sekond ci kanam yónnee dara."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
+msgstr ""
+"Bind bu slot {slot} dàgg nañu ko: xaar {seconds} sekond ci kanam yónnee dara."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "Bind bu slot {slot} dàgg nañu ko: ba slot bi defaraatu, moom rekk la ñuy mën a bind."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"Bind bu slot {slot} dàgg nañu ko: ba slot bi defaraatu, moom rekk la ñuy mën "
+"a bind."
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
-msgstr "Bind bi gàntal nañu ko: firmware bi jàngagul, walla du bi protocole bi dëggal."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
+msgstr ""
+"Bind bi gàntal nañu ko: firmware bi jàngagul, walla du bi protocole bi "
+"dëggal."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -848,8 +973,11 @@ msgstr "Tontu yu header ak footer amul walla ñu xaarul ko."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
-msgstr[0] "Ginnaaw bind bi, echo bu tur bi dikkoon na {count} yoon, te ñu xaar benn yoon."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
+msgstr[0] ""
+"Ginnaaw bind bi, echo bu tur bi dikkoon na {count} yoon, te ñu xaar benn "
+"yoon."
 
 #: src/optima_air/device.py
 msgid "After the write, the name echo does not match what was sent."
@@ -858,8 +986,11 @@ msgstr "Ginnaaw bind bi, echo bu tur bi jàppul ak li ñu yónnee."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
-msgstr[0] "Ginnaaw bind bi, xibaar bu slot bi dikkoon na {count} yoon, te ñu xaar benn yoon."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
+msgstr[0] ""
+"Ginnaaw bind bi, xibaar bu slot bi dikkoon na {count} yoon, te ñu xaar benn "
+"yoon."
 
 #: src/optima_air/device.py
 msgid "After the write, the slot info does not match what was sent."
@@ -876,8 +1007,12 @@ msgstr "Méngale"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "Slot {slot} bu backup {backup} wuute na ak pedal bi waaye mënuñu ko bindaat ni mu nekk ({error}). Dara bindu ko."
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"Slot {slot} bu backup {backup} wuute na ak pedal bi waaye mënuñu ko bindaat "
+"ni mu nekk ({error}). Dara bindu ko."
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -885,8 +1020,10 @@ msgstr "Delloo"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
-msgstr "Pedal bi yégle na slot {announced} gannaaw ñu laajoon slot {requested}."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
+msgstr ""
+"Pedal bi yégle na slot {announced} gannaaw ñu laajoon slot {requested}."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -897,6 +1034,18 @@ msgstr "Pedal bi tontuwul bind bu taabal {table}."
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "Echo bu taabal {table} wuute na ak li ñu yónnee."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "Preset {preset} mooy doon liggéey: tëralin yu mbooloo yi dañuy soppeeku ci MANUAL rekk. Dara yónnee nañu ko."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "Pedal bi denc na {retained} ngir {name}, waaye {requested} la ñu laaj."
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1068,12 +1217,14 @@ msgstr "Backup bii mënuñu ko jëfandikoo: {error}"
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
 msgstr[0] "Delloo slot yi {count} yu pedal bi ci anam bu backup bii?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
 msgstr "Delloo slot {slot} bu pedal bi ci anam bu backup bii (“{name}”)?"
 
 #: src/optima_air/gui/dialogues.py
@@ -1081,8 +1232,13 @@ msgstr "Delloo slot {slot} bu pedal bi ci anam bu backup bii (“{name}”)?"
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}.\n\nSlot bi wuute ak backup bi rekk lañuy bindaat, te ñu dina backup li mu am ci kanam."
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}.\n"
+"\n"
+"Slot bi wuute ak backup bi rekk lañuy bindaat, te ñu dina backup li mu am ci "
+"kanam."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1183,18 +1339,30 @@ msgstr "Yeb ci WAV"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "Delloo bi jeex na. Slot yi ñu bindaat te jàng ko ba mu yem: {rewritten}. Tëralin yi rekk: {settings}. Yem na ba noppi ak backup bi: {unchanged}."
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"Delloo bi jeex na. Slot yi ñu bindaat te jàng ko ba mu yem: {rewritten}. "
+"Tëralin yi rekk: {settings}. Yem na ba noppi ak backup bi: {unchanged}."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "Slot {slot}: gannaaw bind bu dàgg bi, la mu amoon la mu am. Amul lu ñu war a def."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"Slot {slot}: gannaaw bind bu dàgg bi, la mu amoon la mu am. Amul lu ñu war a "
+"def."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "Slot {slot}: gannaaw bind bu dàgg bi, li mu am du bu mag du bu bees. Ba mu defaraatu, moom rekk la ñuy mën a bind."
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"Slot {slot}: gannaaw bind bu dàgg bi, li mu am du bu mag du bu bees. Ba mu "
+"defaraatu, moom rekk la ñuy mën a bind."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1203,8 +1371,12 @@ msgstr "Slot {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "Slot {slot}: “{name}” bind nañu ko te jàng ko ba mu yem. Li mu amoon backup nañu ko ci {backup}"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"Slot {slot}: “{name}” bind nañu ko te jàng ko ba mu yem. Li mu amoon backup "
+"nañu ko ci {backup}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1213,8 +1385,12 @@ msgstr "Maa ngi bind slot {slot}…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "Bind bu slot {slot} ñàkk na: {reason} Dootu ñu laal pedal bi ba ñu xaar {seconds} sekond, gannaaw gi ñu seetlu anam bu slot bi."
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"Bind bu slot {slot} ñàkk na: {reason} Dootu ñu laal pedal bi ba ñu xaar "
+"{seconds} sekond, gannaaw gi ñu seetlu anam bu slot bi."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1223,8 +1399,12 @@ msgstr "Backup bi ñàkk na: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "Delloo bi taxaw na: {reason} Slot yi ñu jëfandikoo ba noppi baax na; ñu dina jàngaat anam bu pedal bi."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"Delloo bi taxaw na: {reason} Slot yi ñu jëfandikoo ba noppi baax na; ñu dina "
+"jàngaat anam bu pedal bi."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1237,7 +1417,8 @@ msgid "Disconnected: {reason}"
 msgstr "Dàggeeku na: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
 msgstr "Bégal: identifiant bi pedal bi yégle jàppul ak data bi ñu jàng."
 
 #: src/optima_air/gui/travail.py
@@ -1279,13 +1460,21 @@ msgstr "Sample rate {rate} Hz: ñu soppi fichier bi ci {target} kHz."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "Fichier bi tollu na {duration} ms: échantillon {count} yu njëk rekk ({limit} ms) lañu denc."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"Fichier bi tollu na {duration} ms: échantillon {count} yu njëk rekk ({limit} "
+"ms) lañu denc."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "Pedal bi dafay woy échantillon {count} yu njëk rekk ({limit} ms): li des ci IR bii dinañu ko denc waaye du ñuy dégg."
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"Pedal bi dafay woy échantillon {count} yu njëk rekk ({limit} ms): li des ci "
+"IR bii dinañu ko denc waaye du ñuy dégg."
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1299,8 +1488,14 @@ msgstr "Normaliser {file} dafay génn ci diir bu nombar yu virgul yi."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "Gannaaw normalisation bi, IR bi dafa yéeg ba {peak} (IR yu ndaw yi dañuy des ci suuf 10): fichier bi am na toqqu bu xóot diggante 400 Hz ak 3 kHz, te niwo bu génn mën na ma ñu bare."
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"Gannaaw normalisation bi, IR bi dafa yéeg ba {peak} (IR yu ndaw yi dañuy des "
+"ci suuf 10): fichier bi am na toqqu bu xóot diggante 400 Hz ak 3 kHz, te "
+"niwo bu génn mën na ma ñu bare."
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1457,7 +1652,8 @@ msgstr "turu slot bu baaxul"
 
 #: src/optima_air/messages_emission.py
 msgid "identifier with bit 31 set (factory IR): function not yet open"
-msgstr "identifiant bu bit 31 ànd ak benn (IR bu uzin): fonction bi ubbeetul ba tey"
+msgstr ""
+"identifiant bu bit 31 ànd ak benn (IR bu uzin): fonction bi ubbeetul ba tey"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header: slot out of range"
@@ -1499,12 +1695,18 @@ msgstr "bloc bu data: charge bi génn na ci anam bi enc_msb di defar"
 #: src/optima_air/messages_emission.py
 #, python-brace-format
 msgid "data block: non-zero padding beyond the {size} bytes of the IR"
-msgstr "bloc bu data: bit yu feesal yu wuute ak zéro am na ginnaaw byte {size} yu IR bi"
+msgstr ""
+"bloc bu data: bit yu feesal yu wuute ak zéro am na ginnaaw byte {size} yu IR "
+"bi"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "identifiant {value} mi mu génn 0..{max}: bit 31 dañu ko denc ngir IR yu uzin, fonction bu ubbeetul ba tey"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"identifiant {value} mi mu génn 0..{max}: bit 31 dañu ko denc ngir IR yu "
+"uzin, fonction bu ubbeetul ba tey"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1666,8 +1868,11 @@ msgstr "tontu bu version bu ñu xaarul: {error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "komand {command}: 0x5c (jàng xibaar) ak 0x5b (echo bu tur) rekk ñooy yóbbu xibaar bu slot"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"komand {command}: 0x5c (jàng xibaar) ak 0x5b (echo bu tur) rekk ñooy yóbbu "
+"xibaar bu slot"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1758,7 +1963,8 @@ msgstr "bloc bu mujj: kompteer {found} ci kaw {expected}"
 
 #: src/optima_air/messages_reception.py
 msgid "end block: stray byte outside the flag, the sum and the counter"
-msgstr "bloc bu mujj: byte bu ñu xaarul ci biti drapo bi, yokkute bi ak kompteer bi"
+msgstr ""
+"bloc bu mujj: byte bu ñu xaarul ci biti drapo bi, yokkute bi ak kompteer bi"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1812,8 +2018,12 @@ msgstr "Mënuñu jàng rejisteer bu jéem bi: {file} ({error})"
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "Rejisteer bu jéem bi ab yoon-liggéey ju ñeneen tëj na ko ({file}): jéemaat gannaaw komand bi ci des bi jeexee."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"Rejisteer bu jéem bi ab yoon-liggéey ju ñeneen tëj na ko ({file}): jéemaat "
+"gannaaw komand bi ci des bi jeexee."
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1838,11 +2048,13 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "Pedal bi ab yeneen optima-air a ko jëfandikoo ba noppi."
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "Tëj bi yoqi na ba noppi: dootu ñu ko jox benn port."
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
 msgstr "Tëj bii ab port moo ko am ba noppi: mënuñu ko jox ñaareelu port."
 
 #: src/optima_air/transport.py
@@ -1871,8 +2083,12 @@ msgstr "Port {port} amul."
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
-msgstr "Dugg ci {port} ñu ko gàntal. Seetlu ndax nekk nga ci géew “audio” (komand: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
+msgstr ""
+"Dugg ci {port} ñu ko gàntal. Seetlu ndax nekk nga ci géew “audio” (komand: "
+"id)."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1905,8 +2121,12 @@ msgstr "Bind ci port {port} ñàkk na: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "Drain bu port {port} dàgg nañu ko {count} yoon ci kaw benn: bataaxal bi jox nañu ko kernel bi, waaye mënuñu xaar mu dem."
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"Drain bu port {port} dàgg nañu ko {count} yoon ci kaw benn: bataaxal bi jox "
+"nañu ko kernel bi, waaye mënuñu xaar mu dem."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1924,8 +2144,12 @@ msgstr "Jàng ci port {port} ñàkk na: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "Port {port} yégleetul anam bu dugg bi ({error}): mënuñu gis byte yi ñuy ñàkk, ñu taxaw fii."
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"Port {port} yégleetul anam bu dugg bi ({error}): mënuñu gis byte yi ñuy "
+"ñàkk, ñu taxaw fii."
 
 #: src/optima_air/transport.py
 #, python-brace-format

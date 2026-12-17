@@ -47,7 +47,7 @@ Download `optima-air_<version>_all.deb` from the
 [releases](https://github.com/julienmary/optima-air-linux/releases), then:
 
 ```sh
-sudo apt install ./optima-air_0.2.1-1_all.deb
+sudo apt install ./optima-air_0.3.0-1_all.deb
 ```
 
 Double-clicking the file opens it in the software centre, which does the same. "Optima Air"
@@ -115,7 +115,10 @@ compiled with `tools/build-translations.sh`).
 
 | Command | What it does |
 |---|---|
-| `state` | Firmware version, preset and settings |
+| `state [--json]` | Firmware version, preset and settings (`--json` adds the 23 slots, for scripts) |
+| `set <setting> <value>` | Change a global setting: `gain`, `bass`, `middle`, `treble`, `ir-level`, `reverb` (0 to 100), `usb-in`, `usb-out`, `routing`, `ir`, `preamp` |
+| `set-slot <slot> <volume\|low-cut\|high-cut> <value>` | Change the volume or a filter of a slot (0 to 100) |
+| `activate <slot>` | Make a slot the active one |
 | `slots` | The 23 slots: name, identifier, volume and filters |
 | `read <slot>` | Back up the IR of a slot |
 | `export <slot> <file.wav>` | Export a slot as WAV |

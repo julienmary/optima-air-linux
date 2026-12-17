@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,8 +78,11 @@ msgstr "バックアップ名「{name}」の形式が不正です"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
-msgstr "理由「{reason}」が、バックアップ {name} の理由「{expected}」と異なります"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
+msgstr ""
+"理由「{reason}」が、バックアップ {name} の理由「{expected}」と異なります"
 
 #: src/optima_air/archives.py
 msgid "unreadable date {date!r}"
@@ -104,7 +107,8 @@ msgstr "{field}: 日付が必要ですが、{type} でした"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
 msgstr "{field} にはタイムゾーンが必要です (例: datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
@@ -139,8 +143,12 @@ msgstr "IR は {expected} バイトですが、{got} バイトでした"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "スロット {slot} は {backup} に既にバックアップ済みです: バックアップは一度しか書き込まれません。新しいバックアップを作成してください。"
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"スロット {slot} は {backup} に既にバックアップ済みです: バックアップは一度し"
+"か書き込まれません。新しいバックアップを作成してください。"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -251,8 +259,12 @@ msgstr "「{text}」はスロット番号ではありません"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "スロット {slot} への書き込みが中断されました: あと {seconds} 秒間、ペダルには触れません。その後、次を実行してください: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"スロット {slot} への書き込みが中断されました: あと {seconds} 秒間、ペダルには"
+"触れません。その後、次を実行してください: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +315,41 @@ msgid "Preamp: off"
 msgstr "プリアンプ: オフ"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: 「{value}」は 0～100 の整数ではありません"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: 「{value}」は {choices} のいずれでもありません"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: 「{value}」は on でも off でもありません"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "スロット {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "アクティブなスロット: {slot}「{name}」"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "名前"
 
@@ -322,20 +369,15 @@ msgstr "ローカット"
 msgid "High cut"
 msgstr "ハイカット"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "警告: ペダルが通知した識別子 ({announced}) が、再読み取り後も読み取ったデータ ({computed}) と一致しません。バックアップは作成されます。"
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"警告: ペダルが通知した識別子 ({announced}) が、再読み取り後も読み取ったデー"
+"タ ({computed}) と一致しません。バックアップは作成されます。"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -381,7 +423,8 @@ msgstr[0] "警告: 受信中に {count} 件の SysEx が破棄されました。
 #, python-brace-format
 msgid "Warning: {count} input buffer overflow, bytes were lost."
 msgid_plural "Warning: {count} input buffer overflows, bytes were lost."
-msgstr[0] "警告: 入力バッファのオーバーフローが {count} 回発生し、バイトが失われました。"
+msgstr[0] ""
+"警告: 入力バッファのオーバーフローが {count} 回発生し、バイトが失われました。"
 
 #: src/optima_air/cli.py
 msgid "y"
@@ -483,8 +526,12 @@ msgstr "読み取り中: {done} / {total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "警告: スロット {slot} について通知された識別子が、再読み取り後も読み取ったデータと一致しません。バックアップは作成されます。"
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"警告: スロット {slot} について通知された識別子が、再読み取り後も読み取った"
+"データと一致しません。バックアップは作成されます。"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -516,9 +563,15 @@ msgstr "--name は 1 つのスロットの復元にのみ適用されます。"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "ペダルをバックアップ {backup} の状態に戻しますか? ({count} スロット) 内容が異なるスロットのみが、その内容をバックアップした後に書き換えられます。"
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"ペダルをバックアップ {backup} の状態に戻しますか? ({count} スロット) 内容が異"
+"なるスロットのみが、その内容をバックアップした後に書き換えられます。"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -543,7 +596,9 @@ msgstr "バックアップと既に一致していたスロット: {slots}"
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Rewrite slot {slot} “{current}” from the backup {backup} (“{name}”)?"
-msgstr "スロット {slot}「{current}」をバックアップ {backup} (「{name}」) から書き換えますか?"
+msgstr ""
+"スロット {slot}「{current}」をバックアップ {backup} (「{name}」) から書き換え"
+"ますか?"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -562,7 +617,8 @@ msgstr "中断された書き込みはありません。"
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
 msgid "Slot {slot}: the interrupted write had completed. Nothing to do."
-msgstr "スロット {slot}: 中断された書き込みは完了していました。対処は不要です。"
+msgstr ""
+"スロット {slot}: 中断された書き込みは完了していました。対処は不要です。"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -571,8 +627,12 @@ msgstr "スロット {slot}: 以前の内容のままです。対処は不要で
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "スロット {slot}: 内容が古いものでも新しいものでもありません。元の状態に戻すには: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"スロット {slot}: 内容が古いものでも新しいものでもありません。元の状態に戻すに"
+"は: optima-air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -606,6 +666,36 @@ msgstr "ウィンドウを開く"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "ファームウェアのバージョン、プリセット、設定"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "状態と 23 個のスロットを JSON で表示する"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "ペダルの設定を変更する (MANUAL のみ)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "次のいずれか: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0～100; routing: {routings}; ir, preamp: on または off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "スロットのボリューム、ローカット、ハイカットを変更する"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0～100"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "スロットをアクティブにする (MANUAL のみ)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -686,8 +776,12 @@ msgstr "試験機能の登録簿"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "スロット {slot} への書き込みが未完了のままです。しばらくペダルには触れません。その後、次を実行してください: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"スロット {slot} への書き込みが未完了のままです。しばらくペダルには触れませ"
+"ん。その後、次を実行してください: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -705,8 +799,12 @@ msgstr "バイト {byte} は 7 ビットの範囲外です"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "{count} 個の 7 ビットバイトで {bits} ビットのパディングが残ります。enc7 は 6 を超えるパディングを生成しません"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"{count} 個の 7 ビットバイトで {bits} ビットのパディングが残ります。enc7 は 6 "
+"を超えるパディングを生成しません"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -719,8 +817,12 @@ msgstr "ブロックは {expected} バイトですが、{got} バイトでした
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "ブロック合計 {sum} ({hex}) が、送信される 14 ビット (最大 {max}) を超えています: ペダルでは確認されたことがなく、検証されるまで拒否されます"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"ブロック合計 {sum} ({hex}) が、送信される 14 ビット (最大 {max}) を超えていま"
+"す: ペダルでは確認されたことがなく、検証されるまで拒否されます"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -761,27 +863,42 @@ msgstr "28 ビットの合計にあるバイト {byte} は 7 ビットの範囲�
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
 msgstr "書き込みが中断されました: あと {seconds} 秒間、ペダルには触れません。"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "「{message}」: 書き込みメッセージは、完全なスロット書き込み (バックアップ、ジャーナル、読み戻し) からのみ送信できます。"
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"「{message}」: 書き込みメッセージは、完全なスロット書き込み (バックアップ、"
+"ジャーナル、読み戻し) からのみ送信できます。"
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
-msgstr "ファームウェアのバージョンがまだ読み取られていません: 読み取りのみ許可されます。"
+msgstr ""
+"ファームウェアのバージョンがまだ読み取られていません: 読み取りのみ許可されま"
+"す。"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "不明なファームウェア {found} (プロトコルの検証済みバージョン: {verified}): 読み取りのみ許可されます。"
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"不明なファームウェア {found} (プロトコルの検証済みバージョン: {verified}): 読"
+"み取りのみ許可されます。"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
-msgstr "「{message}」は試験機能 (「{function}」) であり、ペダルではまだ検証されていません。"
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
+msgstr ""
+"「{message}」は試験機能 (「{function}」) であり、ペダルではまだ検証されていま"
+"せん。"
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -791,7 +908,8 @@ msgstr "「{message}」: 再送信できるのは読み取りのみです。"
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "No answer from the pedal to “{message}” after {count} attempts."
-msgstr "「{message}」に対するペダルからの応答が、{count} 回試行してもありません。"
+msgstr ""
+"「{message}」に対するペダルからの応答が、{count} 回試行してもありません。"
 
 #: src/optima_air/device.py
 msgid "The pedal keeps sending SysEx without a break."
@@ -809,17 +927,29 @@ msgstr "スロット {slot} を 2 回読み取った結果が異なります。"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
-msgstr "スロット {slot} への書き込みが中断されました: 何かを送信する前に、あと {seconds} 秒待ってください。"
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
+msgstr ""
+"スロット {slot} への書き込みが中断されました: 何かを送信する前に、あと "
+"{seconds} 秒待ってください。"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "スロット {slot} への書き込みが中断されました: そのスロットが修復されるまで、書き込めるのはそのスロットだけです。"
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"スロット {slot} への書き込みが中断されました: そのスロットが修復されるまで、"
+"書き込めるのはそのスロットだけです。"
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
-msgstr "書き込みを拒否しました: ファームウェアが読み取られていないか、プロトコルの検証済みバージョンではありません。"
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
+msgstr ""
+"書き込みを拒否しました: ファームウェアが読み取られていないか、プロトコルの検"
+"証済みバージョンではありません。"
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -848,7 +978,8 @@ msgstr "ヘッダーとフッターの確認応答がないか、予期しない
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
 msgstr[0] "書き込み後、名前のエコーが 1 回ではなく {count} 回返ってきました。"
 
 #: src/optima_air/device.py
@@ -858,7 +989,8 @@ msgstr "書き込み後、名前のエコーが送信した内容と一致しま
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
 msgstr[0] "書き込み後、スロット情報が 1 回ではなく {count} 回返ってきました。"
 
 #: src/optima_air/device.py
@@ -876,8 +1008,12 @@ msgstr "比較中"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "バックアップ {backup} のスロット {slot} はペダルと異なりますが、そのままでは書き換えできません ({error})。何も書き込まれていません。"
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"バックアップ {backup} のスロット {slot} はペダルと異なりますが、そのままでは"
+"書き換えできません ({error})。何も書き込まれていません。"
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -885,8 +1021,11 @@ msgstr "復元中"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
-msgstr "スロット {requested} を要求した後、ペダルはスロット {announced} を通知しました。"
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
+msgstr ""
+"スロット {requested} を要求した後、ペダルはスロット {announced} を通知しまし"
+"た。"
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -897,6 +1036,18 @@ msgstr "テーブル {table} の書き込みに対するペダルからのエコ
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "テーブル {table} のエコーが送信した内容と異なります。"
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "プリセット {preset} がアクティブです。グローバル設定は MANUAL でのみ変更できます。何も送信していません。"
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "{name} について、ペダルは {requested} ではなく {retained} を保持しました。"
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -967,7 +1118,8 @@ msgstr "フォルダー {folder} を作成できません: {error}"
 #: src/optima_air/disque.py
 #, python-brace-format
 msgid "Cannot create the folder {folder}: {path} is not a folder"
-msgstr "フォルダー {folder} を作成できません: {path} はフォルダーではありません"
+msgstr ""
+"フォルダー {folder} を作成できません: {path} はフォルダーではありません"
 
 #: src/optima_air/disque.py
 #, python-brace-format
@@ -1068,21 +1220,29 @@ msgstr "このバックアップは使用できません: {error}"
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
 msgstr[0] "ペダルの {count} スロットを、このバックアップの状態に戻しますか?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
-msgstr "ペダルのスロット {slot} を、このバックアップ (「{name}」) の状態に戻しますか?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgstr ""
+"ペダルのスロット {slot} を、このバックアップ (「{name}」) の状態に戻しますか?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}。\n\nバックアップと内容が異なるスロットのみが書き換えられ、その直前に現在の内容がバックアップされます。"
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}。\n"
+"\n"
+"バックアップと内容が異なるスロットのみが書き換えられ、その直前に現在の内容が"
+"バックアップされます。"
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1175,7 +1335,8 @@ msgstr "WAV ファイルを選択"
 
 #: src/optima_air/gui/fenetre.py
 msgid "One file at a time: a slot holds a single IR."
-msgstr "一度に 1 ファイルのみ: 1 つのスロットには IR を 1 つしか保存できません。"
+msgstr ""
+"一度に 1 ファイルのみ: 1 つのスロットには IR を 1 つしか保存できません。"
 
 #: src/optima_air/gui/fenetre.py
 msgid "Export as WAV"
@@ -1183,18 +1344,30 @@ msgstr "WAV としてエクスポート"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "復元が完了しました。書き換えて読み戻し、一致を確認したスロット: {rewritten}。設定のみ: {settings}。バックアップと既に一致: {unchanged}。"
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"復元が完了しました。書き換えて読み戻し、一致を確認したスロット: {rewritten}。"
+"設定のみ: {settings}。バックアップと既に一致: {unchanged}。"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "スロット {slot}: 中断された書き込みの後も、以前の内容のままです。対処は不要です。"
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"スロット {slot}: 中断された書き込みの後も、以前の内容のままです。対処は不要で"
+"す。"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "スロット {slot}: 中断された書き込みの後、内容が古いものでも新しいものでもありません。修復されるまで、書き込めるのはこのスロットだけです。"
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"スロット {slot}: 中断された書き込みの後、内容が古いものでも新しいものでもあり"
+"ません。修復されるまで、書き込めるのはこのスロットだけです。"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1203,8 +1376,12 @@ msgstr "スロット {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "スロット {slot}: 「{name}」を書き込み、読み戻して一致を確認しました。以前の内容を {backup} にバックアップしました"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"スロット {slot}: 「{name}」を書き込み、読み戻して一致を確認しました。以前の内"
+"容を {backup} にバックアップしました"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1213,8 +1390,12 @@ msgstr "スロット {slot} に書き込み中…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "スロット {slot} への書き込みに失敗しました: {reason} {seconds} 秒間ペダルには触れず、その後スロットの状態を確認します。"
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"スロット {slot} への書き込みに失敗しました: {reason} {seconds} 秒間ペダルには"
+"触れず、その後スロットの状態を確認します。"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1223,8 +1404,12 @@ msgstr "バックアップに失敗しました: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "復元が停止しました: {reason} 処理済みのスロットは正常です。ペダルの状態を再度読み取ります。"
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"復元が停止しました: {reason} 処理済みのスロットは正常です。ペダルの状態を再度"
+"読み取ります。"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1237,7 +1422,8 @@ msgid "Disconnected: {reason}"
 msgstr "切断されました: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
 msgstr "警告: ペダルが通知した識別子が、読み取ったデータと一致しません。"
 
 #: src/optima_air/gui/travail.py
@@ -1260,7 +1446,8 @@ msgstr "オーディオファイルを読み取れません: {file} ({error})"
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "The file has {count} channels: only the first one is kept."
-msgstr "ファイルには {count} チャンネルあります: 最初のチャンネルのみが使用されます。"
+msgstr ""
+"ファイルには {count} チャンネルあります: 最初のチャンネルのみが使用されます。"
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1275,17 +1462,27 @@ msgstr "ファイルに有限でないサンプルが含まれています: {fil
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Sample rate of {rate} Hz: the file was resampled to {target} kHz."
-msgstr "サンプルレート {rate} Hz: ファイルは {target} kHz にリサンプリングされました。"
+msgstr ""
+"サンプルレート {rate} Hz: ファイルは {target} kHz にリサンプリングされまし"
+"た。"
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "ファイルの長さは {duration} ms です: 最初の {count} サンプル ({limit} ms) のみが使用されます。"
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"ファイルの長さは {duration} ms です: 最初の {count} サンプル ({limit} ms) の"
+"みが使用されます。"
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "ペダルが再生するのは最初の {count} サンプル ({limit} ms) のみです: この IR の残りは保存されますが、聞こえません。"
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"ペダルが再生するのは最初の {count} サンプル ({limit} ms) のみです: この IR の"
+"残りは保存されますが、聞こえません。"
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1299,8 +1496,14 @@ msgstr "{file} を正規化すると、浮動小数点数の範囲を超えま�
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "正規化後、IR のピークが {peak} になります (通常の IR は 10 未満): ファイルの 400 Hz～3 kHz に非常に深い谷があり、出力レベルが非常に高くなる可能性があります。"
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"正規化後、IR のピークが {peak} になります (通常の IR は 10 未満): ファイルの "
+"400 Hz～3 kHz に非常に深い谷があり、出力レベルが非常に高くなる可能性がありま"
+"す。"
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1457,7 +1660,8 @@ msgstr "スロット名の形式が不正です"
 
 #: src/optima_air/messages_emission.py
 msgid "identifier with bit 31 set (factory IR): function not yet open"
-msgstr "ビット 31 が立った識別子 (工場出荷時の IR): 機能はまだ開放されていません"
+msgstr ""
+"ビット 31 が立った識別子 (工場出荷時の IR): 機能はまだ開放されていません"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header: slot out of range"
@@ -1499,12 +1703,18 @@ msgstr "データブロック: ペイロードが enc_msb の生成する形式�
 #: src/optima_air/messages_emission.py
 #, python-brace-format
 msgid "data block: non-zero padding beyond the {size} bytes of the IR"
-msgstr "データブロック: IR の {size} バイトを超えた部分に 0 でないパディングがあります"
+msgstr ""
+"データブロック: IR の {size} バイトを超えた部分に 0 でないパディングがありま"
+"す"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "識別子 {value} は 0～{max} の範囲外です: ビット 31 は工場出荷時の IR 用に予約されており、機能はまだ開放されていません"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"識別子 {value} は 0～{max} の範囲外です: ビット 31 は工場出荷時の IR 用に予約"
+"されており、機能はまだ開放されていません"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1666,8 +1876,11 @@ msgstr "予期しないバージョン応答: {error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "コマンド {command}: スロット情報を運ぶのは 0x5c (情報の読み取り) と 0x5b (名前のエコー) のみです"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"コマンド {command}: スロット情報を運ぶのは 0x5c (情報の読み取り) と 0x5b (名"
+"前のエコー) のみです"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1812,8 +2025,12 @@ msgstr "試験登録簿を読み取れません: {file} ({error})"
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "試験登録簿が別のプロセスによってロックされています ({file}): 他のコマンドが終了してから再試行してください。"
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"試験登録簿が別のプロセスによってロックされています ({file}): 他のコマンドが終"
+"了してから再試行してください。"
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1822,7 +2039,9 @@ msgstr "{file} をロックできません: {error}"
 
 #: src/optima_air/transport.py
 msgid "Pedal not found: no “NAI5” sound card. Check the USB cable."
-msgstr "ペダルが見つかりません: 「NAI5」サウンドカードがありません。USB ケーブルを確認してください。"
+msgstr ""
+"ペダルが見つかりません: 「NAI5」サウンドカードがありません。USB ケーブルを確"
+"認してください。"
 
 #: src/optima_air/transport.py
 msgid "XDG_RUNTIME_DIR is not set: cannot take the lock."
@@ -1838,11 +2057,13 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "ペダルは optima-air の別のインスタンスで既に使用されています。"
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "ロックは既に解放されています: ポートに渡すことはできません。"
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
 msgstr "このロックは既にポートに属しています: 2 つ目のポートには渡せません。"
 
 #: src/optima_air/transport.py
@@ -1871,8 +2092,12 @@ msgstr "ポート {port} は存在しません。"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
-msgstr "{port} へのアクセスが拒否されました。「audio」グループに属していることを確認してください (コマンド: id)。"
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
+msgstr ""
+"{port} へのアクセスが拒否されました。「audio」グループに属していることを確認"
+"してください (コマンド: id)。"
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1896,7 +2121,9 @@ msgstr "書き込めません: ポートが閉じています。"
 #: src/optima_air/transport.py
 #, python-brace-format
 msgid "Writing to port {port} failed: no byte accepted."
-msgstr "ポート {port} への書き込みに失敗しました: 1 バイトも受け付けられませんでした。"
+msgstr ""
+"ポート {port} への書き込みに失敗しました: 1 バイトも受け付けられませんでし"
+"た。"
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1905,8 +2132,12 @@ msgstr "ポート {port} への書き込みに失敗しました: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "ポート {port} のドレインが {count} 回連続で中断されました: メッセージはカーネルに渡されていますが、送出の完了を待てませんでした。"
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"ポート {port} のドレインが {count} 回連続で中断されました: メッセージはカーネ"
+"ルに渡されていますが、送出の完了を待てませんでした。"
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1924,8 +2155,12 @@ msgstr "ポート {port} からの読み取りに失敗しました: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "ポート {port} が入力の状態を報告しません ({error}): バイトの損失を検出できないため、ここで停止します。"
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"ポート {port} が入力の状態を報告しません ({error}): バイトの損失を検出できな"
+"いため、ここで停止します。"
 
 #: src/optima_air/transport.py
 #, python-brace-format

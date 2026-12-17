@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,7 +78,9 @@ msgstr "బ్యాకప్ పేరు “{name}” తప్పు రూ�
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
 msgstr "కారణం “{reason}” బ్యాకప్ {name} కారణమైన “{expected}” కంటే భిన్నంగా ఉంది"
 
 #: src/optima_air/archives.py
@@ -104,7 +106,8 @@ msgstr "{field}: తేదీ ఆశించబడింది, {type} వచ�
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
 msgstr "{field} టైమ్ జోన్‌ను కలిగి ఉండాలి (ఉదాహరణకు datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
@@ -139,8 +142,12 @@ msgstr "ఒక IR {expected} బైట్లు, {got} వచ్చాయి"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "స్లాట్ {slot} ఇప్పటికే {backup}లో బ్యాకప్ చేయబడింది: బ్యాకప్ ఒక్కసారి మాత్రమే వ్రాయబడుతుంది, కొత్త బ్యాకప్ చేయండి."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"స్లాట్ {slot} ఇప్పటికే {backup}లో బ్యాకప్ చేయబడింది: బ్యాకప్ ఒక్కసారి మాత్రమే వ్రాయబడుతుంది, కొత్త బ్యాకప్ "
+"చేయండి."
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -251,8 +258,12 @@ msgstr "“{text}” స్లాట్ సంఖ్య కాదు"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "స్లాట్ {slot}కు వ్రాయడం అంతరాయం పొందింది: పెడల్ మరో {seconds} సె వరకు ఒంటరిగా వదిలివేయబడుతుంది. ఆ తర్వాత రన్ చేయండి: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"స్లాట్ {slot}కు వ్రాయడం అంతరాయం పొందింది: పెడల్ మరో {seconds} సె వరకు ఒంటరిగా వదిలివేయబడుతుంది. "
+"ఆ తర్వాత రన్ చేయండి: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +314,41 @@ msgid "Preamp: off"
 msgstr "ప్రీయాంప్: ఆఫ్"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: “{value}” 0 నుండి 100 వరకు ఉన్న పూర్ణ సంఖ్య కాదు"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: “{value}” {choices} లో ఒకటి కాదు"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: “{value}” on గానీ off గానీ కాదు"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "స్లాట్ {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "సక్రియ స్లాట్: {slot} “{name}”"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "పేరు"
 
@@ -322,20 +368,15 @@ msgstr "లో కట్"
 msgid "High cut"
 msgstr "హై కట్"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "హెచ్చరిక: పెడల్ ప్రకటించిన ఐడెంటిఫైయర్ ({announced}) మళ్లీ చదివిన తర్వాత కూడా చదివిన డేటాతో ({computed}) సరిపోలడం లేదు. అయినప్పటికీ బ్యాకప్ చేయబడుతుంది."
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"హెచ్చరిక: పెడల్ ప్రకటించిన ఐడెంటిఫైయర్ ({announced}) మళ్లీ చదివిన తర్వాత కూడా చదివిన డేటాతో "
+"({computed}) సరిపోలడం లేదు. అయినప్పటికీ బ్యాకప్ చేయబడుతుంది."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -485,8 +526,12 @@ msgstr "చదువుతోంది: {total}లో {done}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "హెచ్చరిక: స్లాట్ {slot} కోసం ప్రకటించిన ఐడెంటిఫైయర్ మళ్లీ చదివిన తర్వాత కూడా చదివిన డేటాతో సరిపోలడం లేదు. అయినప్పటికీ బ్యాకప్ చేయబడుతుంది."
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"హెచ్చరిక: స్లాట్ {slot} కోసం ప్రకటించిన ఐడెంటిఫైయర్ మళ్లీ చదివిన తర్వాత కూడా చదివిన డేటాతో సరిపోలడం లేదు. "
+"అయినప్పటికీ బ్యాకప్ చేయబడుతుంది."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -519,10 +564,18 @@ msgstr "--name ఒకే స్లాట్‌ను పునరుద్ధర
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "పెడల్‌ను బ్యాకప్ {backup} స్థితికి ({count} స్లాట్) తిరిగి తీసుకురావాలా? భిన్నంగా ఉన్న స్లాట్లు మాత్రమే, వాటి కంటెంట్ బ్యాకప్ చేసిన తర్వాత, తిరిగి వ్రాయబడతాయి."
-msgstr[1] "పెడల్‌ను బ్యాకప్ {backup} స్థితికి ({count} స్లాట్లు) తిరిగి తీసుకురావాలా? భిన్నంగా ఉన్న స్లాట్లు మాత్రమే, వాటి కంటెంట్ బ్యాకప్ చేసిన తర్వాత, తిరిగి వ్రాయబడతాయి."
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"పెడల్‌ను బ్యాకప్ {backup} స్థితికి ({count} స్లాట్) తిరిగి తీసుకురావాలా? భిన్నంగా ఉన్న స్లాట్లు మాత్రమే, "
+"వాటి కంటెంట్ బ్యాకప్ చేసిన తర్వాత, తిరిగి వ్రాయబడతాయి."
+msgstr[1] ""
+"పెడల్‌ను బ్యాకప్ {backup} స్థితికి ({count} స్లాట్లు) తిరిగి తీసుకురావాలా? భిన్నంగా ఉన్న స్లాట్లు మాత్రమే, "
+"వాటి కంటెంట్ బ్యాకప్ చేసిన తర్వాత, తిరిగి వ్రాయబడతాయి."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -575,8 +628,12 @@ msgstr "స్లాట్ {slot}: అది ఇప్పటికీ ఇంత�
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "స్లాట్ {slot}: దాని కంటెంట్ పాతదీ కాదు, కొత్తదీ కాదు. అది ఉన్నట్లుగా తిరిగి ఉంచడానికి: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"స్లాట్ {slot}: దాని కంటెంట్ పాతదీ కాదు, కొత్తదీ కాదు. అది ఉన్నట్లుగా తిరిగి ఉంచడానికి: optima-air "
+"restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -610,6 +667,36 @@ msgstr "విండోను తెరువు"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "ఫర్మ్‌వేర్ వెర్షన్, ప్రీసెట్ మరియు సెట్టింగ్‌లు"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "స్థితిని మరియు 23 స్లాట్లను JSONగా ముద్రించు"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "పెడల్ సెట్టింగ్‌ను మార్చు (MANUALలో మాత్రమే)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "వీటిలో ఒకటి: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0 నుండి 100 వరకు; routing: {routings}; ir, preamp: on లేదా off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "స్లాట్ యొక్క వాల్యూమ్, లో కట్ లేదా హై కట్‌ను మార్చు"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0 నుండి 100 వరకు"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "స్లాట్‌ను సక్రియంగా చేయి (MANUALలో మాత్రమే)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -690,8 +777,12 @@ msgstr "ట్రయల్ ఫంక్షన్ల రిజిస్టర్"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "స్లాట్ {slot}కు వ్రాత అసంపూర్తిగా మిగిలిపోయింది. పెడల్ కొంతసేపు ఒంటరిగా వదిలివేయబడుతుంది; ఆ తర్వాత రన్ చేయండి: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"స్లాట్ {slot}కు వ్రాత అసంపూర్తిగా మిగిలిపోయింది. పెడల్ కొంతసేపు ఒంటరిగా వదిలివేయబడుతుంది; ఆ తర్వాత రన్ "
+"చేయండి: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -709,8 +800,12 @@ msgstr "బైట్ {byte} 7 బిట్ల వెలుపల ఉంది"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "{count} 7-బిట్ బైట్లు {bits} పాడింగ్ బిట్లను వదిలిపెడతాయి, enc7 ఎప్పుడూ 6 కంటే ఎక్కువ ఉత్పత్తి చేయదు"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"{count} 7-బిట్ బైట్లు {bits} పాడింగ్ బిట్లను వదిలిపెడతాయి, enc7 ఎప్పుడూ 6 కంటే ఎక్కువ ఉత్పత్తి "
+"చేయదు"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -723,8 +818,12 @@ msgstr "ఒక బ్లాక్ {expected} బైట్లు, {got} వచ్
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "బ్లాక్ మొత్తం {sum} ({hex}) పంపబడే 14 బిట్లను మించిపోయింది (గరిష్ఠం {max}): పెడల్‌పై ఎప్పుడూ కనిపించలేదు, ధ్రువీకరించే వరకు తిరస్కరించబడుతుంది"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"బ్లాక్ మొత్తం {sum} ({hex}) పంపబడే 14 బిట్లను మించిపోయింది (గరిష్ఠం {max}): పెడల్‌పై ఎప్పుడూ "
+"కనిపించలేదు, ధ్రువీకరించే వరకు తిరస్కరించబడుతుంది"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -765,13 +864,17 @@ msgstr "28-బిట్ మొత్తంలో బైట్ {byte} 7 బిట
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
 msgstr "ఒక వ్రాత అంతరాయం పొందింది: పెడల్ మరో {seconds} సె వరకు ఒంటరిగా వదిలివేయబడుతుంది."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "“{message}”: వ్రాత సందేశాన్ని పూర్తి స్లాట్ వ్రాత (బ్యాకప్, జర్నల్, తిరిగి చదవడం) మాత్రమే పంపగలదు."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"“{message}”: వ్రాత సందేశాన్ని పూర్తి స్లాట్ వ్రాత (బ్యాకప్, జర్నల్, తిరిగి చదవడం) మాత్రమే పంపగలదు."
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
@@ -779,12 +882,18 @@ msgstr "ఫర్మ్‌వేర్ వెర్షన్ ఇంకా చద
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "తెలియని ఫర్మ్‌వేర్ {found} (ప్రోటోకాల్ {verified}లో ధ్రువీకరించబడింది): చదవడం మాత్రమే అనుమతించబడుతుంది."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"తెలియని ఫర్మ్‌వేర్ {found} (ప్రోటోకాల్ {verified}లో ధ్రువీకరించబడింది): చదవడం మాత్రమే "
+"అనుమతించబడుతుంది."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
 msgstr "“{message}” ఒక ట్రయల్ ఫంక్షన్ (“{function}”), పెడల్‌పై ఇంకా ధ్రువీకరించబడలేదు."
 
 #: src/optima_air/device.py
@@ -813,16 +922,22 @@ msgstr "స్లాట్ {slot} యొక్క రెండు రీడ్�
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
 msgstr "స్లాట్ {slot}కు వ్రాత అంతరాయం పొందింది: ఏదైనా పంపే ముందు మరో {seconds} సె వేచి ఉండండి."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
 msgstr "స్లాట్ {slot}కు వ్రాత అంతరాయం పొందింది: ఆ స్లాట్ సరిచేయబడే వరకు, వ్రాయగలిగే ఏకైక స్లాట్ అదే."
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
 msgstr "వ్రాత తిరస్కరించబడింది: ఫర్మ్‌వేర్ చదవబడలేదు, లేదా ప్రోటోకాల్ ధ్రువీకరించబడిన ఫర్మ్‌వేర్ కాదు."
 
 #: src/optima_air/device.py
@@ -853,7 +968,8 @@ msgstr "హెడర్ మరియు ఫుటర్ అక్నాలెడ
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
 msgstr[0] "వ్రాసిన తర్వాత, పేరు ఎకో ఒక్కసారికి బదులుగా {count} సారి వచ్చింది."
 msgstr[1] "వ్రాసిన తర్వాత, పేరు ఎకో ఒక్కసారికి బదులుగా {count} సార్లు వచ్చింది."
 
@@ -864,7 +980,8 @@ msgstr "వ్రాసిన తర్వాత, పేరు ఎకో పం�
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
 msgstr[0] "వ్రాసిన తర్వాత, స్లాట్ సమాచారం ఒక్కసారికి బదులుగా {count} సారి వచ్చింది."
 msgstr[1] "వ్రాసిన తర్వాత, స్లాట్ సమాచారం ఒక్కసారికి బదులుగా {count} సార్లు వచ్చింది."
 
@@ -883,8 +1000,12 @@ msgstr "పోలుస్తోంది"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "బ్యాకప్ {backup} యొక్క స్లాట్ {slot} పెడల్ నుండి భిన్నంగా ఉంది, కానీ ఉన్నది ఉన్నట్లుగా తిరిగి వ్రాయడం సాధ్యం కాదు ({error}). ఏదీ వ్రాయబడలేదు."
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"బ్యాకప్ {backup} యొక్క స్లాట్ {slot} పెడల్ నుండి భిన్నంగా ఉంది, కానీ ఉన్నది ఉన్నట్లుగా తిరిగి వ్రాయడం "
+"సాధ్యం కాదు ({error}). ఏదీ వ్రాయబడలేదు."
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -892,7 +1013,8 @@ msgstr "పునరుద్ధరిస్తోంది"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
 msgstr "స్లాట్ {requested} అభ్యర్థించిన తర్వాత పెడల్ స్లాట్ {announced}ను ప్రకటిస్తోంది."
 
 #: src/optima_air/device.py
@@ -904,6 +1026,18 @@ msgstr "టేబుల్ {table} వ్రాతకు పెడల్ ను�
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "టేబుల్ {table} ఎకో పంపినదానికి భిన్నంగా ఉంది."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "ప్రీసెట్ {preset} సక్రియంగా ఉంది: గ్లోబల్ సెట్టింగ్‌లు MANUALలో మాత్రమే మార్చబడతాయి. ఏమీ పంపబడలేదు."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "{name} కోసం {requested}కు బదులుగా పెడల్ {retained}ను ఉంచుకుంది."
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1076,13 +1210,15 @@ msgstr "ఈ బ్యాకప్‌ను ఉపయోగించడం సా
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
 msgstr[0] "పెడల్ యొక్క {count} స్లాట్‌ను ఈ బ్యాకప్ స్థితికి తిరిగి తీసుకురావాలా?"
 msgstr[1] "పెడల్ యొక్క {count} స్లాట్లను ఈ బ్యాకప్ స్థితికి తిరిగి తీసుకురావాలా?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
 msgstr "పెడల్ యొక్క స్లాట్ {slot}ను ఈ బ్యాకప్ (“{name}”) స్థితికి తిరిగి తీసుకురావాలా?"
 
 #: src/optima_air/gui/dialogues.py
@@ -1090,8 +1226,13 @@ msgstr "పెడల్ యొక్క స్లాట్ {slot}ను ఈ బ�
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}.\n\nబ్యాకప్ నుండి భిన్నంగా ఉన్న స్లాట్ మాత్రమే తిరిగి వ్రాయబడుతుంది, దాని ప్రస్తుత కంటెంట్ దానికి ముందే బ్యాకప్ చేయబడుతుంది."
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}.\n"
+"\n"
+"బ్యాకప్ నుండి భిన్నంగా ఉన్న స్లాట్ మాత్రమే తిరిగి వ్రాయబడుతుంది, దాని ప్రస్తుత కంటెంట్ దానికి ముందే బ్యాకప్ "
+"చేయబడుతుంది."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1192,18 +1333,30 @@ msgstr "WAVగా ఎగుమతి చేయి"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "పునరుద్ధరణ పూర్తయింది. తిరిగి వ్రాయబడి, తిరిగి చదివినప్పుడు ఒకేలా ఉన్న స్లాట్లు: {rewritten}. సెట్టింగ్‌లు మాత్రమే: {settings}. బ్యాకప్‌తో ఇప్పటికే ఒకేలా ఉన్నవి: {unchanged}."
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"పునరుద్ధరణ పూర్తయింది. తిరిగి వ్రాయబడి, తిరిగి చదివినప్పుడు ఒకేలా ఉన్న స్లాట్లు: {rewritten}. "
+"సెట్టింగ్‌లు మాత్రమే: {settings}. బ్యాకప్‌తో ఇప్పటికే ఒకేలా ఉన్నవి: {unchanged}."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "స్లాట్ {slot}: అంతరాయం పొందిన వ్రాత తర్వాత, అది ఇప్పటికీ ఇంతకు ముందు ఉన్నదాన్నే కలిగి ఉంది. చేయాల్సిందేమీ లేదు."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"స్లాట్ {slot}: అంతరాయం పొందిన వ్రాత తర్వాత, అది ఇప్పటికీ ఇంతకు ముందు ఉన్నదాన్నే కలిగి ఉంది. "
+"చేయాల్సిందేమీ లేదు."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "స్లాట్ {slot}: అంతరాయం పొందిన వ్రాత తర్వాత, అది పాత కంటెంట్‌నూ కొత్త కంటెంట్‌నూ కలిగి లేదు. అది సరిచేయబడే వరకు, వ్రాయగలిగే ఏకైక స్లాట్ అదే."
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"స్లాట్ {slot}: అంతరాయం పొందిన వ్రాత తర్వాత, అది పాత కంటెంట్‌నూ కొత్త కంటెంట్‌నూ కలిగి లేదు. అది "
+"సరిచేయబడే వరకు, వ్రాయగలిగే ఏకైక స్లాట్ అదే."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1212,8 +1365,12 @@ msgstr "స్లాట్ {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "స్లాట్ {slot}: “{name}” వ్రాయబడింది మరియు తిరిగి చదివినప్పుడు ఒకేలా ఉంది. మునుపటి కంటెంట్ {backup}లో బ్యాకప్ చేయబడింది"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"స్లాట్ {slot}: “{name}” వ్రాయబడింది మరియు తిరిగి చదివినప్పుడు ఒకేలా ఉంది. మునుపటి కంటెంట్ "
+"{backup}లో బ్యాకప్ చేయబడింది"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1222,8 +1379,12 @@ msgstr "స్లాట్ {slot}ను వ్రాస్తోంది…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "స్లాట్ {slot}ను వ్రాయడం విఫలమైంది: {reason} పెడల్ {seconds} సె వరకు ఒంటరిగా వదిలివేయబడుతుంది, ఆ తర్వాత స్లాట్ స్థితి తనిఖీ చేయబడుతుంది."
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"స్లాట్ {slot}ను వ్రాయడం విఫలమైంది: {reason} పెడల్ {seconds} సె వరకు ఒంటరిగా వదిలివేయబడుతుంది, "
+"ఆ తర్వాత స్లాట్ స్థితి తనిఖీ చేయబడుతుంది."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1232,8 +1393,12 @@ msgstr "బ్యాకప్ విఫలమైంది: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "పునరుద్ధరణ ఆగిపోయింది: {reason} ఇప్పటికే నిర్వహించిన స్లాట్లు సక్రమంగా ఉన్నాయి; పెడల్ స్థితి మళ్లీ చదవబడుతుంది."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"పునరుద్ధరణ ఆగిపోయింది: {reason} ఇప్పటికే నిర్వహించిన స్లాట్లు సక్రమంగా ఉన్నాయి; పెడల్ స్థితి మళ్లీ "
+"చదవబడుతుంది."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1246,7 +1411,8 @@ msgid "Disconnected: {reason}"
 msgstr "డిస్‌కనెక్ట్ అయింది: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
 msgstr "హెచ్చరిక: పెడల్ ప్రకటించిన ఐడెంటిఫైయర్ చదివిన డేటాతో సరిపోలడం లేదు."
 
 #: src/optima_air/gui/travail.py
@@ -1288,13 +1454,19 @@ msgstr "{rate} Hz నమూనా రేటు: ఫైల్ {target} kHzకు 
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
 msgstr "ఫైల్ {duration} ms ఉంది: మొదటి {count} నమూనాలు ({limit} ms) మాత్రమే ఉంచబడతాయి."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "పెడల్ మొదటి {count} నమూనాలను ({limit} ms) మాత్రమే ప్లే చేస్తుంది: ఈ IR యొక్క మిగతా భాగం నిల్వ చేయబడుతుంది కానీ వినిపించదు."
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"పెడల్ మొదటి {count} నమూనాలను ({limit} ms) మాత్రమే ప్లే చేస్తుంది: ఈ IR యొక్క మిగతా భాగం నిల్వ "
+"చేయబడుతుంది కానీ వినిపించదు."
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1308,8 +1480,13 @@ msgstr "{file}ను నార్మలైజ్ చేయడం ఫ్లోట
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "నార్మలైజేషన్ తర్వాత, IR గరిష్ఠం {peak} (సాధారణ IRలు 10 కంటే తక్కువగా ఉంటాయి): ఫైల్‌లో 400 Hz మరియు 3 kHz మధ్య చాలా లోతైన పల్లం ఉంది, అవుట్‌పుట్ స్థాయి చాలా ఎక్కువగా ఉండవచ్చు."
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"నార్మలైజేషన్ తర్వాత, IR గరిష్ఠం {peak} (సాధారణ IRలు 10 కంటే తక్కువగా ఉంటాయి): ఫైల్‌లో 400 Hz "
+"మరియు 3 kHz మధ్య చాలా లోతైన పల్లం ఉంది, అవుట్‌పుట్ స్థాయి చాలా ఎక్కువగా ఉండవచ్చు."
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1512,8 +1689,12 @@ msgstr "డేటా బ్లాక్: IR యొక్క {size} బైట్�
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "ఐడెంటిఫైయర్ {value} 0..{max} పరిధి వెలుపల ఉంది: బిట్ 31 ఫ్యాక్టరీ IRల కోసం కేటాయించబడింది, ఇది ఇంకా తెరవబడని ఫంక్షన్"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"ఐడెంటిఫైయర్ {value} 0..{max} పరిధి వెలుపల ఉంది: బిట్ 31 ఫ్యాక్టరీ IRల కోసం కేటాయించబడింది, ఇది "
+"ఇంకా తెరవబడని ఫంక్షన్"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1675,8 +1856,10 @@ msgstr "ఊహించని వెర్షన్ సమాధానం: {erro
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "కమాండ్ {command}: 0x5c (సమాచార రీడ్) మరియు 0x5b (పేరు ఎకో) మాత్రమే స్లాట్ సమాచారాన్ని కలిగి ఉంటాయి"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"కమాండ్ {command}: 0x5c (సమాచార రీడ్) మరియు 0x5b (పేరు ఎకో) మాత్రమే స్లాట్ సమాచారాన్ని కలిగి ఉంటాయి"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1821,8 +2004,11 @@ msgstr "చదవలేని ట్రయల్ రిజిస్టర్: {f
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "ట్రయల్ రిజిస్టర్ మరొక ప్రాసెస్ ద్వారా లాక్ చేయబడింది ({file}): ఆ కమాండ్ పూర్తయిన తర్వాత మళ్లీ ప్రయత్నించండి."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"ట్రయల్ రిజిస్టర్ మరొక ప్రాసెస్ ద్వారా లాక్ చేయబడింది ({file}): ఆ కమాండ్ పూర్తయిన తర్వాత మళ్లీ ప్రయత్నించండి."
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1847,11 +2033,13 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "పెడల్‌ను optima-air యొక్క మరొక ఇన్‌స్టెన్స్ ఇప్పటికే ఉపయోగిస్తోంది."
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "లాక్ ఇప్పటికే విడుదల చేయబడింది: దాన్ని ఇకపై పోర్ట్‌కు ఇవ్వడం సాధ్యం కాదు."
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
 msgstr "ఈ లాక్ ఇప్పటికే ఒక పోర్ట్‌కు చెందింది: దాన్ని రెండవ దానికి ఇవ్వడం సాధ్యం కాదు."
 
 #: src/optima_air/transport.py
@@ -1880,7 +2068,9 @@ msgstr "పోర్ట్ {port} లేదు."
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
 msgstr "{port}కు ప్రాప్యత నిరాకరించబడింది. మీరు “audio” గ్రూప్‌లో ఉన్నారో తనిఖీ చేయండి (కమాండ్: id)."
 
 #: src/optima_air/transport.py
@@ -1914,8 +2104,12 @@ msgstr "పోర్ట్ {port}కు వ్రాయడం విఫలమై
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "పోర్ట్ {port}ను డ్రెయిన్ చేయడం వరుసగా {count} సార్లు అంతరాయం పొందింది: సందేశం కెర్నల్‌కు అప్పగించబడింది, కానీ దాని నిష్క్రమణ కోసం వేచి ఉండడం సాధ్యం కాలేదు."
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"పోర్ట్ {port}ను డ్రెయిన్ చేయడం వరుసగా {count} సార్లు అంతరాయం పొందింది: సందేశం కెర్నల్‌కు "
+"అప్పగించబడింది, కానీ దాని నిష్క్రమణ కోసం వేచి ఉండడం సాధ్యం కాలేదు."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1933,8 +2127,12 @@ msgstr "పోర్ట్ {port} నుండి చదవడం విఫల�
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "పోర్ట్ {port} తన ఇన్‌పుట్ స్థితిని నివేదించడం లేదు ({error}): బైట్ నష్టాన్ని గుర్తించడం సాధ్యం కాదు, ఇక్కడ ఆపుతోంది."
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"పోర్ట్ {port} తన ఇన్‌పుట్ స్థితిని నివేదించడం లేదు ({error}): బైట్ నష్టాన్ని గుర్తించడం సాధ్యం కాదు, "
+"ఇక్కడ ఆపుతోంది."
 
 #: src/optima_air/transport.py
 #, python-brace-format

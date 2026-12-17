@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,8 +78,12 @@ msgstr "felaktigt namn på säkerhetskopia “{name}”"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
-msgstr "orsaken “{reason}” skiljer sig från säkerhetskopian {name}, orsak “{expected}”"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
+msgstr ""
+"orsaken “{reason}” skiljer sig från säkerhetskopian {name}, orsak "
+"“{expected}”"
 
 #: src/optima_air/archives.py
 msgid "unreadable date {date!r}"
@@ -104,7 +108,8 @@ msgstr "{field}: datum förväntades, fick {type}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
 msgstr "{field} måste ha en tidszon (till exempel datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
@@ -139,8 +144,12 @@ msgstr "en IR är {expected} byte, fick {got}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "plats {slot} är redan säkerhetskopierad i {backup}: en säkerhetskopia skrivs bara en gång, gör en ny säkerhetskopia."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"plats {slot} är redan säkerhetskopierad i {backup}: en säkerhetskopia skrivs "
+"bara en gång, gör en ny säkerhetskopia."
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -251,8 +260,12 @@ msgstr "“{text}” är inte ett platsnummer"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "En skrivning till plats {slot} avbröts: pedalen lämnas ifred ytterligare {seconds} s. Kör sedan: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"En skrivning till plats {slot} avbröts: pedalen lämnas ifred ytterligare "
+"{seconds} s. Kör sedan: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +316,41 @@ msgid "Preamp: off"
 msgstr "Preamp: av"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: “{value}” är inte ett heltal från 0 till 100"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: “{value}” är inget av {choices}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: “{value}” är varken on eller off"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "Plats {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "Aktiv plats: {slot} “{name}”"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "Namn"
 
@@ -322,20 +370,16 @@ msgstr "Low cut"
 msgid "High cut"
 msgstr "High cut"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "Varning: identifieraren som pedalen angav ({announced}) stämmer inte med de lästa uppgifterna ({computed}), inte ens efter ny läsning. Säkerhetskopian görs ändå."
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"Varning: identifieraren som pedalen angav ({announced}) stämmer inte med de "
+"lästa uppgifterna ({computed}), inte ens efter ny läsning. Säkerhetskopian "
+"görs ändå."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -382,8 +426,10 @@ msgstr[1] "Varning: {count} SysEx tappades under mottagningen."
 #, python-brace-format
 msgid "Warning: {count} input buffer overflow, bytes were lost."
 msgid_plural "Warning: {count} input buffer overflows, bytes were lost."
-msgstr[0] "Varning: {count} överflöde i inmatningsbufferten, byte gick förlorade."
-msgstr[1] "Varning: {count} överflöden i inmatningsbufferten, byte gick förlorade."
+msgstr[0] ""
+"Varning: {count} överflöde i inmatningsbufferten, byte gick förlorade."
+msgstr[1] ""
+"Varning: {count} överflöden i inmatningsbufferten, byte gick förlorade."
 
 #: src/optima_air/cli.py
 msgid "y"
@@ -413,7 +459,9 @@ msgstr "Avbrutet: ingenting skickades."
 
 #: src/optima_air/cli.py
 msgid "Announcement already sent by the connection sequence: not sent twice."
-msgstr "Annonseringen har redan skickats av anslutningssekvensen: skickas inte två gånger."
+msgstr ""
+"Annonseringen har redan skickats av anslutningssekvensen: skickas inte två "
+"gånger."
 
 #: src/optima_air/cli.py
 msgid "Announcement sent: answer received"
@@ -485,8 +533,12 @@ msgstr "Läser: {done} av {total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "Varning: identifieraren som angavs för plats {slot} stämmer inte med de lästa uppgifterna, inte ens efter ny läsning. Säkerhetskopia tas ändå."
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"Varning: identifieraren som angavs för plats {slot} stämmer inte med de "
+"lästa uppgifterna, inte ens efter ny läsning. Säkerhetskopia tas ändå."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -519,10 +571,20 @@ msgstr "--name gäller bara vid återställning av en enda plats."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "Återställa pedalen till tillståndet i säkerhetskopian {backup} ({count} plats)? Bara de platser som avviker skrivs om, efter att deras innehåll har säkerhetskopierats."
-msgstr[1] "Återställa pedalen till tillståndet i säkerhetskopian {backup} ({count} platser)? Bara de platser som avviker skrivs om, efter att deras innehåll har säkerhetskopierats."
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"Återställa pedalen till tillståndet i säkerhetskopian {backup} ({count} "
+"plats)? Bara de platser som avviker skrivs om, efter att deras innehåll har "
+"säkerhetskopierats."
+msgstr[1] ""
+"Återställa pedalen till tillståndet i säkerhetskopian {backup} ({count} "
+"platser)? Bara de platser som avviker skrivs om, efter att deras innehåll "
+"har säkerhetskopierats."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -547,7 +609,8 @@ msgstr "Platser som redan är identiska med säkerhetskopian: {slots}"
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Rewrite slot {slot} “{current}” from the backup {backup} (“{name}”)?"
-msgstr "Skriva om plats {slot} “{current}” från säkerhetskopian {backup} (“{name}”)?"
+msgstr ""
+"Skriva om plats {slot} “{current}” från säkerhetskopian {backup} (“{name}”)?"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -571,12 +634,17 @@ msgstr "Plats {slot}: den avbrutna skrivningen hade slutförts. Inget att göra.
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot}: it still holds what it held before. Nothing to do."
-msgstr "Plats {slot}: innehåller fortfarande det den innehöll förut. Inget att göra."
+msgstr ""
+"Plats {slot}: innehåller fortfarande det den innehöll förut. Inget att göra."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "Plats {slot}: innehållet är varken det gamla eller det nya. För att återställa den som den var: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"Plats {slot}: innehållet är varken det gamla eller det nya. För att "
+"återställa den som den var: optima-air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -610,6 +678,36 @@ msgstr "öppna fönstret"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "firmwareversion, preset och inställningar"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "visa tillståndet och de 23 platserna som JSON"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "ändra en inställning på pedalen (endast i MANUAL)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "något av: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0 till 100; routing: {routings}; ir, preamp: on eller off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "ändra volymen, low cut eller high cut för en plats"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0 till 100"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "gör en plats aktiv (endast i MANUAL)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -690,8 +788,12 @@ msgstr "register över provfunktionerna"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "En skrivning till plats {slot} blev inte klar. Pedalen lämnas ifred en stund; kör sedan: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"En skrivning till plats {slot} blev inte klar. Pedalen lämnas ifred en "
+"stund; kör sedan: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -709,8 +811,12 @@ msgstr "byte {byte} utanför 7 bitar"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "{count} 7-bitars byte lämnar {bits} utfyllnadsbitar, enc7 ger aldrig fler än 6"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"{count} 7-bitars byte lämnar {bits} utfyllnadsbitar, enc7 ger aldrig fler än "
+"6"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -723,8 +829,12 @@ msgstr "ett block är {expected} byte, fick {got}"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "blocksumma {sum} ({hex}) över de 14 överförda bitarna (max {max}): aldrig sett på pedalen, avvisas tills den har verifierats"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"blocksumma {sum} ({hex}) över de 14 överförda bitarna (max {max}): aldrig "
+"sett på pedalen, avvisas tills den har verifierats"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -765,13 +875,18 @@ msgstr "byte {byte} utanför 7 bitar i en summa på 28 bitar"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
 msgstr "En skrivning avbröts: pedalen lämnas ifred ytterligare {seconds} s."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "“{message}”: ett skrivmeddelande kan bara skickas av en fullständig skrivning till en plats (säkerhetskopia, journal, återläsning)."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"“{message}”: ett skrivmeddelande kan bara skickas av en fullständig "
+"skrivning till en plats (säkerhetskopia, journal, återläsning)."
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
@@ -779,13 +894,21 @@ msgstr "Firmwareversionen har inte lästs än: bara läsning är tillåten."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "Okänd firmware {found} (protokollet verifierat på {verified}): bara läsning är tillåten."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"Okänd firmware {found} (protokollet verifierat på {verified}): bara läsning "
+"är tillåten."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
-msgstr "“{message}” är en provfunktion (“{function}”), ännu inte validerad på pedalen."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
+msgstr ""
+"“{message}” är en provfunktion (“{function}”), ännu inte validerad på "
+"pedalen."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -813,17 +936,29 @@ msgstr "Två läsningar av plats {slot} ger olika data."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
-msgstr "En skrivning till plats {slot} avbröts: vänta ytterligare {seconds} s innan du skickar något."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
+msgstr ""
+"En skrivning till plats {slot} avbröts: vänta ytterligare {seconds} s innan "
+"du skickar något."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "En skrivning till plats {slot} avbröts: tills den platsen har rättats är det den enda som kan skrivas till."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"En skrivning till plats {slot} avbröts: tills den platsen har rättats är det "
+"den enda som kan skrivas till."
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
-msgstr "Skrivning avvisad: firmwaren har inte lästs, eller är inte den som protokollet har verifierats på."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
+msgstr ""
+"Skrivning avvisad: firmwaren har inte lästs, eller är inte den som "
+"protokollet har verifierats på."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -853,9 +988,11 @@ msgstr "Kvittenser för sidhuvud och sidfot saknas eller är oväntade."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
 msgstr[0] "Efter skrivningen kom namnekot {count} gång i stället för en gång."
-msgstr[1] "Efter skrivningen kom namnekot {count} gånger i stället för en gång."
+msgstr[1] ""
+"Efter skrivningen kom namnekot {count} gånger i stället för en gång."
 
 #: src/optima_air/device.py
 msgid "After the write, the name echo does not match what was sent."
@@ -864,13 +1001,18 @@ msgstr "Efter skrivningen stämmer namnekot inte med det som skickades."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
-msgstr[0] "Efter skrivningen kom platsinformationen {count} gång i stället för en gång."
-msgstr[1] "Efter skrivningen kom platsinformationen {count} gånger i stället för en gång."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
+msgstr[0] ""
+"Efter skrivningen kom platsinformationen {count} gång i stället för en gång."
+msgstr[1] ""
+"Efter skrivningen kom platsinformationen {count} gånger i stället för en "
+"gång."
 
 #: src/optima_air/device.py
 msgid "After the write, the slot info does not match what was sent."
-msgstr "Efter skrivningen stämmer platsinformationen inte med det som skickades."
+msgstr ""
+"Efter skrivningen stämmer platsinformationen inte med det som skickades."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -883,8 +1025,12 @@ msgstr "Jämför"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "Plats {slot} i säkerhetskopian {backup} skiljer sig från pedalen men kan inte skrivas om som den är ({error}). Ingenting skrevs."
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"Plats {slot} i säkerhetskopian {backup} skiljer sig från pedalen men kan "
+"inte skrivas om som den är ({error}). Ingenting skrevs."
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -892,7 +1038,8 @@ msgstr "Återställer"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
 msgstr "Pedalen anger plats {announced} efter att plats {requested} begärdes."
 
 #: src/optima_air/device.py
@@ -904,6 +1051,18 @@ msgstr "Inget eko från pedalen på skrivningen av tabell {table}."
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "Eko från tabell {table} skiljer sig från det som skickades."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "Preset {preset} är aktiv: globala inställningar ändras bara i MANUAL. Inget skickades."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "Pedalen behöll {retained} för {name} i stället för {requested}."
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1076,25 +1235,34 @@ msgstr "Den här säkerhetskopian kan inte användas: {error}"
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
-msgstr[0] "Återställa pedalens {count} plats till tillståndet i den här säkerhetskopian?"
-msgstr[1] "Återställa pedalens {count} platser till tillståndet i den här säkerhetskopian?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
+msgstr[0] ""
+"Återställa pedalens {count} plats till tillståndet i den här säkerhetskopian?"
+msgstr[1] ""
+"Återställa pedalens {count} platser till tillståndet i den här "
+"säkerhetskopian?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
-msgstr "Återställa pedalens plats {slot} till tillståndet i den här säkerhetskopian (“{name}”)?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgstr ""
+"Återställa pedalens plats {slot} till tillståndet i den här säkerhetskopian "
+"(“{name}”)?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
 msgstr ""
 "{backup}.\n"
 "\n"
-"Bara en plats som skiljer sig från säkerhetskopian skrivs om, och dess nuvarande innehåll säkerhetskopieras precis innan."
+"Bara en plats som skiljer sig från säkerhetskopian skrivs om, och dess "
+"nuvarande innehåll säkerhetskopieras precis innan."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1195,18 +1363,32 @@ msgstr "Exportera som WAV"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "Återställningen är klar. Platser omskrivna och återlästa identiskt: {rewritten}. Bara inställningar: {settings}. Redan identiska med säkerhetskopian: {unchanged}."
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"Återställningen är klar. Platser omskrivna och återlästa identiskt: "
+"{rewritten}. Bara inställningar: {settings}. Redan identiska med "
+"säkerhetskopian: {unchanged}."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "Plats {slot}: efter den avbrutna skrivningen innehåller den fortfarande det den innehöll förut. Inget att göra."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"Plats {slot}: efter den avbrutna skrivningen innehåller den fortfarande det "
+"den innehöll förut. Inget att göra."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "Plats {slot}: efter den avbrutna skrivningen innehåller den varken det gamla eller det nya innehållet. Tills den har rättats är den den enda platsen som kan skrivas till."
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"Plats {slot}: efter den avbrutna skrivningen innehåller den varken det gamla "
+"eller det nya innehållet. Tills den har rättats är den den enda platsen som "
+"kan skrivas till."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1215,8 +1397,12 @@ msgstr "Plats {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "Plats {slot}: “{name}” skriven och återläst identiskt. Tidigare innehåll säkerhetskopierat i {backup}"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"Plats {slot}: “{name}” skriven och återläst identiskt. Tidigare innehåll "
+"säkerhetskopierat i {backup}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1225,8 +1411,12 @@ msgstr "Skriver plats {slot}…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "Skrivningen av plats {slot} misslyckades: {reason} Pedalen lämnas ifred i {seconds} s, därefter kontrolleras platsens tillstånd."
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"Skrivningen av plats {slot} misslyckades: {reason} Pedalen lämnas ifred i "
+"{seconds} s, därefter kontrolleras platsens tillstånd."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1235,8 +1425,12 @@ msgstr "Säkerhetskopieringen misslyckades: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "Återställningen stoppades: {reason} De platser som redan hanterats är i ordning; pedalens tillstånd läses om."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"Återställningen stoppades: {reason} De platser som redan hanterats är i "
+"ordning; pedalens tillstånd läses om."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1249,8 +1443,11 @@ msgid "Disconnected: {reason}"
 msgstr "Frånkopplad: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
-msgstr "Varning: identifieraren som pedalen angav stämmer inte med de lästa uppgifterna."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
+msgstr ""
+"Varning: identifieraren som pedalen angav stämmer inte med de lästa "
+"uppgifterna."
 
 #: src/optima_air/gui/travail.py
 msgid "Stop requested."
@@ -1291,13 +1488,21 @@ msgstr "Samplingsfrekvens på {rate} Hz: filen omsamplades till {target} kHz."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "Filen varar {duration} ms: bara de första {count} samplingarna ({limit} ms) behålls."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"Filen varar {duration} ms: bara de första {count} samplingarna ({limit} ms) "
+"behålls."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "Pedalen spelar bara upp de första {count} samplingarna ({limit} ms): resten av den här IR:n lagras men hörs inte."
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"Pedalen spelar bara upp de första {count} samplingarna ({limit} ms): resten "
+"av den här IR:n lagras men hörs inte."
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1311,8 +1516,14 @@ msgstr "Normaliseringen av {file} överskrider området för flyttal."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "Efter normalisering toppar IR:n vid {peak} (vanliga IR:er håller sig under 10): filen har en mycket djup dip mellan 400 Hz och 3 kHz, och utnivån kan bli mycket hög."
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"Efter normalisering toppar IR:n vid {peak} (vanliga IR:er håller sig under "
+"10): filen har en mycket djup dip mellan 400 Hz och 3 kHz, och utnivån kan "
+"bli mycket hög."
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1469,7 +1680,8 @@ msgstr "felaktigt platsnamn"
 
 #: src/optima_air/messages_emission.py
 msgid "identifier with bit 31 set (factory IR): function not yet open"
-msgstr "identifierare med bit 31 satt (fabriks-IR): funktionen är ännu inte öppen"
+msgstr ""
+"identifierare med bit 31 satt (fabriks-IR): funktionen är ännu inte öppen"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header: slot out of range"
@@ -1477,7 +1689,9 @@ msgstr "uppladdningshuvud: plats utanför intervallet"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header: MD5 outside lowercase hexadecimal digits"
-msgstr "uppladdningshuvud: MD5 innehåller något annat än hexadecimala siffror med gemener"
+msgstr ""
+"uppladdningshuvud: MD5 innehåller något annat än hexadecimala siffror med "
+"gemener"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header outside the observed form"
@@ -1515,8 +1729,12 @@ msgstr "datablock: utfyllnad som inte är noll bortom IR:ns {size} byte"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "identifierare {value} utanför 0..{max}: bit 31 är reserverad för fabriks-IR:er, en funktion som ännu inte är öppen"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"identifierare {value} utanför 0..{max}: bit 31 är reserverad för fabriks-"
+"IR:er, en funktion som ännu inte är öppen"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1678,8 +1896,11 @@ msgstr "oväntat versionssvar: {error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "kommando {command}: bara 0x5c (infoläsning) och 0x5b (namnek) bär platsinformation"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"kommando {command}: bara 0x5c (infoläsning) och 0x5b (namnek) bär "
+"platsinformation"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1824,8 +2045,12 @@ msgstr "Oläsligt register över provfunktioner: {file} ({error})"
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "Registret över provfunktioner är låst av en annan process ({file}): försök igen när det andra kommandot är klart."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"Registret över provfunktioner är låst av en annan process ({file}): försök "
+"igen när det andra kommandot är klart."
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1850,11 +2075,13 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "Pedalen används redan av en annan instans av optima-air."
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "Låset har redan släppts: det kan inte längre ges till en port."
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
 msgstr "Det här låset tillhör redan en port: det kan inte ges till en andra."
 
 #: src/optima_air/transport.py
@@ -1883,8 +2110,12 @@ msgstr "Porten {port} finns inte."
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
-msgstr "Åtkomst nekad till {port}. Kontrollera att du är med i gruppen “audio” (kommando: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
+msgstr ""
+"Åtkomst nekad till {port}. Kontrollera att du är med i gruppen “audio” "
+"(kommando: id)."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1917,8 +2148,12 @@ msgstr "Skrivning till porten {port} misslyckades: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "Tömningen av porten {port} avbröts {count} gånger i rad: meddelandet har lämnats till kärnan, men dess avsändning kunde inte avvaktas."
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"Tömningen av porten {port} avbröts {count} gånger i rad: meddelandet har "
+"lämnats till kärnan, men dess avsändning kunde inte avvaktas."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1936,8 +2171,12 @@ msgstr "Läsning från porten {port} misslyckades: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "Porten {port} rapporterar inte tillståndet för sin ingång ({error}): byteförlust kan inte upptäckas, avbryter här."
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"Porten {port} rapporterar inte tillståndet för sin ingång ({error}): "
+"byteförlust kan inte upptäckas, avbryter här."
 
 #: src/optima_air/transport.py
 #, python-brace-format

@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,7 +78,9 @@ msgstr "virheellinen varmuuskopion nimi “{name}”"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
 msgstr "syy “{reason}” poikkeaa varmuuskopion {name} syystä “{expected}”"
 
 #: src/optima_air/archives.py
@@ -104,8 +106,10 @@ msgstr "{field}: odotettiin päivämäärää, saatiin {type}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
-msgstr "{field}: aikavyöhyke on pakollinen (esimerkiksi datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
+msgstr ""
+"{field}: aikavyöhyke on pakollinen (esimerkiksi datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -139,8 +143,12 @@ msgstr "IR on {expected} tavua, saatiin {got}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "muistipaikka {slot} on jo varmuuskopioitu kohteeseen {backup}: varmuuskopio kirjoitetaan vain kerran, tee uusi varmuuskopio."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"muistipaikka {slot} on jo varmuuskopioitu kohteeseen {backup}: varmuuskopio "
+"kirjoitetaan vain kerran, tee uusi varmuuskopio."
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -166,7 +174,9 @@ msgstr "sinettiä ei voi laskea: {error}"
 #: src/optima_air/archives.py
 #, python-brace-format
 msgid "Slot record altered or damaged: {file} (wrong seal)"
-msgstr "Muistipaikan tietuetta on muutettu tai se on vioittunut: {file} (väärä sinetti)"
+msgstr ""
+"Muistipaikan tietuetta on muutettu tai se on vioittunut: {file} (väärä "
+"sinetti)"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -230,7 +240,8 @@ msgstr "Väärä sormenjälki: tiedostoa {file} ei käytetä."
 #: src/optima_air/archives.py
 #, python-brace-format
 msgid "identifier recomputed as {computed}, the record says {recorded}"
-msgstr "tunniste laskettiin uudelleen arvoksi {computed}, tietueessa lukee {recorded}"
+msgstr ""
+"tunniste laskettiin uudelleen arvoksi {computed}, tietueessa lukee {recorded}"
 
 #: src/optima_air/cli.py
 msgid "Active slot"
@@ -251,8 +262,12 @@ msgstr "“{text}” ei ole muistipaikan numero"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "Muistipaikan {slot} kirjoitus keskeytyi: poljinta ei häiritä vielä {seconds} s. Suorita sen jälkeen: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"Muistipaikan {slot} kirjoitus keskeytyi: poljinta ei häiritä vielä {seconds} "
+"s. Suorita sen jälkeen: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +318,41 @@ msgid "Preamp: off"
 msgstr "Esivahvistin: pois"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: “{value}” ei ole kokonaisluku väliltä 0–100"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: “{value}” ei ole mikään seuraavista: {choices}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: “{value}” ei ole on eikä off"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "Muistipaikka {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "Aktiivinen muistipaikka: {slot} “{name}”"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "Nimi"
 
@@ -322,20 +372,15 @@ msgstr "Matalaleikkaus"
 msgid "High cut"
 msgstr "Korkealeikkaus"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "Varoitus: poljinta ilmoittama tunniste ({announced}) ei vastaa luettua dataa ({computed}), vaikka luku toistettiin. Varmuuskopio tehdään silti."
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"Varoitus: poljinta ilmoittama tunniste ({announced}) ei vastaa luettua dataa "
+"({computed}), vaikka luku toistettiin. Varmuuskopio tehdään silti."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -456,7 +501,8 @@ msgstr "Korvataanko muistipaikka {slot} “{current}” nimellä “{name}” ({
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot}: “{name}” written and read back identical."
-msgstr "Muistipaikka {slot}: “{name}” kirjoitettu ja luettu takaisin identtisenä."
+msgstr ""
+"Muistipaikka {slot}: “{name}” kirjoitettu ja luettu takaisin identtisenä."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -485,8 +531,12 @@ msgstr "Luetaan: {done} / {total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "Varoitus: muistipaikalle {slot} ilmoitettu tunniste ei vastaa luettua dataa, vaikka luku toistettiin. Se varmuuskopioidaan silti."
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"Varoitus: muistipaikalle {slot} ilmoitettu tunniste ei vastaa luettua dataa, "
+"vaikka luku toistettiin. Se varmuuskopioidaan silti."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -519,10 +569,20 @@ msgstr "--name koskee vain yksittäisen muistipaikan palautusta."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "Palautetaanko poljin varmuuskopion {backup} tilaan ({count} muistipaikka)? Vain eroavat muistipaikat kirjoitetaan uudelleen, ja niiden sisältö varmuuskopioidaan ensin."
-msgstr[1] "Palautetaanko poljin varmuuskopion {backup} tilaan ({count} muistipaikkaa)? Vain eroavat muistipaikat kirjoitetaan uudelleen, ja niiden sisältö varmuuskopioidaan ensin."
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"Palautetaanko poljin varmuuskopion {backup} tilaan ({count} muistipaikka)? "
+"Vain eroavat muistipaikat kirjoitetaan uudelleen, ja niiden sisältö "
+"varmuuskopioidaan ensin."
+msgstr[1] ""
+"Palautetaanko poljin varmuuskopion {backup} tilaan ({count} muistipaikkaa)? "
+"Vain eroavat muistipaikat kirjoitetaan uudelleen, ja niiden sisältö "
+"varmuuskopioidaan ensin."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -532,7 +592,8 @@ msgstr "{operation}: {done} / {total}…"
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slots rewritten and read back identical: {slots}"
-msgstr "Uudelleen kirjoitetut ja identtisinä takaisin luetut muistipaikat: {slots}"
+msgstr ""
+"Uudelleen kirjoitetut ja identtisinä takaisin luetut muistipaikat: {slots}"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -547,12 +608,16 @@ msgstr "Muistipaikat, jotka vastasivat jo varmuuskopiota: {slots}"
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Rewrite slot {slot} “{current}” from the backup {backup} (“{name}”)?"
-msgstr "Kirjoitetaanko muistipaikka {slot} “{current}” uudelleen varmuuskopiosta {backup} (“{name}”)?"
+msgstr ""
+"Kirjoitetaanko muistipaikka {slot} “{current}” uudelleen varmuuskopiosta "
+"{backup} (“{name}”)?"
 
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot} restored from {backup}, then read back identical."
-msgstr "Muistipaikka {slot} palautettu varmuuskopiosta {backup} ja luettu takaisin identtisenä."
+msgstr ""
+"Muistipaikka {slot} palautettu varmuuskopiosta {backup} ja luettu takaisin "
+"identtisenä."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -566,7 +631,8 @@ msgstr "Ei keskeytynyttä kirjoitusta."
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
 msgid "Slot {slot}: the interrupted write had completed. Nothing to do."
-msgstr "Muistipaikka {slot}: keskeytynyt kirjoitus oli valmistunut. Ei tehtävää."
+msgstr ""
+"Muistipaikka {slot}: keskeytynyt kirjoitus oli valmistunut. Ei tehtävää."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -575,8 +641,12 @@ msgstr "Muistipaikka {slot}: se sisältää yhä saman kuin ennen. Ei tehtävä�
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "Muistipaikka {slot}: sen sisältö ei ole vanha eikä uusi. Palauta se entiselleen komennolla: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"Muistipaikka {slot}: sen sisältö ei ole vanha eikä uusi. Palauta se "
+"entiselleen komennolla: optima-air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -610,6 +680,36 @@ msgstr "avaa ikkuna"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "laiteohjelmiston versio, esiasetus ja asetukset"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "tulosta tila ja 23 muistipaikkaa JSON-muodossa"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "muuta polkimen asetusta (vain MANUAL-tilassa)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "jokin seuraavista: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0–100; routing: {routings}; ir, preamp: on tai off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "muuta muistipaikan äänenvoimakkuutta, matalaleikkausta tai korkealeikkausta"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0–100"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "tee muistipaikasta aktiivinen (vain MANUAL-tilassa)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -657,7 +757,8 @@ msgstr "kirjoitettava WAV-tiedosto"
 
 #: src/optima_air/cli.py
 msgid "rewrite a slot, or all of them, from a backup"
-msgstr "kirjoita muistipaikka tai kaikki muistipaikat uudelleen varmuuskopiosta"
+msgstr ""
+"kirjoita muistipaikka tai kaikki muistipaikat uudelleen varmuuskopiosta"
 
 #: src/optima_air/cli.py
 msgid "backup folder"
@@ -690,8 +791,12 @@ msgstr "kokeiltavien toimintojen rekisteri"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "Muistipaikan {slot} kirjoitus jäi kesken. Poljinta ei häiritä hetkeen; suorita sen jälkeen: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"Muistipaikan {slot} kirjoitus jäi kesken. Poljinta ei häiritä hetkeen; "
+"suorita sen jälkeen: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -709,8 +814,12 @@ msgstr "tavu {byte} ylittää 7 bittiä"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "{count} 7-bittistä tavua jättää {bits} täytebittiä, enc7 ei koskaan tuota enempää kuin 6"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"{count} 7-bittistä tavua jättää {bits} täytebittiä, enc7 ei koskaan tuota "
+"enempää kuin 6"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -723,8 +832,12 @@ msgstr "lohko on {expected} tavua, saatiin {got}"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "lohkon summa {sum} ({hex}) ylittää 14 siirrettyä bittiä (enintään {max}): ei koskaan havaittu poljinta, hylätty kunnes varmennettu"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"lohkon summa {sum} ({hex}) ylittää 14 siirrettyä bittiä (enintään {max}): ei "
+"koskaan havaittu poljinta, hylätty kunnes varmennettu"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -765,27 +878,41 @@ msgstr "tavu {byte} ylittää 7 bittiä 28-bittisessä summassa"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
 msgstr "Kirjoitus keskeytyi: poljinta ei häiritä vielä {seconds} s."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "“{message}”: kirjoitusviesti voidaan lähettää vain täydellisestä muistipaikan kirjoituksesta (varmuuskopio, loki, takaisinluku)."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"“{message}”: kirjoitusviesti voidaan lähettää vain täydellisestä "
+"muistipaikan kirjoituksesta (varmuuskopio, loki, takaisinluku)."
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
-msgstr "Laiteohjelmiston versiota ei ole vielä luettu: vain lukeminen on sallittua."
+msgstr ""
+"Laiteohjelmiston versiota ei ole vielä luettu: vain lukeminen on sallittua."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "Tuntematon laiteohjelmisto {found} (protokolla varmennettu versiolla {verified}): vain lukeminen on sallittua."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"Tuntematon laiteohjelmisto {found} (protokolla varmennettu versiolla "
+"{verified}): vain lukeminen on sallittua."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
-msgstr "“{message}” on kokeiltava toiminto (“{function}”), jota ei ole vielä vahvistettu polkimella."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
+msgstr ""
+"“{message}” on kokeiltava toiminto (“{function}”), jota ei ole vielä "
+"vahvistettu polkimella."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -813,22 +940,35 @@ msgstr "Kaksi muistipaikan {slot} lukua antaa eri datan."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
-msgstr "Muistipaikan {slot} kirjoitus keskeytyi: odota vielä {seconds} s ennen kuin lähetät mitään."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
+msgstr ""
+"Muistipaikan {slot} kirjoitus keskeytyi: odota vielä {seconds} s ennen kuin "
+"lähetät mitään."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "Muistipaikan {slot} kirjoitus keskeytyi: kunnes kyseinen muistipaikka on korjattu, se on ainoa, johon voi kirjoittaa."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"Muistipaikan {slot} kirjoitus keskeytyi: kunnes kyseinen muistipaikka on "
+"korjattu, se on ainoa, johon voi kirjoittaa."
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
-msgstr "Kirjoitus hylätty: laiteohjelmistoa ei ole luettu, tai se ei ole se, jolla protokolla varmennettiin."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
+msgstr ""
+"Kirjoitus hylätty: laiteohjelmistoa ei ole luettu, tai se ei ole se, jolla "
+"protokolla varmennettiin."
 
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, slot {slot} does not hold what was sent."
-msgstr "Kirjoituksen jälkeen muistipaikka {slot} ei sisällä sitä, mitä lähetettiin."
+msgstr ""
+"Kirjoituksen jälkeen muistipaikka {slot} ei sisällä sitä, mitä lähetettiin."
 
 #: src/optima_air/device.py
 msgid "The pedal reports an error while writing the IR."
@@ -848,14 +988,18 @@ msgstr[1] "Saatiin {count} lohkon kuittausta odotetun {expected} sijaan."
 
 #: src/optima_air/device.py
 msgid "Header and footer acknowledgements missing or unexpected."
-msgstr "Otsakkeen ja alatunnisteen kuittaukset puuttuvat tai ovat odottamattomia."
+msgstr ""
+"Otsakkeen ja alatunnisteen kuittaukset puuttuvat tai ovat odottamattomia."
 
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
-msgstr[0] "Kirjoituksen jälkeen nimen kaiku tuli {count} kerran, ei yhden kerran."
-msgstr[1] "Kirjoituksen jälkeen nimen kaiku tuli {count} kertaa, ei yhden kerran."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
+msgstr[0] ""
+"Kirjoituksen jälkeen nimen kaiku tuli {count} kerran, ei yhden kerran."
+msgstr[1] ""
+"Kirjoituksen jälkeen nimen kaiku tuli {count} kertaa, ei yhden kerran."
 
 #: src/optima_air/device.py
 msgid "After the write, the name echo does not match what was sent."
@@ -864,9 +1008,14 @@ msgstr "Kirjoituksen jälkeen nimen kaiku ei vastaa lähetettyä."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
-msgstr[0] "Kirjoituksen jälkeen muistipaikan tiedot tulivat {count} kerran, ei yhden kerran."
-msgstr[1] "Kirjoituksen jälkeen muistipaikan tiedot tulivat {count} kertaa, ei yhden kerran."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
+msgstr[0] ""
+"Kirjoituksen jälkeen muistipaikan tiedot tulivat {count} kerran, ei yhden "
+"kerran."
+msgstr[1] ""
+"Kirjoituksen jälkeen muistipaikan tiedot tulivat {count} kertaa, ei yhden "
+"kerran."
 
 #: src/optima_air/device.py
 msgid "After the write, the slot info does not match what was sent."
@@ -883,8 +1032,12 @@ msgstr "Vertailu"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "Varmuuskopion {backup} muistipaikka {slot} eroaa polkimesta, mutta sitä ei voi kirjoittaa uudelleen sellaisenaan ({error}). Mitään ei kirjoitettu."
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"Varmuuskopion {backup} muistipaikka {slot} eroaa polkimesta, mutta sitä ei "
+"voi kirjoittaa uudelleen sellaisenaan ({error}). Mitään ei kirjoitettu."
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -892,8 +1045,11 @@ msgstr "Palautus"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
-msgstr "Poljin ilmoittaa muistipaikan {announced} pyydetyn muistipaikan {requested} jälkeen."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
+msgstr ""
+"Poljin ilmoittaa muistipaikan {announced} pyydetyn muistipaikan {requested} "
+"jälkeen."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -904,6 +1060,18 @@ msgstr "Poljin ei kaiuta taulukon {table} kirjoitusta."
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "Taulukon {table} kaiku poikkeaa lähetetystä."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "Esiasetus {preset} on aktiivinen: yleisiä asetuksia voi muuttaa vain MANUAL-tilassa. Mitään ei lähetetty."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "Poljin säilytti asetukselle {name} arvon {retained} pyydetyn arvon {requested} sijaan."
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1008,7 +1176,8 @@ msgstr "Lataa WAV"
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Overwrite slot <b>{slot}</b> “{name}” with <b>{file}</b>?"
-msgstr "Korvataanko muistipaikka <b>{slot}</b> “{name}” tiedostolla <b>{file}</b>?"
+msgstr ""
+"Korvataanko muistipaikka <b>{slot}</b> “{name}” tiedostolla <b>{file}</b>?"
 
 #: src/optima_air/gui/dialogues.py
 msgid "The current content of the slot will be backed up before the write."
@@ -1076,22 +1245,33 @@ msgstr "Tätä varmuuskopiota ei voi käyttää: {error}"
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
-msgstr[0] "Palautetaanko polkimen {count} muistipaikka tämän varmuuskopion tilaan?"
-msgstr[1] "Palautetaanko polkimen {count} muistipaikkaa tämän varmuuskopion tilaan?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
+msgstr[0] ""
+"Palautetaanko polkimen {count} muistipaikka tämän varmuuskopion tilaan?"
+msgstr[1] ""
+"Palautetaanko polkimen {count} muistipaikkaa tämän varmuuskopion tilaan?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
-msgstr "Palautetaanko polkimen muistipaikka {slot} tämän varmuuskopion tilaan (“{name}”)?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgstr ""
+"Palautetaanko polkimen muistipaikka {slot} tämän varmuuskopion tilaan "
+"(“{name}”)?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}.\n\nVain varmuuskopiosta poikkeava muistipaikka kirjoitetaan uudelleen, ja sen nykyinen sisältö varmuuskopioidaan juuri ennen sitä."
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}.\n"
+"\n"
+"Vain varmuuskopiosta poikkeava muistipaikka kirjoitetaan uudelleen, ja sen "
+"nykyinen sisältö varmuuskopioidaan juuri ennen sitä."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1192,18 +1372,32 @@ msgstr "Vie WAV-tiedostona"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "Palautus valmis. Uudelleen kirjoitetut ja identtisinä takaisin luetut muistipaikat: {rewritten}. Vain asetukset: {settings}. Jo varmuuskopion kaltaiset: {unchanged}."
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"Palautus valmis. Uudelleen kirjoitetut ja identtisinä takaisin luetut "
+"muistipaikat: {rewritten}. Vain asetukset: {settings}. Jo varmuuskopion "
+"kaltaiset: {unchanged}."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "Muistipaikka {slot}: keskeytyneen kirjoituksen jälkeen se sisältää yhä saman kuin ennen. Ei tehtävää."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"Muistipaikka {slot}: keskeytyneen kirjoituksen jälkeen se sisältää yhä saman "
+"kuin ennen. Ei tehtävää."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "Muistipaikka {slot}: keskeytyneen kirjoituksen jälkeen se ei sisällä vanhaa eikä uutta sisältöä. Kunnes se on korjattu, se on ainoa muistipaikka, johon voi kirjoittaa."
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"Muistipaikka {slot}: keskeytyneen kirjoituksen jälkeen se ei sisällä vanhaa "
+"eikä uutta sisältöä. Kunnes se on korjattu, se on ainoa muistipaikka, johon "
+"voi kirjoittaa."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1212,8 +1406,12 @@ msgstr "Muistipaikka {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "Muistipaikka {slot}: “{name}” kirjoitettu ja luettu takaisin identtisenä. Aiempi sisältö varmuuskopioitu kohteeseen {backup}"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"Muistipaikka {slot}: “{name}” kirjoitettu ja luettu takaisin identtisenä. "
+"Aiempi sisältö varmuuskopioitu kohteeseen {backup}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1222,8 +1420,12 @@ msgstr "Kirjoitetaan muistipaikkaa {slot}…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "Muistipaikan {slot} kirjoitus epäonnistui: {reason} Poljinta ei häiritä {seconds} s, minkä jälkeen muistipaikan tila tarkistetaan."
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"Muistipaikan {slot} kirjoitus epäonnistui: {reason} Poljinta ei häiritä "
+"{seconds} s, minkä jälkeen muistipaikan tila tarkistetaan."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1232,8 +1434,12 @@ msgstr "Varmuuskopiointi epäonnistui: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "Palautus pysähtyi: {reason} Jo käsitellyt muistipaikat ovat kunnossa; polkimen tila luetaan uudelleen."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"Palautus pysähtyi: {reason} Jo käsitellyt muistipaikat ovat kunnossa; "
+"polkimen tila luetaan uudelleen."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1246,7 +1452,8 @@ msgid "Disconnected: {reason}"
 msgstr "Yhteys katkennut: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
 msgstr "Varoitus: poljinta ilmoittama tunniste ei vastaa luettua dataa."
 
 #: src/optima_air/gui/travail.py
@@ -1284,22 +1491,33 @@ msgstr "Tiedosto sisältää äärellisiksi lukeutumattomia näytteitä: {file}"
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Sample rate of {rate} Hz: the file was resampled to {target} kHz."
-msgstr "Näytteenottotaajuus {rate} Hz: tiedosto näytteistettiin uudelleen taajuuteen {target} kHz."
+msgstr ""
+"Näytteenottotaajuus {rate} Hz: tiedosto näytteistettiin uudelleen taajuuteen "
+"{target} kHz."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "Tiedoston kesto on {duration} ms: vain ensimmäiset {count} näytettä ({limit} ms) säilytetään."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"Tiedoston kesto on {duration} ms: vain ensimmäiset {count} näytettä ({limit} "
+"ms) säilytetään."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "Poljin toistaa vain ensimmäiset {count} näytettä ({limit} ms): loput tästä IR:stä tallennetaan mutta sitä ei kuulla."
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"Poljin toistaa vain ensimmäiset {count} näytettä ({limit} ms): loput tästä "
+"IR:stä tallennetaan mutta sitä ei kuulla."
 
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Cannot normalise {file}: no signal between 400 Hz and 3 kHz."
-msgstr "Tiedostoa {file} ei voi normalisoida: ei signaalia välillä 400 Hz – 3 kHz."
+msgstr ""
+"Tiedostoa {file} ei voi normalisoida: ei signaalia välillä 400 Hz – 3 kHz."
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1308,8 +1526,14 @@ msgstr "Tiedoston {file} normalisointi ylittää liukulukujen alueen."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "Normalisoinnin jälkeen IR:n huippu on {peak} (tavalliset IR:t pysyvät alle 10:n): tiedostossa on hyvin syvä notkahdus välillä 400 Hz – 3 kHz, ja ulostulotaso voi olla hyvin korkea."
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"Normalisoinnin jälkeen IR:n huippu on {peak} (tavalliset IR:t pysyvät alle "
+"10:n): tiedostossa on hyvin syvä notkahdus välillä 400 Hz – 3 kHz, ja "
+"ulostulotaso voi olla hyvin korkea."
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1466,7 +1690,9 @@ msgstr "virheellinen muistipaikan nimi"
 
 #: src/optima_air/messages_emission.py
 msgid "identifier with bit 31 set (factory IR): function not yet open"
-msgstr "tunniste, jonka bitti 31 on asetettu (tehtaan IR): toimintoa ei ole vielä avattu"
+msgstr ""
+"tunniste, jonka bitti 31 on asetettu (tehtaan IR): toimintoa ei ole vielä "
+"avattu"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header: slot out of range"
@@ -1512,8 +1738,12 @@ msgstr "datalohko: nollasta poikkeava täyte IR:n {size} tavun jälkeen"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "tunniste {value} ei ole välillä 0..{max}: bitti 31 on varattu tehtaan IR:ille, toimintoa ei ole vielä avattu"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"tunniste {value} ei ole välillä 0..{max}: bitti 31 on varattu tehtaan "
+"IR:ille, toimintoa ei ole vielä avattu"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1675,8 +1905,11 @@ msgstr "odottamaton versiovastaus: {error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "komento {command}: vain 0x5c (tietojen luku) ja 0x5b (nimen kaiku) kantavat muistipaikan tietoja"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"komento {command}: vain 0x5c (tietojen luku) ja 0x5b (nimen kaiku) kantavat "
+"muistipaikan tietoja"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1812,7 +2045,9 @@ msgstr "Tuntematon toiminto “{name}”. Tunnetut: {known}."
 
 #: src/optima_air/registre.py
 msgid "sorted list of known functions, without duplicates, expected"
-msgstr "odotettiin järjestettyä luetteloa tunnetuista toiminnoista ilman kaksoiskappaleita"
+msgstr ""
+"odotettiin järjestettyä luetteloa tunnetuista toiminnoista ilman "
+"kaksoiskappaleita"
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1821,8 +2056,12 @@ msgstr "Kokeilurekisteriä ei voi lukea: {file} ({error})"
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "Toinen prosessi on lukinnut kokeilurekisterin ({file}): yritä uudelleen, kun toinen komento on valmis."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"Toinen prosessi on lukinnut kokeilurekisterin ({file}): yritä uudelleen, kun "
+"toinen komento on valmis."
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1847,11 +2086,13 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "Toinen optima-air-instanssi käyttää jo poljinta."
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "Lukko on jo vapautettu: sitä ei voi enää antaa portille."
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
 msgstr "Tämä lukko kuuluu jo portille: sitä ei voi antaa toiselle."
 
 #: src/optima_air/transport.py
@@ -1880,8 +2121,12 @@ msgstr "Porttia {port} ei ole olemassa."
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
-msgstr "Pääsy porttiin {port} evätty. Tarkista, että kuulut “audio”-ryhmään (komento: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
+msgstr ""
+"Pääsy porttiin {port} evätty. Tarkista, että kuulut “audio”-ryhmään "
+"(komento: id)."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1914,8 +2159,12 @@ msgstr "Kirjoitus porttiin {port} epäonnistui: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "Portin {port} tyhjennys keskeytyi {count} kertaa peräkkäin: viesti on annettu ytimelle, mutta sen lähtöä ei voitu odottaa."
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"Portin {port} tyhjennys keskeytyi {count} kertaa peräkkäin: viesti on "
+"annettu ytimelle, mutta sen lähtöä ei voitu odottaa."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1933,8 +2182,12 @@ msgstr "Lukeminen portista {port} epäonnistui: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "Portti {port} ei ilmoita syöttönsä tilaa ({error}): tavujen menetystä ei voi havaita, pysäytetään tähän."
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"Portti {port} ei ilmoita syöttönsä tilaa ({error}): tavujen menetystä ei voi "
+"havaita, pysäytetään tähän."
 
 #: src/optima_air/transport.py
 #, python-brace-format

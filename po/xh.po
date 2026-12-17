@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -28,7 +28,8 @@ msgstr "{field}: kulindeleke inani elipheleleyo, kufunyenwe {type}"
 #: src/optima_air/archives.py
 #, python-brace-format
 msgid "{field}: integer or nothing expected, got {type}"
-msgstr "{field}: kulindeleke inani elipheleleyo okanye akukho nto, kufunyenwe {type}"
+msgstr ""
+"{field}: kulindeleke inani elipheleleyo okanye akukho nto, kufunyenwe {type}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -78,8 +79,11 @@ msgstr "igama lekopi yogcino elonakeleyo “{name}”"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
-msgstr "isizathu “{reason}” sahlukile kwesekopi yogcino {name}, esithi “{expected}”"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
+msgstr ""
+"isizathu “{reason}” sahlukile kwesekopi yogcino {name}, esithi “{expected}”"
 
 #: src/optima_air/archives.py
 msgid "unreadable date {date!r}"
@@ -104,8 +108,10 @@ msgstr "{field}: kulindeleke umhla, kufunyenwe {type}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
-msgstr "{field} kufuneka ibe nesithuba sexesha (umzekelo datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
+msgstr ""
+"{field} kufuneka ibe nesithuba sexesha (umzekelo datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -139,8 +145,12 @@ msgstr "i-IR yi-{expected} ye-byte, kufunyenwe {got}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "Isilothi {slot} sele sigciniwe kwi-{backup}: ikopi yogcino ibhalwa kube kanye kuphela, yenza enye entsha."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"Isilothi {slot} sele sigciniwe kwi-{backup}: ikopi yogcino ibhalwa kube "
+"kanye kuphela, yenza enye entsha."
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -166,7 +176,9 @@ msgstr "Ayikwazi ukubala uphawu: {error}"
 #: src/optima_air/archives.py
 #, python-brace-format
 msgid "Slot record altered or damaged: {file} (wrong seal)"
-msgstr "Irekhodi yesilothi itshintshiwe okanye yonakele: {file} (uphawu olungeyonyani)"
+msgstr ""
+"Irekhodi yesilothi itshintshiwe okanye yonakele: {file} (uphawu "
+"olungeyonyani)"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -230,7 +242,8 @@ msgstr "Iminwe engeyiyo: {file} ayizukusetyenziswa."
 #: src/optima_air/archives.py
 #, python-brace-format
 msgid "identifier recomputed as {computed}, the record says {recorded}"
-msgstr "isikhombisi siphinde sabalwa njenge-{computed}, irekhodi ithi {recorded}"
+msgstr ""
+"isikhombisi siphinde sabalwa njenge-{computed}, irekhodi ithi {recorded}"
 
 #: src/optima_air/cli.py
 msgid "Active slot"
@@ -251,8 +264,12 @@ msgstr "“{text}” ayiyonombolo yesilothi"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "Ukubhalwa kwisilothi {slot} kuphazanyisiwe: ipedali iyashiywa yodwa enye i-{seconds} s. Emva koko qhuba: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"Ukubhalwa kwisilothi {slot} kuphazanyisiwe: ipedali iyashiywa yodwa enye i-"
+"{seconds} s. Emva koko qhuba: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +320,41 @@ msgid "Preamp: off"
 msgstr "I-Preamp: icinyiwe"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: “{value}” ayisosinombolo esipheleleyo ukusuka kwi-0 ukuya kwi-100"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: “{value}” ayiyonanye kwezi: {choices}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: “{value}” ayiyiyo i-on okanye i-off"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "Isilothi {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "Isilothi esisebenzayo: {slot} “{name}”"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "Igama"
 
@@ -322,20 +374,16 @@ msgstr "Ukusika okuphantsi"
 msgid "High cut"
 msgstr "Ukusika okuphezulu"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "Isilumkiso: isikhombisi esibhengezwe yipedali ({announced}) asihambelani nedatha efundiweyo ({computed}), nasemva kokufunda kwakhona. Ikopi yogcino yenziwa noko."
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"Isilumkiso: isikhombisi esibhengezwe yipedali ({announced}) asihambelani "
+"nedatha efundiweyo ({computed}), nasemva kokufunda kwakhona. Ikopi yogcino "
+"yenziwa noko."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -382,8 +430,12 @@ msgstr[1] "Isilumkiso: ii-SysEx ezi-{count} zilahlekile ngexesha lokwamkelwa."
 #, python-brace-format
 msgid "Warning: {count} input buffer overflow, bytes were lost."
 msgid_plural "Warning: {count} input buffer overflows, bytes were lost."
-msgstr[0] "Isilumkiso: ukuphuphuma kwebhafa yokungena kwenzeke amaxesha angama-{count}, ii-byte zilahlekile."
-msgstr[1] "Isilumkiso: ukuphuphuma kwebhafa yokungena kwenzeke amaxesha angama-{count}, ii-byte zilahlekile."
+msgstr[0] ""
+"Isilumkiso: ukuphuphuma kwebhafa yokungena kwenzeke amaxesha angama-{count}, "
+"ii-byte zilahlekile."
+msgstr[1] ""
+"Isilumkiso: ukuphuphuma kwebhafa yokungena kwenzeke amaxesha angama-{count}, "
+"ii-byte zilahlekile."
 
 #: src/optima_air/cli.py
 msgid "y"
@@ -413,7 +465,8 @@ msgstr "Kurhoxisiwe: akukho nto ithunyelweyo."
 
 #: src/optima_air/cli.py
 msgid "Announcement already sent by the connection sequence: not sent twice."
-msgstr "Isibhengezo sele sithunyelwe luthotho loqhagamshelo: asithunyelwa kabini."
+msgstr ""
+"Isibhengezo sele sithunyelwe luthotho loqhagamshelo: asithunyelwa kabini."
 
 #: src/optima_air/cli.py
 msgid "Announcement sent: answer received"
@@ -456,7 +509,8 @@ msgstr "Bhala ngaphezulu kwesilothi {slot} “{current}” nge-“{name}” ({fi
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot}: “{name}” written and read back identical."
-msgstr "Isilothi {slot}: “{name}” sibhaliwe kwaye siyafana xa sifundwa kwakhona."
+msgstr ""
+"Isilothi {slot}: “{name}” sibhaliwe kwaye siyafana xa sifundwa kwakhona."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -485,8 +539,12 @@ msgstr "Ukufunda: {done} kwi-{total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "Isilumkiso: isikhombisi esibhengeziweyo sesilothi {slot} asihambelani nedatha efundiweyo, nasemva kokufunda kwakhona. Sigcinwe noko."
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"Isilumkiso: isikhombisi esibhengeziweyo sesilothi {slot} asihambelani "
+"nedatha efundiweyo, nasemva kokufunda kwakhona. Sigcinwe noko."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -519,10 +577,20 @@ msgstr "Inketho ethi --name isebenza kuphela ekubuyiseleni isilothi esinye."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "Buyisela ipedali kwimeko yekopi yogcino {backup} ({count} isilothi)? Izilothi ezahlukileyo kuphela ziza kubhalwa kwakhona, emva kokugcina umxholo wazo."
-msgstr[1] "Buyisela ipedali kwimeko yekopi yogcino {backup} ({count} izilothi)? Izilothi ezahlukileyo kuphela ziza kubhalwa kwakhona, emva kokugcina umxholo wazo."
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"Buyisela ipedali kwimeko yekopi yogcino {backup} ({count} isilothi)? "
+"Izilothi ezahlukileyo kuphela ziza kubhalwa kwakhona, emva kokugcina umxholo "
+"wazo."
+msgstr[1] ""
+"Buyisela ipedali kwimeko yekopi yogcino {backup} ({count} izilothi)? "
+"Izilothi ezahlukileyo kuphela ziza kubhalwa kwakhona, emva kokugcina umxholo "
+"wazo."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -532,7 +600,8 @@ msgstr "{operation}: {done} kwi-{total}…"
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slots rewritten and read back identical: {slots}"
-msgstr "Izilothi ezibhalwe kwakhona kwaye ziyafana xa zifundwa kwakhona: {slots}"
+msgstr ""
+"Izilothi ezibhalwe kwakhona kwaye ziyafana xa zifundwa kwakhona: {slots}"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -547,12 +616,16 @@ msgstr "Izilothi esele ziyafana nekopi yogcino: {slots}"
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Rewrite slot {slot} “{current}” from the backup {backup} (“{name}”)?"
-msgstr "Bhala kwakhona isilothi {slot} “{current}” kwikopi yogcino {backup} (“{name}”)?"
+msgstr ""
+"Bhala kwakhona isilothi {slot} “{current}” kwikopi yogcino {backup} "
+"(“{name}”)?"
 
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot} restored from {backup}, then read back identical."
-msgstr "Isilothi {slot} sibuyiselwe kwi-{backup}, emva koko siyafana xa sifundwa kwakhona."
+msgstr ""
+"Isilothi {slot} sibuyiselwe kwi-{backup}, emva koko siyafana xa sifundwa "
+"kwakhona."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -566,17 +639,25 @@ msgstr "Akukho kubhala okuphazanyisiweyo."
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
 msgid "Slot {slot}: the interrupted write had completed. Nothing to do."
-msgstr "Isilothi {slot}: ukubhala okuphazanyisiweyo bekugqityiwe. Akukho nto ekufuneka yenziwe."
+msgstr ""
+"Isilothi {slot}: ukubhala okuphazanyisiweyo bekugqityiwe. Akukho nto "
+"ekufuneka yenziwe."
 
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot}: it still holds what it held before. Nothing to do."
-msgstr "Isilothi {slot}: sisenawo umxholo esasinawo ngaphambili. Akukho nto ekufuneka yenziwe."
+msgstr ""
+"Isilothi {slot}: sisenawo umxholo esasinawo ngaphambili. Akukho nto "
+"ekufuneka yenziwe."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "Isilothi {slot}: umxholo waso awuwomdala kwaye awuwomtsha. Ukusibuyisela kwimeko yaso yangaphambili: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"Isilothi {slot}: umxholo waso awuwomdala kwaye awuwomtsha. Ukusibuyisela "
+"kwimeko yaso yangaphambili: optima-air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -610,6 +691,36 @@ msgstr "vula ifestile"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "uguqulelo lwe-firmware, i-preset neeseto"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "shicilela imeko neezilothi ezingama-23 njenge-JSON"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "tshintsha iseto lepedali (kwi-MANUAL kuphela)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "enye kwezi: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0 ukuya kwi-100; routing: {routings}; ir, preamp: on okanye off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "tshintsha ivolumu, i-low cut okanye i-high cut yesilothi"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0 ukuya kwi-100"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "yenza isilothi sibe sesisebenzayo (kwi-MANUAL kuphela)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -666,7 +777,8 @@ msgstr "ifolda yekopi yogcino"
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "slot number, from 1 to {count} (default: all)"
-msgstr "inombolo yesilothi, ukusuka kwi-1 ukuya kwi-{count} (okuzenzekelayo: zonke)"
+msgstr ""
+"inombolo yesilothi, ukusuka kwi-1 ukuya kwi-{count} (okuzenzekelayo: zonke)"
 
 #: src/optima_air/cli.py
 msgid "replace the backed up name"
@@ -690,8 +802,12 @@ msgstr "irejista yemisebenzi yovavanyo"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "Ukubhalwa kwisilothi {slot} kushiywe kungagqitywanga. Ipedali iyashiywa yodwa ixesha elithile; emva koko qhuba: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"Ukubhalwa kwisilothi {slot} kushiywe kungagqitywanga. Ipedali iyashiywa "
+"yodwa ixesha elithile; emva koko qhuba: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -709,8 +825,12 @@ msgstr "i-byte {byte} iphandle kwii-bhithi ezi-7"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "ii-byte ezi-7-bhithi ezi-{count} zishiya ii-bhithi zokuzalisa ezi-{bits}, i-enc7 ayize ivelise ngaphezu kwe-6"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"ii-byte ezi-7-bhithi ezi-{count} zishiya ii-bhithi zokuzalisa ezi-{bits}, i-"
+"enc7 ayize ivelise ngaphezu kwe-6"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -723,8 +843,12 @@ msgstr "ibhloko yi-{expected} ye-byte, kufunyenwe {got}"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "isixa sebhloko {sum} ({hex}) singaphaya kwee-bhithi ezi-14 ezithunyelweyo (ubukhulu {max}): asizange sibonwe kwipedali, siyaliwe kude kuqinisekiswe"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"isixa sebhloko {sum} ({hex}) singaphaya kwee-bhithi ezi-14 ezithunyelweyo "
+"(ubukhulu {max}): asizange sibonwe kwipedali, siyaliwe kude kuqinisekiswe"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -765,13 +889,18 @@ msgstr "i-byte {byte} iphandle kwii-bhithi ezi-7 kwisixa se-28-bhithi"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
 msgstr "Ukubhalwa kuphazanyisiwe: ipedali iyashiywa yodwa enye i-{seconds} s."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "“{message}”: umyalezo wokubhala unokuthunyelwa kuphela kukubhalwa kwesilothi okuzeleyo (ikopi yogcino, ijenali, ukufunda kwakhona)."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"“{message}”: umyalezo wokubhala unokuthunyelwa kuphela kukubhalwa kwesilothi "
+"okuzeleyo (ikopi yogcino, ijenali, ukufunda kwakhona)."
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
@@ -779,13 +908,21 @@ msgstr "Uguqulelo lwe-firmware alukafundwa: kuvunyelwe ukufunda kuphela."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "I-firmware engaziwayo {found} (iprotokholi iqinisekiswe kwi-{verified}): kuvunyelwe ukufunda kuphela."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"I-firmware engaziwayo {found} (iprotokholi iqinisekiswe kwi-{verified}): "
+"kuvunyelwe ukufunda kuphela."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
-msgstr "“{message}” ngumsebenzi wovavanyo (“{function}”), ongekaqinisekiswa kwipedali."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
+msgstr ""
+"“{message}” ngumsebenzi wovavanyo (“{function}”), ongekaqinisekiswa "
+"kwipedali."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -813,17 +950,29 @@ msgstr "Ukufunda kabini kwesilothi {slot} kunika idatha eyahlukileyo."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
-msgstr "Ukubhalwa kwisilothi {slot} kuphazanyisiwe: linda enye i-{seconds} s ngaphambi kokuthumela nantoni na."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
+msgstr ""
+"Ukubhalwa kwisilothi {slot} kuphazanyisiwe: linda enye i-{seconds} s "
+"ngaphambi kokuthumela nantoni na."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "Ukubhalwa kwisilothi {slot} kuphazanyisiwe: kude kulungiswe lo silothi, ngoyena kuphela unokubhalwa."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"Ukubhalwa kwisilothi {slot} kuphazanyisiwe: kude kulungiswe lo silothi, "
+"ngoyena kuphela unokubhalwa."
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
-msgstr "Ukubhala kuliwe: i-firmware ayifundwanga, okanye ayisiyiyo leyo iprotokholi eqinisekiswe kuyo."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
+msgstr ""
+"Ukubhala kuliwe: i-firmware ayifundwanga, okanye ayisiyiyo leyo iprotokholi "
+"eqinisekiswe kuyo."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -843,8 +992,10 @@ msgstr "Isiqinisekiso sebhloko esingalindelekanga: {status}."
 #, python-brace-format
 msgid "{count} block acknowledgement received instead of {expected}."
 msgid_plural "{count} block acknowledgements received instead of {expected}."
-msgstr[0] "Kwamkelwe isiqinisekiso sebhloko esi-{count} endaweni ye-{expected}."
-msgstr[1] "Kwamkelwe iziqinisekiso zebhloko ezi-{count} endaweni ye-{expected}."
+msgstr[0] ""
+"Kwamkelwe isiqinisekiso sebhloko esi-{count} endaweni ye-{expected}."
+msgstr[1] ""
+"Kwamkelwe iziqinisekiso zebhloko ezi-{count} endaweni ye-{expected}."
 
 #: src/optima_air/device.py
 msgid "Header and footer acknowledgements missing or unexpected."
@@ -853,9 +1004,14 @@ msgstr "Iziqinisekiso zentloko nezinyawo azikho okanye azilindelekanga."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
-msgstr[0] "Emva kokubhala, isiphindiso segama safika amaxesha angama-{count} endaweni yokuba kube kanye."
-msgstr[1] "Emva kokubhala, isiphindiso segama safika amaxesha angama-{count} endaweni yokuba kube kanye."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
+msgstr[0] ""
+"Emva kokubhala, isiphindiso segama safika amaxesha angama-{count} endaweni "
+"yokuba kube kanye."
+msgstr[1] ""
+"Emva kokubhala, isiphindiso segama safika amaxesha angama-{count} endaweni "
+"yokuba kube kanye."
 
 #: src/optima_air/device.py
 msgid "After the write, the name echo does not match what was sent."
@@ -864,9 +1020,14 @@ msgstr "Emva kokubhala, isiphindiso segama asihambelani noko kuthunyelweyo."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
-msgstr[0] "Emva kokubhala, ulwazi lwesilothi lufike amaxesha angama-{count} endaweni yokuba kube kanye."
-msgstr[1] "Emva kokubhala, ulwazi lwesilothi lufike amaxesha angama-{count} endaweni yokuba kube kanye."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
+msgstr[0] ""
+"Emva kokubhala, ulwazi lwesilothi lufike amaxesha angama-{count} endaweni "
+"yokuba kube kanye."
+msgstr[1] ""
+"Emva kokubhala, ulwazi lwesilothi lufike amaxesha angama-{count} endaweni "
+"yokuba kube kanye."
 
 #: src/optima_air/device.py
 msgid "After the write, the slot info does not match what was sent."
@@ -883,8 +1044,13 @@ msgstr "Ukuthelekisa"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "Isilothi {slot} sekopi yogcino {backup} sahlukile kwipedali kodwa asinakubhalwa kwakhona kanye njengoko sinjalo ({error}). Akukho nto ibhaliweyo."
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"Isilothi {slot} sekopi yogcino {backup} sahlukile kwipedali kodwa "
+"asinakubhalwa kwakhona kanye njengoko sinjalo ({error}). Akukho nto "
+"ibhaliweyo."
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -892,8 +1058,10 @@ msgstr "Ukubuyisela"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
-msgstr "Ipedali ibhengeza isilothi {announced} emva kokucelwa kwesilothi {requested}."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
+msgstr ""
+"Ipedali ibhengeza isilothi {announced} emva kokucelwa kwesilothi {requested}."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -904,6 +1072,18 @@ msgstr "Akukho siphindiso kwipedali ekubhaleni kwetafile {table}."
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "Isiphindiso setafile {table} sahlukile koko kuthunyelweyo."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "I-preset {preset} iyasebenza: iiseto ezijikelele zitshintshwa kwi-MANUAL kuphela. Akukho nto ithunyelweyo."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "Ipedali igcine {retained} ye-{name} endaweni ye-{requested}."
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1076,22 +1256,30 @@ msgstr "Le kopi yogcino ayinakusetyenziswa: {error}"
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
 msgstr[0] "Buyisela isilothi esi-{count} sepedali kwimeko yale kopi yogcino?"
 msgstr[1] "Buyisela izilothi ezi-{count} zepedali kwimeko yale kopi yogcino?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
-msgstr "Buyisela isilothi {slot} sepedali kwimeko yale kopi yogcino (“{name}”)?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgstr ""
+"Buyisela isilothi {slot} sepedali kwimeko yale kopi yogcino (“{name}”)?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}.\n\nIsilothi esahlukileyo kwikopi yogcino kuphela esibhalwa kwakhona, kwaye umxholo waso wangoku ugcinwa ngaphambi kokuba."
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}.\n"
+"\n"
+"Isilothi esahlukileyo kwikopi yogcino kuphela esibhalwa kwakhona, kwaye "
+"umxholo waso wangoku ugcinwa ngaphambi kokuba."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1192,18 +1380,31 @@ msgstr "Thumela njenge-WAV"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "Ukubuyisela kugqityiwe. Izilothi ezibhalwe kwakhona kwaye ziyafana xa zifundwa kwakhona: {rewritten}. Iseto kuphela: {settings}. Sele ziyafana nekopi yogcino: {unchanged}."
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"Ukubuyisela kugqityiwe. Izilothi ezibhalwe kwakhona kwaye ziyafana xa "
+"zifundwa kwakhona: {rewritten}. Iseto kuphela: {settings}. Sele ziyafana "
+"nekopi yogcino: {unchanged}."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "Isilothi {slot}: emva kokubhala okuphazanyisiweyo, sisenawo umxholo esasinawo ngaphambili. Akukho nto ekufuneka yenziwe."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"Isilothi {slot}: emva kokubhala okuphazanyisiweyo, sisenawo umxholo "
+"esasinawo ngaphambili. Akukho nto ekufuneka yenziwe."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "Isilothi {slot}: emva kokubhala okuphazanyisiweyo, umxholo waso awuwomdala kwaye awuwomtsha. Kude kulungiswe, ngoyena silothi sinokubhalwa kuphela."
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"Isilothi {slot}: emva kokubhala okuphazanyisiweyo, umxholo waso awuwomdala "
+"kwaye awuwomtsha. Kude kulungiswe, ngoyena silothi sinokubhalwa kuphela."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1212,8 +1413,12 @@ msgstr "Isilothi {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "Isilothi {slot}: “{name}” sibhaliwe kwaye siyafana xa sifundwa kwakhona. Umxholo wangaphambili ugcinwe kwi-{backup}"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"Isilothi {slot}: “{name}” sibhaliwe kwaye siyafana xa sifundwa kwakhona. "
+"Umxholo wangaphambili ugcinwe kwi-{backup}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1222,8 +1427,12 @@ msgstr "Kubhalwa isilothi {slot}…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "Ukubhala isilothi {slot} akuphumelelanga: {reason} Ipedali iyashiywa yodwa i-{seconds} s, emva koko kuza kujongwa imeko yesilothi."
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"Ukubhala isilothi {slot} akuphumelelanga: {reason} Ipedali iyashiywa yodwa i-"
+"{seconds} s, emva koko kuza kujongwa imeko yesilothi."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1232,8 +1441,12 @@ msgstr "Ukugcina akuphumelelanga: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "Ukubuyisela kume: {reason} Izilothi esele zisetyenzisiwe ziphangaleleyo; imeko yepedali iza kufundwa kwakhona."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"Ukubuyisela kume: {reason} Izilothi esele zisetyenzisiwe ziphangaleleyo; "
+"imeko yepedali iza kufundwa kwakhona."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1246,8 +1459,11 @@ msgid "Disconnected: {reason}"
 msgstr "Ayiqhagamshelanga: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
-msgstr "Isilumkiso: isikhombisi esibhengezwe yipedali asihambelani nedatha efundiweyo."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
+msgstr ""
+"Isilumkiso: isikhombisi esibhengezwe yipedali asihambelani nedatha "
+"efundiweyo."
 
 #: src/optima_air/gui/travail.py
 msgid "Stop requested."
@@ -1288,28 +1504,47 @@ msgstr "Umgangatho wesampulu {rate} Hz: ifayile ihlaziywe kwi-{target} kHz."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "Ifayile ihlala i-{duration} ms: iisampulu zokuqala ezi-{count} kuphela ({limit} ms) ezigciniweyo."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"Ifayile ihlala i-{duration} ms: iisampulu zokuqala ezi-{count} kuphela "
+"({limit} ms) ezigciniweyo."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "Ipedali idlala iisampulu zokuqala ezi-{count} kuphela ({limit} ms): intsalela yale IR iya kugcinwa kodwa ayiyi kuviwa."
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"Ipedali idlala iisampulu zokuqala ezi-{count} kuphela ({limit} ms): "
+"intsalela yale IR iya kugcinwa kodwa ayiyi kuviwa."
 
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Cannot normalise {file}: no signal between 400 Hz and 3 kHz."
-msgstr "Ayikwazi ukwenza i-{file} ibe yinqanaba eliqhelekileyo: akukho msindo phakathi kwe-400 Hz ne-3 kHz."
+msgstr ""
+"Ayikwazi ukwenza i-{file} ibe yinqanaba eliqhelekileyo: akukho msindo "
+"phakathi kwe-400 Hz ne-3 kHz."
 
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Normalising {file} exceeds the range of floating-point numbers."
-msgstr "Ukwenza i-{file} ibe yinqanaba eliqhelekileyo kugqitha uluhlu lwamanani e-floating-point."
+msgstr ""
+"Ukwenza i-{file} ibe yinqanaba eliqhelekileyo kugqitha uluhlu lwamanani e-"
+"floating-point."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "Emva kokwenza ibe yinqanaba eliqhelekileyo, i-IR ifikelela kwincopho ye-{peak} (ii-IR eziqhelekileyo zihlala ngaphantsi kwe-10): ifayile inomsantsa onzulu kakhulu phakathi kwe-400 Hz ne-3 kHz, kwaye inqanaba lemveliso lingaphezulu kakhulu."
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"Emva kokwenza ibe yinqanaba eliqhelekileyo, i-IR ifikelela kwincopho ye-"
+"{peak} (ii-IR eziqhelekileyo zihlala ngaphantsi kwe-10): ifayile inomsantsa "
+"onzulu kakhulu phakathi kwe-400 Hz ne-3 kHz, kwaye inqanaba lemveliso "
+"lingaphezulu kakhulu."
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1436,7 +1671,8 @@ msgstr "isicelo setafile esinomzimba ongezizo zero"
 
 #: src/optima_air/messages_emission.py
 msgid "table write: setting expected, values from 0 to 100"
-msgstr "ukubhala itafile: kulindeleke iseto, amaxabiso asuka kwi-0 ukuya kwi-100"
+msgstr ""
+"ukubhala itafile: kulindeleke iseto, amaxabiso asuka kwi-0 ukuya kwi-100"
 
 #: src/optima_air/messages_emission.py
 msgid "malformed read request"
@@ -1466,7 +1702,9 @@ msgstr "igama lesilothi elonakeleyo"
 
 #: src/optima_air/messages_emission.py
 msgid "identifier with bit 31 set (factory IR): function not yet open"
-msgstr "isikhombisi esine-bhithi 31 esisetiweyo (i-IR yasefektri): umsebenzi ongekavulwa"
+msgstr ""
+"isikhombisi esine-bhithi 31 esisetiweyo (i-IR yasefektri): umsebenzi "
+"ongekavulwa"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header: slot out of range"
@@ -1474,7 +1712,8 @@ msgstr "intloko yokulayisha: isilothi siphandle koluhlu"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header: MD5 outside lowercase hexadecimal digits"
-msgstr "intloko yokulayisha: i-MD5 iphandle kwiidijithi ze-hexadecimal ezincinci"
+msgstr ""
+"intloko yokulayisha: i-MD5 iphandle kwiidijithi ze-hexadecimal ezincinci"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header outside the observed form"
@@ -1508,12 +1747,18 @@ msgstr "ibhloko yedatha: umthwalo uphandle kwefom evelisa yi-enc_msb"
 #: src/optima_air/messages_emission.py
 #, python-brace-format
 msgid "data block: non-zero padding beyond the {size} bytes of the IR"
-msgstr "ibhloko yedatha: ukuzalisa okungeyiyo zero ngaphaya kwee-byte ezi-{size} ze-IR"
+msgstr ""
+"ibhloko yedatha: ukuzalisa okungeyiyo zero ngaphaya kwee-byte ezi-{size} ze-"
+"IR"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "isikhombisi {value} siphandle kwi-0..{max}: i-bhithi 31 igcinelwe ii-IR zasefektri, umsebenzi ongekavulwa"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"isikhombisi {value} siphandle kwi-0..{max}: i-bhithi 31 igcinelwe ii-IR "
+"zasefektri, umsebenzi ongekavulwa"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1675,8 +1920,11 @@ msgstr "impendulo yoguqulelo engalindelekanga: {error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "umyalelo {command}: ngu-0x5c (ukufunda ulwazi) kunye no-0x5b (isiphindiso segama) kuphela abathwala ulwazi lwesilothi"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"umyalelo {command}: ngu-0x5c (ukufunda ulwazi) kunye no-0x5b (isiphindiso "
+"segama) kuphela abathwala ulwazi lwesilothi"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1767,7 +2015,9 @@ msgstr "ibhloko yokugqibela: ikhawuntari {found} endaweni ye-{expected}"
 
 #: src/optima_air/messages_reception.py
 msgid "end block: stray byte outside the flag, the sum and the counter"
-msgstr "ibhloko yokugqibela: i-byte ephambukileyo ngaphandle kweflegi, isixa nekhawuntari"
+msgstr ""
+"ibhloko yokugqibela: i-byte ephambukileyo ngaphandle kweflegi, isixa "
+"nekhawuntari"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1812,7 +2062,9 @@ msgstr "Umsebenzi ongaziwayo “{name}”. Eziwayo: {known}."
 
 #: src/optima_air/registre.py
 msgid "sorted list of known functions, without duplicates, expected"
-msgstr "kulindeleke uluhlu olulungiswe ngokwamalungiselelo lwemisebenzi eyaziwayo, ngaphandle kokuphindaphinda"
+msgstr ""
+"kulindeleke uluhlu olulungiswe ngokwamalungiselelo lwemisebenzi eyaziwayo, "
+"ngaphandle kokuphindaphinda"
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1821,8 +2073,12 @@ msgstr "Irejista yovavanyo engafundekiyo: {file} ({error})"
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "Irejista yovavanyo ikhiyiwe yenye inkqubo ({file}): zama kwakhona xa omnye umyalelo ugqityiwe."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"Irejista yovavanyo ikhiyiwe yenye inkqubo ({file}): zama kwakhona xa omnye "
+"umyalelo ugqityiwe."
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1831,7 +2087,8 @@ msgstr "Ayikwazi ukukhiya {file}: {error}"
 
 #: src/optima_air/transport.py
 msgid "Pedal not found: no “NAI5” sound card. Check the USB cable."
-msgstr "Ipedali ayifunyenwanga: akukho khadi yesandi “NAI5”. Jonga intambo ye-USB."
+msgstr ""
+"Ipedali ayifunyenwanga: akukho khadi yesandi “NAI5”. Jonga intambo ye-USB."
 
 #: src/optima_air/transport.py
 msgid "XDG_RUNTIME_DIR is not set: cannot take the lock."
@@ -1847,11 +2104,13 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "Ipedali sele isetyenziswa linye ilungu le-optima-air."
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "Ukhiye sele ukhutshiwe: akusakwazi ukunikwa iphothi."
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
 msgstr "Olu khiye selungowephothi: alunakunikwa iphothi yesibini."
 
 #: src/optima_air/transport.py
@@ -1880,8 +2139,12 @@ msgstr "Iphothi {port} ayikho."
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
-msgstr "Ukufikelela kwi-{port} kuliwe. Jonga ukuba ukwiqela le-“audio” (umyalelo: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
+msgstr ""
+"Ukufikelela kwi-{port} kuliwe. Jonga ukuba ukwiqela le-“audio” (umyalelo: "
+"id)."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1914,8 +2177,12 @@ msgstr "Ukubhala kwiphothi {port} akuphumelelanga: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "Ukuthulula iphothi {port} kuphazanyisiwe amaxesha angama-{count} ilandelelana: umyalezo unikwe i-kernel, kodwa ukumka kwawo akunakulindwa."
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"Ukuthulula iphothi {port} kuphazanyisiwe amaxesha angama-{count} "
+"ilandelelana: umyalezo unikwe i-kernel, kodwa ukumka kwawo akunakulindwa."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1933,8 +2200,12 @@ msgstr "Ukufunda kwiphothi {port} akuphumelelanga: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "Iphothi {port} ayixeli imeko yokungena kwayo ({error}): ukulahleka kwee-byte akunakubonwa, kuyema apha."
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"Iphothi {port} ayixeli imeko yokungena kwayo ({error}): ukulahleka kwee-byte "
+"akunakubonwa, kuyema apha."
 
 #: src/optima_air/transport.py
 #, python-brace-format

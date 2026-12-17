@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,8 +78,12 @@ msgstr "κακοσχηματισμένο όνομα αντιγράφου ασφ�
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
-msgstr "ο λόγος «{reason}» διαφέρει από αυτόν του αντιγράφου ασφαλείας {name}, λόγος «{expected}»"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
+msgstr ""
+"ο λόγος «{reason}» διαφέρει από αυτόν του αντιγράφου ασφαλείας {name}, λόγος "
+"«{expected}»"
 
 #: src/optima_air/archives.py
 msgid "unreadable date {date!r}"
@@ -95,7 +99,8 @@ msgstr "μη κανονική ημερομηνία {date!r}"
 
 #: src/optima_air/archives.py
 msgid "date {date!r} differs from the time of the backup {name}"
-msgstr "η ημερομηνία {date!r} διαφέρει από την ώρα του αντιγράφου ασφαλείας {name}"
+msgstr ""
+"η ημερομηνία {date!r} διαφέρει από την ώρα του αντιγράφου ασφαλείας {name}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -104,8 +109,11 @@ msgstr "{field}: αναμενόταν ημερομηνία, ελήφθη {type}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
-msgstr "το {field} πρέπει να φέρει ζώνη ώρας (για παράδειγμα datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
+msgstr ""
+"το {field} πρέπει να φέρει ζώνη ώρας (για παράδειγμα "
+"datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -139,8 +147,12 @@ msgstr "ένα IR έχει {expected} byte, ελήφθησαν {got}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "η θέση {slot} έχει ήδη αποθηκευτεί στο {backup}: ένα αντίγραφο ασφαλείας γράφεται μόνο μία φορά, δημιουργήστε νέο αντίγραφο ασφαλείας."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"η θέση {slot} έχει ήδη αποθηκευτεί στο {backup}: ένα αντίγραφο ασφαλείας "
+"γράφεται μόνο μία φορά, δημιουργήστε νέο αντίγραφο ασφαλείας."
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -166,7 +178,8 @@ msgstr "δεν είναι δυνατός ο υπολογισμός της σφρ
 #: src/optima_air/archives.py
 #, python-brace-format
 msgid "Slot record altered or damaged: {file} (wrong seal)"
-msgstr "Η καταχώριση θέσης έχει αλλοιωθεί ή υποστεί βλάβη: {file} (λάθος σφραγίδα)"
+msgstr ""
+"Η καταχώριση θέσης έχει αλλοιωθεί ή υποστεί βλάβη: {file} (λάθος σφραγίδα)"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -196,7 +209,8 @@ msgstr "{field}: αναμενόταν δεκαεξαδικό με πεζά γρ�
 #: src/optima_air/archives.py
 #, python-brace-format
 msgid "record of the backup “{record}” found in “{backup}”"
-msgstr "η καταχώριση του αντιγράφου ασφαλείας «{record}» βρέθηκε στο «{backup}»"
+msgstr ""
+"η καταχώριση του αντιγράφου ασφαλείας «{record}» βρέθηκε στο «{backup}»"
 
 #: src/optima_air/archives.py src/optima_air/cli.py
 #, python-brace-format
@@ -230,7 +244,9 @@ msgstr "Λάθος αποτύπωμα: το {file} δεν θα χρησιμοπ�
 #: src/optima_air/archives.py
 #, python-brace-format
 msgid "identifier recomputed as {computed}, the record says {recorded}"
-msgstr "το αναγνωριστικό επανυπολογίστηκε ως {computed}, η καταχώριση αναφέρει {recorded}"
+msgstr ""
+"το αναγνωριστικό επανυπολογίστηκε ως {computed}, η καταχώριση αναφέρει "
+"{recorded}"
 
 #: src/optima_air/cli.py
 msgid "Active slot"
@@ -251,8 +267,12 @@ msgstr "«{text}» δεν είναι αριθμός θέσης"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "Μια εγγραφή στη θέση {slot} διακόπηκε: το πεντάλ μένει ανενόχλητο για άλλα {seconds} s. Στη συνέχεια εκτελέστε: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"Μια εγγραφή στη θέση {slot} διακόπηκε: το πεντάλ μένει ανενόχλητο για άλλα "
+"{seconds} s. Στη συνέχεια εκτελέστε: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +323,41 @@ msgid "Preamp: off"
 msgstr "Προενισχυτής: ανενεργός"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: το «{value}» δεν είναι ακέραιος αριθμός από 0 έως 100"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: το «{value}» δεν είναι μία από τις τιμές {choices}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: το «{value}» δεν είναι ούτε on ούτε off"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "Θέση {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "Ενεργή θέση: {slot} «{name}»"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "Όνομα"
 
@@ -322,20 +377,16 @@ msgstr "Αποκοπή μπάσων"
 msgid "High cut"
 msgstr "Αποκοπή πρίμων"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "Προσοχή: το αναγνωριστικό που ανακοίνωσε το πεντάλ ({announced}) δεν ταιριάζει με τα δεδομένα που διαβάστηκαν ({computed}), ακόμη και μετά από νέα ανάγνωση. Το αντίγραφο ασφαλείας γίνεται παρ' όλα αυτά."
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"Προσοχή: το αναγνωριστικό που ανακοίνωσε το πεντάλ ({announced}) δεν "
+"ταιριάζει με τα δεδομένα που διαβάστηκαν ({computed}), ακόμη και μετά από "
+"νέα ανάγνωση. Το αντίγραφο ασφαλείας γίνεται παρ' όλα αυτά."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -383,7 +434,8 @@ msgstr[1] "Προσοχή: {count} SysEx απορρίφθηκαν κατά τη 
 msgid "Warning: {count} input buffer overflow, bytes were lost."
 msgid_plural "Warning: {count} input buffer overflows, bytes were lost."
 msgstr[0] "Προσοχή: {count} υπερχείλιση του ενταμιευτή εισόδου, χάθηκαν byte."
-msgstr[1] "Προσοχή: {count} υπερχειλίσεις του ενταμιευτή εισόδου, χάθηκαν byte."
+msgstr[1] ""
+"Προσοχή: {count} υπερχειλίσεις του ενταμιευτή εισόδου, χάθηκαν byte."
 
 #: src/optima_air/cli.py
 msgid "y"
@@ -413,7 +465,9 @@ msgstr "Ακυρώθηκε: δεν στάλθηκε τίποτα."
 
 #: src/optima_air/cli.py
 msgid "Announcement already sent by the connection sequence: not sent twice."
-msgstr "Η ανακοίνωση έχει ήδη σταλεί από την ακολουθία σύνδεσης: δεν στέλνεται δύο φορές."
+msgstr ""
+"Η ανακοίνωση έχει ήδη σταλεί από την ακολουθία σύνδεσης: δεν στέλνεται δύο "
+"φορές."
 
 #: src/optima_air/cli.py
 msgid "Announcement sent: answer received"
@@ -485,8 +539,13 @@ msgstr "Ανάγνωση: {done} από {total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "Προσοχή: το αναγνωριστικό που ανακοινώθηκε για τη θέση {slot} δεν ταιριάζει με τα δεδομένα που διαβάστηκαν, ακόμη και μετά από νέα ανάγνωση. Αποθηκεύεται παρ' όλα αυτά."
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"Προσοχή: το αναγνωριστικό που ανακοινώθηκε για τη θέση {slot} δεν ταιριάζει "
+"με τα δεδομένα που διαβάστηκαν, ακόμη και μετά από νέα ανάγνωση. "
+"Αποθηκεύεται παρ' όλα αυτά."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -519,10 +578,20 @@ msgstr "Το --name ισχύει μόνο για την επαναφορά μί�
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "Επαναφορά του πεντάλ στην κατάσταση του αντιγράφου ασφαλείας {backup} ({count} θέση); Θα γραφτούν ξανά μόνο οι θέσεις που διαφέρουν, αφού αποθηκευτεί το περιεχόμενό τους."
-msgstr[1] "Επαναφορά του πεντάλ στην κατάσταση του αντιγράφου ασφαλείας {backup} ({count} θέσεις); Θα γραφτούν ξανά μόνο οι θέσεις που διαφέρουν, αφού αποθηκευτεί το περιεχόμενό τους."
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"Επαναφορά του πεντάλ στην κατάσταση του αντιγράφου ασφαλείας {backup} "
+"({count} θέση); Θα γραφτούν ξανά μόνο οι θέσεις που διαφέρουν, αφού "
+"αποθηκευτεί το περιεχόμενό τους."
+msgstr[1] ""
+"Επαναφορά του πεντάλ στην κατάσταση του αντιγράφου ασφαλείας {backup} "
+"({count} θέσεις); Θα γραφτούν ξανά μόνο οι θέσεις που διαφέρουν, αφού "
+"αποθηκευτεί το περιεχόμενό τους."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -547,17 +616,21 @@ msgstr "Θέσεις ήδη πανομοιότυπες με το αντίγρα�
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Rewrite slot {slot} “{current}” from the backup {backup} (“{name}”)?"
-msgstr "Επανεγγραφή της θέσης {slot} «{current}» από το αντίγραφο ασφαλείας {backup} («{name}»);"
+msgstr ""
+"Επανεγγραφή της θέσης {slot} «{current}» από το αντίγραφο ασφαλείας {backup} "
+"(«{name}»);"
 
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot} restored from {backup}, then read back identical."
-msgstr "Η θέση {slot} επαναφέρθηκε από το {backup} και μετά διαβάστηκε πανομοιότυπη."
+msgstr ""
+"Η θέση {slot} επαναφέρθηκε από το {backup} και μετά διαβάστηκε πανομοιότυπη."
 
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Replaced content (“{name}”) backed up in {backup}"
-msgstr "Το περιεχόμενο που αντικαταστάθηκε («{name}») αποθηκεύτηκε στο {backup}"
+msgstr ""
+"Το περιεχόμενο που αντικαταστάθηκε («{name}») αποθηκεύτηκε στο {backup}"
 
 #: src/optima_air/cli.py
 msgid "No interrupted write."
@@ -566,21 +639,30 @@ msgstr "Καμία διακοπείσα εγγραφή."
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
 msgid "Slot {slot}: the interrupted write had completed. Nothing to do."
-msgstr "Θέση {slot}: η διακοπείσα εγγραφή είχε ολοκληρωθεί. Δεν χρειάζεται καμία ενέργεια."
+msgstr ""
+"Θέση {slot}: η διακοπείσα εγγραφή είχε ολοκληρωθεί. Δεν χρειάζεται καμία "
+"ενέργεια."
 
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot}: it still holds what it held before. Nothing to do."
-msgstr "Θέση {slot}: περιέχει ακόμη ό,τι περιείχε πριν. Δεν χρειάζεται καμία ενέργεια."
+msgstr ""
+"Θέση {slot}: περιέχει ακόμη ό,τι περιείχε πριν. Δεν χρειάζεται καμία "
+"ενέργεια."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "Θέση {slot}: το περιεχόμενό της δεν είναι ούτε το παλιό ούτε το νέο. Για να επανέλθει όπως ήταν: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"Θέση {slot}: το περιεχόμενό της δεν είναι ούτε το παλιό ούτε το νέο. Για να "
+"επανέλθει όπως ήταν: optima-air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
-msgstr "επιτρέπει περισσότερα από αναγνώσεις σε firmware που δεν έχει επαληθευτεί"
+msgstr ""
+"επιτρέπει περισσότερα από αναγνώσεις σε firmware που δεν έχει επαληθευτεί"
 
 #: src/optima_air/cli.py
 msgid "allow a trial function"
@@ -610,6 +692,36 @@ msgstr "ανοίγει το παράθυρο"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "έκδοση firmware, preset και ρυθμίσεις"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "εμφανίζει την κατάσταση και τις 23 θέσεις ως JSON"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "αλλάζει μια ρύθμιση του πεντάλ (μόνο σε MANUAL)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "ένα από: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0 έως 100· routing: {routings}· ir, preamp: on ή off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "αλλάζει την ένταση, την αποκοπή μπάσων ή την αποκοπή πρίμων μιας θέσης"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0 έως 100"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "κάνει μια θέση την ενεργή (μόνο σε MANUAL)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -690,8 +802,12 @@ msgstr "μητρώο των δοκιμαστικών λειτουργιών"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "Μια εγγραφή στη θέση {slot} έμεινε ημιτελής. Το πεντάλ μένει ανενόχλητο για λίγο· στη συνέχεια εκτελέστε: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"Μια εγγραφή στη θέση {slot} έμεινε ημιτελής. Το πεντάλ μένει ανενόχλητο για "
+"λίγο· στη συνέχεια εκτελέστε: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -709,8 +825,12 @@ msgstr "byte {byte} εκτός των 7 bit"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "{count} byte των 7 bit αφήνουν {bits} bit συμπλήρωσης, το enc7 δεν παράγει ποτέ περισσότερα από 6"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"{count} byte των 7 bit αφήνουν {bits} bit συμπλήρωσης, το enc7 δεν παράγει "
+"ποτέ περισσότερα από 6"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -723,8 +843,13 @@ msgstr "ένα μπλοκ έχει {expected} byte, ελήφθησαν {got}"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "άθροισμα μπλοκ {sum} ({hex}) πέρα από τα 14 bit που μεταδίδονται (μέγ. {max}): δεν έχει εμφανιστεί ποτέ στο πεντάλ, απορρίπτεται μέχρι να επαληθευτεί"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"άθροισμα μπλοκ {sum} ({hex}) πέρα από τα 14 bit που μεταδίδονται (μέγ. "
+"{max}): δεν έχει εμφανιστεί ποτέ στο πεντάλ, απορρίπτεται μέχρι να "
+"επαληθευτεί"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -765,27 +890,42 @@ msgstr "byte {byte} εκτός των 7 bit σε άθροισμα 28 bit"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
-msgstr "Μια εγγραφή διακόπηκε: το πεντάλ μένει ανενόχλητο για άλλα {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
+msgstr ""
+"Μια εγγραφή διακόπηκε: το πεντάλ μένει ανενόχλητο για άλλα {seconds} s."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "«{message}»: ένα μήνυμα εγγραφής μπορεί να σταλεί μόνο από μια πλήρη εγγραφή θέσης (αντίγραφο ασφαλείας, ημερολόγιο, επανανάγνωση)."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"«{message}»: ένα μήνυμα εγγραφής μπορεί να σταλεί μόνο από μια πλήρη εγγραφή "
+"θέσης (αντίγραφο ασφαλείας, ημερολόγιο, επανανάγνωση)."
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
-msgstr "Η έκδοση του firmware δεν έχει διαβαστεί ακόμη: επιτρέπονται μόνο αναγνώσεις."
+msgstr ""
+"Η έκδοση του firmware δεν έχει διαβαστεί ακόμη: επιτρέπονται μόνο αναγνώσεις."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "Άγνωστο firmware {found} (πρωτόκολλο επαληθευμένο στο {verified}): επιτρέπονται μόνο αναγνώσεις."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"Άγνωστο firmware {found} (πρωτόκολλο επαληθευμένο στο {verified}): "
+"επιτρέπονται μόνο αναγνώσεις."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
-msgstr "το «{message}» είναι δοκιμαστική λειτουργία («{function}»), ακόμη μη επικυρωμένη στο πεντάλ."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
+msgstr ""
+"το «{message}» είναι δοκιμαστική λειτουργία («{function}»), ακόμη μη "
+"επικυρωμένη στο πεντάλ."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -795,7 +935,8 @@ msgstr "«{message}»: μόνο μια ανάγνωση μπορεί να στα
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "No answer from the pedal to “{message}” after {count} attempts."
-msgstr "Καμία απάντηση του πεντάλ στο «{message}» μετά από {count} προσπάθειες."
+msgstr ""
+"Καμία απάντηση του πεντάλ στο «{message}» μετά από {count} προσπάθειες."
 
 #: src/optima_air/device.py
 msgid "The pedal keeps sending SysEx without a break."
@@ -813,17 +954,29 @@ msgstr "Δύο αναγνώσεις της θέσης {slot} δίνουν δια
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
-msgstr "Μια εγγραφή στη θέση {slot} διακόπηκε: περιμένετε άλλα {seconds} s πριν στείλετε οτιδήποτε."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
+msgstr ""
+"Μια εγγραφή στη θέση {slot} διακόπηκε: περιμένετε άλλα {seconds} s πριν "
+"στείλετε οτιδήποτε."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "Μια εγγραφή στη θέση {slot} διακόπηκε: μέχρι να τακτοποιηθεί αυτή η θέση, είναι η μόνη που μπορεί να γραφτεί."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"Μια εγγραφή στη θέση {slot} διακόπηκε: μέχρι να τακτοποιηθεί αυτή η θέση, "
+"είναι η μόνη που μπορεί να γραφτεί."
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
-msgstr "Η εγγραφή απορρίφθηκε: το firmware δεν έχει διαβαστεί ή δεν είναι αυτό στο οποίο επαληθεύτηκε το πρωτόκολλο."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
+msgstr ""
+"Η εγγραφή απορρίφθηκε: το firmware δεν έχει διαβαστεί ή δεν είναι αυτό στο "
+"οποίο επαληθεύτηκε το πρωτόκολλο."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -848,14 +1001,18 @@ msgstr[1] "Λήφθηκαν {count} επιβεβαιώσεις μπλοκ αντ
 
 #: src/optima_air/device.py
 msgid "Header and footer acknowledgements missing or unexpected."
-msgstr "Οι επιβεβαιώσεις κεφαλίδας και υποσέλιδου λείπουν ή είναι μη αναμενόμενες."
+msgstr ""
+"Οι επιβεβαιώσεις κεφαλίδας και υποσέλιδου λείπουν ή είναι μη αναμενόμενες."
 
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
-msgstr[0] "Μετά την εγγραφή, η ηχώ του ονόματος ήρθε {count} φορά αντί για μία."
-msgstr[1] "Μετά την εγγραφή, η ηχώ του ονόματος ήρθε {count} φορές αντί για μία."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
+msgstr[0] ""
+"Μετά την εγγραφή, η ηχώ του ονόματος ήρθε {count} φορά αντί για μία."
+msgstr[1] ""
+"Μετά την εγγραφή, η ηχώ του ονόματος ήρθε {count} φορές αντί για μία."
 
 #: src/optima_air/device.py
 msgid "After the write, the name echo does not match what was sent."
@@ -864,13 +1021,17 @@ msgstr "Μετά την εγγραφή, η ηχώ του ονόματος δεν
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
-msgstr[0] "Μετά την εγγραφή, οι πληροφορίες της θέσης ήρθαν {count} φορά αντί για μία."
-msgstr[1] "Μετά την εγγραφή, οι πληροφορίες της θέσης ήρθαν {count} φορές αντί για μία."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
+msgstr[0] ""
+"Μετά την εγγραφή, οι πληροφορίες της θέσης ήρθαν {count} φορά αντί για μία."
+msgstr[1] ""
+"Μετά την εγγραφή, οι πληροφορίες της θέσης ήρθαν {count} φορές αντί για μία."
 
 #: src/optima_air/device.py
 msgid "After the write, the slot info does not match what was sent."
-msgstr "Μετά την εγγραφή, οι πληροφορίες της θέσης δεν ταιριάζουν με ό,τι στάλθηκε."
+msgstr ""
+"Μετά την εγγραφή, οι πληροφορίες της θέσης δεν ταιριάζουν με ό,τι στάλθηκε."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -883,8 +1044,12 @@ msgstr "Σύγκριση"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "Η θέση {slot} του αντιγράφου ασφαλείας {backup} διαφέρει από το πεντάλ αλλά δεν μπορεί να γραφτεί ξανά όπως είναι ({error}). Δεν γράφτηκε τίποτα."
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"Η θέση {slot} του αντιγράφου ασφαλείας {backup} διαφέρει από το πεντάλ αλλά "
+"δεν μπορεί να γραφτεί ξανά όπως είναι ({error}). Δεν γράφτηκε τίποτα."
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -892,8 +1057,10 @@ msgstr "Επαναφορά"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
-msgstr "Το πεντάλ ανακοινώνει τη θέση {announced} ενώ ζητήθηκε η θέση {requested}."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
+msgstr ""
+"Το πεντάλ ανακοινώνει τη θέση {announced} ενώ ζητήθηκε η θέση {requested}."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -904,6 +1071,18 @@ msgstr "Καμία ηχώ από το πεντάλ στην εγγραφή το�
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "Η ηχώ του πίνακα {table} διαφέρει από ό,τι στάλθηκε."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "Το preset {preset} είναι ενεργό: οι καθολικές ρυθμίσεις αλλάζουν μόνο σε MANUAL. Δεν στάλθηκε τίποτα."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "Το πεντάλ διατήρησε {retained} για το {name} αντί για {requested}."
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1076,22 +1255,35 @@ msgstr "Αυτό το αντίγραφο ασφαλείας δεν μπορεί 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
-msgstr[0] "Επαναφορά {count} θέσης του πεντάλ στην κατάσταση αυτού του αντιγράφου ασφαλείας;"
-msgstr[1] "Επαναφορά {count} θέσεων του πεντάλ στην κατάσταση αυτού του αντιγράφου ασφαλείας;"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
+msgstr[0] ""
+"Επαναφορά {count} θέσης του πεντάλ στην κατάσταση αυτού του αντιγράφου "
+"ασφαλείας;"
+msgstr[1] ""
+"Επαναφορά {count} θέσεων του πεντάλ στην κατάσταση αυτού του αντιγράφου "
+"ασφαλείας;"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
-msgstr "Επαναφορά της θέσης {slot} του πεντάλ στην κατάσταση αυτού του αντιγράφου ασφαλείας («{name}»);"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgstr ""
+"Επαναφορά της θέσης {slot} του πεντάλ στην κατάσταση αυτού του αντιγράφου "
+"ασφαλείας («{name}»);"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}.\n\nΜόνο μια θέση που διαφέρει από το αντίγραφο ασφαλείας γράφεται ξανά και το τρέχον περιεχόμενό της αποθηκεύεται αμέσως πριν."
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}.\n"
+"\n"
+"Μόνο μια θέση που διαφέρει από το αντίγραφο ασφαλείας γράφεται ξανά και το "
+"τρέχον περιεχόμενό της αποθηκεύεται αμέσως πριν."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1192,18 +1384,32 @@ msgstr "Εξαγωγή ως WAV"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "Η επαναφορά ολοκληρώθηκε. Θέσεις που γράφτηκαν ξανά και διαβάστηκαν πανομοιότυπες: {rewritten}. Μόνο ρυθμίσεις: {settings}. Ήδη πανομοιότυπες με το αντίγραφο ασφαλείας: {unchanged}."
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"Η επαναφορά ολοκληρώθηκε. Θέσεις που γράφτηκαν ξανά και διαβάστηκαν "
+"πανομοιότυπες: {rewritten}. Μόνο ρυθμίσεις: {settings}. Ήδη πανομοιότυπες με "
+"το αντίγραφο ασφαλείας: {unchanged}."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "Θέση {slot}: μετά τη διακοπείσα εγγραφή, περιέχει ακόμη ό,τι περιείχε πριν. Δεν χρειάζεται καμία ενέργεια."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"Θέση {slot}: μετά τη διακοπείσα εγγραφή, περιέχει ακόμη ό,τι περιείχε πριν. "
+"Δεν χρειάζεται καμία ενέργεια."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "Θέση {slot}: μετά τη διακοπείσα εγγραφή, δεν περιέχει ούτε το παλιό ούτε το νέο περιεχόμενο. Μέχρι να τακτοποιηθεί, είναι η μόνη θέση που μπορεί να γραφτεί."
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"Θέση {slot}: μετά τη διακοπείσα εγγραφή, δεν περιέχει ούτε το παλιό ούτε το "
+"νέο περιεχόμενο. Μέχρι να τακτοποιηθεί, είναι η μόνη θέση που μπορεί να "
+"γραφτεί."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1212,8 +1418,12 @@ msgstr "Θέση {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "Θέση {slot}: το «{name}» γράφτηκε και διαβάστηκε ξανά πανομοιότυπο. Το προηγούμενο περιεχόμενο αποθηκεύτηκε στο {backup}"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"Θέση {slot}: το «{name}» γράφτηκε και διαβάστηκε ξανά πανομοιότυπο. Το "
+"προηγούμενο περιεχόμενο αποθηκεύτηκε στο {backup}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1222,8 +1432,12 @@ msgstr "Εγγραφή της θέσης {slot}…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "Η εγγραφή της θέσης {slot} απέτυχε: {reason} Το πεντάλ μένει ανενόχλητο για {seconds} s και μετά θα ελεγχθεί η κατάσταση της θέσης."
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"Η εγγραφή της θέσης {slot} απέτυχε: {reason} Το πεντάλ μένει ανενόχλητο για "
+"{seconds} s και μετά θα ελεγχθεί η κατάσταση της θέσης."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1232,8 +1446,12 @@ msgstr "Το αντίγραφο ασφαλείας απέτυχε: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "Η επαναφορά σταμάτησε: {reason} Οι θέσεις που έχουν ήδη επεξεργαστεί είναι σε τάξη· η κατάσταση του πεντάλ θα διαβαστεί ξανά."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"Η επαναφορά σταμάτησε: {reason} Οι θέσεις που έχουν ήδη επεξεργαστεί είναι "
+"σε τάξη· η κατάσταση του πεντάλ θα διαβαστεί ξανά."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1246,8 +1464,11 @@ msgid "Disconnected: {reason}"
 msgstr "Αποσυνδέθηκε: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
-msgstr "Προσοχή: το αναγνωριστικό που ανακοίνωσε το πεντάλ δεν ταιριάζει με τα δεδομένα που διαβάστηκαν."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
+msgstr ""
+"Προσοχή: το αναγνωριστικό που ανακοίνωσε το πεντάλ δεν ταιριάζει με τα "
+"δεδομένα που διαβάστηκαν."
 
 #: src/optima_air/gui/travail.py
 msgid "Stop requested."
@@ -1284,32 +1505,51 @@ msgstr "Το αρχείο περιέχει μη πεπερασμένα δείγ�
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Sample rate of {rate} Hz: the file was resampled to {target} kHz."
-msgstr "Ρυθμός δειγματοληψίας {rate} Hz: το αρχείο επαναδειγματοληπτήθηκε στα {target} kHz."
+msgstr ""
+"Ρυθμός δειγματοληψίας {rate} Hz: το αρχείο επαναδειγματοληπτήθηκε στα "
+"{target} kHz."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "Το αρχείο διαρκεί {duration} ms: διατηρούνται μόνο τα πρώτα {count} δείγματα ({limit} ms)."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"Το αρχείο διαρκεί {duration} ms: διατηρούνται μόνο τα πρώτα {count} δείγματα "
+"({limit} ms)."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "Το πεντάλ αναπαράγει μόνο τα πρώτα {count} δείγματα ({limit} ms): το υπόλοιπο αυτού του IR θα αποθηκευτεί αλλά δεν θα ακουστεί."
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"Το πεντάλ αναπαράγει μόνο τα πρώτα {count} δείγματα ({limit} ms): το "
+"υπόλοιπο αυτού του IR θα αποθηκευτεί αλλά δεν θα ακουστεί."
 
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Cannot normalise {file}: no signal between 400 Hz and 3 kHz."
-msgstr "Αδυναμία κανονικοποίησης του {file}: κανένα σήμα μεταξύ 400 Hz και 3 kHz."
+msgstr ""
+"Αδυναμία κανονικοποίησης του {file}: κανένα σήμα μεταξύ 400 Hz και 3 kHz."
 
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Normalising {file} exceeds the range of floating-point numbers."
-msgstr "Η κανονικοποίηση του {file} υπερβαίνει το εύρος των αριθμών κινητής υποδιαστολής."
+msgstr ""
+"Η κανονικοποίηση του {file} υπερβαίνει το εύρος των αριθμών κινητής "
+"υποδιαστολής."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "Μετά την κανονικοποίηση, το IR έχει κορυφή {peak} (τα συνηθισμένα IR μένουν κάτω από 10): το αρχείο έχει πολύ βαθιά βύθιση μεταξύ 400 Hz και 3 kHz και η στάθμη εξόδου μπορεί να είναι πολύ υψηλή."
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"Μετά την κανονικοποίηση, το IR έχει κορυφή {peak} (τα συνηθισμένα IR μένουν "
+"κάτω από 10): το αρχείο έχει πολύ βαθιά βύθιση μεταξύ 400 Hz και 3 kHz και η "
+"στάθμη εξόδου μπορεί να είναι πολύ υψηλή."
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1466,7 +1706,9 @@ msgstr "κακοσχηματισμένο όνομα θέσης"
 
 #: src/optima_air/messages_emission.py
 msgid "identifier with bit 31 set (factory IR): function not yet open"
-msgstr "αναγνωριστικό με ενεργό το bit 31 (IR εργοστασίου): λειτουργία που δεν έχει ακόμη ανοίξει"
+msgstr ""
+"αναγνωριστικό με ενεργό το bit 31 (IR εργοστασίου): λειτουργία που δεν έχει "
+"ακόμη ανοίξει"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header: slot out of range"
@@ -1503,7 +1745,8 @@ msgstr "μπλοκ δεδομένων: {error}"
 
 #: src/optima_air/messages_emission.py
 msgid "data block: payload outside the form produced by enc_msb"
-msgstr "μπλοκ δεδομένων: ωφέλιμο φορτίο εκτός της μορφής που παράγει το enc_msb"
+msgstr ""
+"μπλοκ δεδομένων: ωφέλιμο φορτίο εκτός της μορφής που παράγει το enc_msb"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1512,8 +1755,12 @@ msgstr "μπλοκ δεδομένων: μη μηδενική συμπλήρωσ�
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "αναγνωριστικό {value} εκτός του 0..{max}: το bit 31 είναι δεσμευμένο για τα IR εργοστασίου, λειτουργία που δεν έχει ακόμη ανοίξει"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"αναγνωριστικό {value} εκτός του 0..{max}: το bit 31 είναι δεσμευμένο για τα "
+"IR εργοστασίου, λειτουργία που δεν έχει ακόμη ανοίξει"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1675,8 +1922,11 @@ msgstr "μη αναμενόμενη απάντηση έκδοσης: {error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "εντολή {command}: μόνο οι 0x5c (ανάγνωση πληροφοριών) και 0x5b (ηχώ ονόματος) φέρουν τις πληροφορίες θέσης"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"εντολή {command}: μόνο οι 0x5c (ανάγνωση πληροφοριών) και 0x5b (ηχώ "
+"ονόματος) φέρουν τις πληροφορίες θέσης"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1724,7 +1974,8 @@ msgstr "η κεφαλίδα ανάγνωσης φέρει τη σημαία τέ
 
 #: src/optima_air/messages_reception.py
 msgid "non-zero read header, never seen in this form"
-msgstr "μη μηδενική κεφαλίδα ανάγνωσης, δεν έχει εμφανιστεί ποτέ σε αυτή τη μορφή"
+msgstr ""
+"μη μηδενική κεφαλίδα ανάγνωσης, δεν έχει εμφανιστεί ποτέ σε αυτή τη μορφή"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1767,7 +2018,8 @@ msgstr "μπλοκ τέλους: μετρητής {found} αντί για {expec
 
 #: src/optima_air/messages_reception.py
 msgid "end block: stray byte outside the flag, the sum and the counter"
-msgstr "μπλοκ τέλους: περιττό byte εκτός της σημαίας, του αθροίσματος και του μετρητή"
+msgstr ""
+"μπλοκ τέλους: περιττό byte εκτός της σημαίας, του αθροίσματος και του μετρητή"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1821,8 +2073,12 @@ msgstr "Μη αναγνώσιμο μητρώο δοκιμών: {file} ({error})"
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "Το μητρώο δοκιμών είναι κλειδωμένο από άλλη διεργασία ({file}): δοκιμάστε ξανά όταν τελειώσει η άλλη εντολή."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"Το μητρώο δοκιμών είναι κλειδωμένο από άλλη διεργασία ({file}): δοκιμάστε "
+"ξανά όταν τελειώσει η άλλη εντολή."
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1831,11 +2087,13 @@ msgstr "Αδυναμία κλειδώματος του {file}: {error}"
 
 #: src/optima_air/transport.py
 msgid "Pedal not found: no “NAI5” sound card. Check the USB cable."
-msgstr "Το πεντάλ δεν βρέθηκε: καμία κάρτα ήχου «NAI5». Ελέγξτε το καλώδιο USB."
+msgstr ""
+"Το πεντάλ δεν βρέθηκε: καμία κάρτα ήχου «NAI5». Ελέγξτε το καλώδιο USB."
 
 #: src/optima_air/transport.py
 msgid "XDG_RUNTIME_DIR is not set: cannot take the lock."
-msgstr "Η XDG_RUNTIME_DIR δεν έχει οριστεί: δεν είναι δυνατή η λήψη του κλειδώματος."
+msgstr ""
+"Η XDG_RUNTIME_DIR δεν έχει οριστεί: δεν είναι δυνατή η λήψη του κλειδώματος."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1847,11 +2105,13 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "Το πεντάλ χρησιμοποιείται ήδη από άλλο στιγμιότυπο του optima-air."
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "Το κλείδωμα έχει ήδη απελευθερωθεί: δεν μπορεί πια να δοθεί σε θύρα."
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
 msgstr "Αυτό το κλείδωμα ανήκει ήδη σε θύρα: δεν μπορεί να δοθεί σε δεύτερη."
 
 #: src/optima_air/transport.py
@@ -1880,8 +2140,12 @@ msgstr "Η θύρα {port} δεν υπάρχει."
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
-msgstr "Άρνηση πρόσβασης στο {port}. Ελέγξτε ότι ανήκετε στην ομάδα «audio» (εντολή: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
+msgstr ""
+"Άρνηση πρόσβασης στο {port}. Ελέγξτε ότι ανήκετε στην ομάδα «audio» (εντολή: "
+"id)."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1914,8 +2178,13 @@ msgstr "Η εγγραφή στη θύρα {port} απέτυχε: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "Η εκκαθάριση της θύρας {port} διακόπηκε {count} φορές στη σειρά: το μήνυμα έχει παραδοθεί στον πυρήνα, αλλά δεν ήταν δυνατή η αναμονή της αναχώρησής του."
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"Η εκκαθάριση της θύρας {port} διακόπηκε {count} φορές στη σειρά: το μήνυμα "
+"έχει παραδοθεί στον πυρήνα, αλλά δεν ήταν δυνατή η αναμονή της αναχώρησής "
+"του."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1933,8 +2202,12 @@ msgstr "Η ανάγνωση από τη θύρα {port} απέτυχε: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "Η θύρα {port} δεν αναφέρει την κατάσταση της εισόδου της ({error}): η απώλεια byte δεν μπορεί να ανιχνευθεί, διακοπή εδώ."
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"Η θύρα {port} δεν αναφέρει την κατάσταση της εισόδου της ({error}): η "
+"απώλεια byte δεν μπορεί να ανιχνευθεί, διακοπή εδώ."
 
 #: src/optima_air/transport.py
 #, python-brace-format

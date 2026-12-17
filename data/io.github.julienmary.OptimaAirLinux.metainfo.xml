@@ -83,6 +83,11 @@
   <content_rating type="oars-1.1"/>
 
   <releases>
+    <release version="0.3.0" date="2026-12-17">
+      <description>
+        <p>New commands: set changes a global setting (gain, EQ, reverb, IR level, USB levels, routing, IR and preamp on or off), set-slot changes the volume and filters of a slot, activate selects the active slot, and state --json prints the whole state for scripts.</p>
+      </description>
+    </release>
     <release version="0.2.1" date="2026-11-29">
       <description>
         <p>The software centre listing now links to the maintainer's website.</p>

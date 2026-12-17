@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -13,7 +13,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -78,7 +79,9 @@ msgstr "nederīgs dublējuma nosaukums “{name}”"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
 msgstr "iemesls “{reason}” atšķiras no dublējuma {name} iemesla “{expected}”"
 
 #: src/optima_air/archives.py
@@ -104,7 +107,8 @@ msgstr "{field}: gaidīts datums, saņemts {type}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
 msgstr "{field} jābūt laika joslai (piemēram, datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
@@ -139,8 +143,12 @@ msgstr "IR ir {expected} baitu, saņemts {got}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "slots {slot} jau ir dublēts mapē {backup}: dublējums tiek rakstīts tikai vienreiz, izveidojiet jaunu dublējumu."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"slots {slot} jau ir dublēts mapē {backup}: dublējums tiek rakstīts tikai "
+"vienreiz, izveidojiet jaunu dublējumu."
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -251,8 +259,12 @@ msgstr "“{text}” nav slota numurs"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "Slota {slot} rakstīšana tika pārtraukta: pedālis tiek atstāts mierā vēl {seconds} s. Pēc tam palaidiet: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"Slota {slot} rakstīšana tika pārtraukta: pedālis tiek atstāts mierā vēl "
+"{seconds} s. Pēc tam palaidiet: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +315,41 @@ msgid "Preamp: off"
 msgstr "Pirmspastiprinātājs: izslēgts"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: “{value}” nav vesels skaitlis no 0 līdz 100"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: “{value}” nav viena no vērtībām {choices}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: “{value}” nav ne on, ne off"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "Slots {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "Aktīvais slots: {slot} “{name}”"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "Nosaukums"
 
@@ -322,20 +369,16 @@ msgstr "Zemo frekvenču nogriešana"
 msgid "High cut"
 msgstr "Augsto frekvenču nogriešana"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "Brīdinājums: pedāļa paziņotais identifikators ({announced}) neatbilst nolasītajiem datiem ({computed}), pat pēc atkārtotas nolasīšanas. Dublējums tāpat tiek izveidots."
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"Brīdinājums: pedāļa paziņotais identifikators ({announced}) neatbilst "
+"nolasītajiem datiem ({computed}), pat pēc atkārtotas nolasīšanas. Dublējums "
+"tāpat tiek izveidots."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -377,15 +420,20 @@ msgid "Warning: {count} SysEx dropped while being received."
 msgid_plural "Warning: {count} SysEx dropped while being received."
 msgstr[0] "Brīdinājums: uztveršanas laikā tika izmests {count} SysEx ziņojums."
 msgstr[1] "Brīdinājums: uztveršanas laikā tika izmesti {count} SysEx ziņojumi."
-msgstr[2] "Brīdinājums: uztveršanas laikā netika izmesti SysEx ziņojumi ({count})."
+msgstr[2] ""
+"Brīdinājums: uztveršanas laikā netika izmesti SysEx ziņojumi ({count})."
 
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Warning: {count} input buffer overflow, bytes were lost."
 msgid_plural "Warning: {count} input buffer overflows, bytes were lost."
-msgstr[0] "Brīdinājums: {count} ievades bufera pārpildīšanās, baiti tika zaudēti."
-msgstr[1] "Brīdinājums: {count} ievades bufera pārpildīšanās reizes, baiti tika zaudēti."
-msgstr[2] "Brīdinājums: ievades bufera pārpildīšanās reizes ({count}), baiti tika zaudēti."
+msgstr[0] ""
+"Brīdinājums: {count} ievades bufera pārpildīšanās, baiti tika zaudēti."
+msgstr[1] ""
+"Brīdinājums: {count} ievades bufera pārpildīšanās reizes, baiti tika zaudēti."
+msgstr[2] ""
+"Brīdinājums: ievades bufera pārpildīšanās reizes ({count}), baiti tika "
+"zaudēti."
 
 #: src/optima_air/cli.py
 msgid "y"
@@ -415,7 +463,8 @@ msgstr "Atcelts: nekas netika nosūtīts."
 
 #: src/optima_air/cli.py
 msgid "Announcement already sent by the connection sequence: not sent twice."
-msgstr "Paziņojumu savienojuma secība jau ir nosūtījusi: tas netiek sūtīts divreiz."
+msgstr ""
+"Paziņojumu savienojuma secība jau ir nosūtījusi: tas netiek sūtīts divreiz."
 
 #: src/optima_air/cli.py
 msgid "Announcement sent: answer received"
@@ -487,8 +536,12 @@ msgstr "Lasīšana: {done} no {total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "Brīdinājums: slotam {slot} paziņotais identifikators neatbilst nolasītajiem datiem, pat pēc atkārtotas nolasīšanas. Tas tāpat tiek dublēts."
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"Brīdinājums: slotam {slot} paziņotais identifikators neatbilst nolasītajiem "
+"datiem, pat pēc atkārtotas nolasīšanas. Tas tāpat tiek dublēts."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -522,11 +575,21 @@ msgstr "--name attiecas tikai uz viena slota atjaunošanu."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "Vai atjaunot pedāli dublējuma {backup} stāvoklī ({count} slots)? Tiks pārrakstīti tikai atšķirīgie sloti, iepriekš dublējot to saturu."
-msgstr[1] "Vai atjaunot pedāli dublējuma {backup} stāvoklī ({count} sloti)? Tiks pārrakstīti tikai atšķirīgie sloti, iepriekš dublējot to saturu."
-msgstr[2] "Vai atjaunot pedāli dublējuma {backup} stāvoklī ({count} slotu)? Tiks pārrakstīti tikai atšķirīgie sloti, iepriekš dublējot to saturu."
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"Vai atjaunot pedāli dublējuma {backup} stāvoklī ({count} slots)? Tiks "
+"pārrakstīti tikai atšķirīgie sloti, iepriekš dublējot to saturu."
+msgstr[1] ""
+"Vai atjaunot pedāli dublējuma {backup} stāvoklī ({count} sloti)? Tiks "
+"pārrakstīti tikai atšķirīgie sloti, iepriekš dublējot to saturu."
+msgstr[2] ""
+"Vai atjaunot pedāli dublējuma {backup} stāvoklī ({count} slotu)? Tiks "
+"pārrakstīti tikai atšķirīgie sloti, iepriekš dublējot to saturu."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -551,7 +614,8 @@ msgstr "Sloti, kas jau ir identiski dublējumam: {slots}"
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Rewrite slot {slot} “{current}” from the backup {backup} (“{name}”)?"
-msgstr "Vai pārrakstīt slotu {slot} “{current}” no dublējuma {backup} (“{name}”)?"
+msgstr ""
+"Vai pārrakstīt slotu {slot} “{current}” no dublējuma {backup} (“{name}”)?"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -579,8 +643,12 @@ msgstr "Slots {slot}: tajā joprojām ir tas, kas bija iepriekš. Nav ko darīt.
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "Slots {slot}: tā saturs nav ne vecais, ne jaunais. Lai to atjaunotu iepriekšējā stāvoklī: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"Slots {slot}: tā saturs nav ne vecais, ne jaunais. Lai to atjaunotu "
+"iepriekšējā stāvoklī: optima-air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -614,6 +682,36 @@ msgstr "atvērt logu"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "programmaparatūras versija, priekšiestatījums un iestatījumi"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "izdrukāt stāvokli un 23 slotus kā JSON"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "mainīt pedāļa iestatījumu (tikai režīmā MANUAL)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "viens no: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "no 0 līdz 100; routing: {routings}; ir, preamp: on vai off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "mainīt slota skaļumu, zemo frekvenču nogriešanu vai augsto frekvenču nogriešanu"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "no 0 līdz 100"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "padarīt slotu aktīvu (tikai režīmā MANUAL)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -694,8 +792,12 @@ msgstr "izmēģinājuma funkciju reģistrs"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "Slota {slot} rakstīšana palika nepabeigta. Pedālis kādu laiku tiek atstāts mierā; pēc tam palaidiet: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"Slota {slot} rakstīšana palika nepabeigta. Pedālis kādu laiku tiek atstāts "
+"mierā; pēc tam palaidiet: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -713,8 +815,12 @@ msgstr "baits {byte} pārsniedz 7 bitus"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "{count} 7 bitu baiti atstāj {bits} papildbitus, enc7 nekad neveido vairāk par 6"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"{count} 7 bitu baiti atstāj {bits} papildbitus, enc7 nekad neveido vairāk "
+"par 6"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -727,8 +833,12 @@ msgstr "bloks ir {expected} baitu, saņemts {got}"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "bloka summa {sum} ({hex}) pārsniedz 14 pārraidītos bitus (maks. {max}): pedālī nekad nav redzēta, noraidīta līdz verifikācijai"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"bloka summa {sum} ({hex}) pārsniedz 14 pārraidītos bitus (maks. {max}): "
+"pedālī nekad nav redzēta, noraidīta līdz verifikācijai"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -769,13 +879,19 @@ msgstr "baits {byte} pārsniedz 7 bitus 28 bitu summā"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
-msgstr "Rakstīšana tika pārtraukta: pedālis tiek atstāts mierā vēl {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
+msgstr ""
+"Rakstīšana tika pārtraukta: pedālis tiek atstāts mierā vēl {seconds} s."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "“{message}”: rakstīšanas ziņojumu var nosūtīt tikai pilnīga slota rakstīšana (dublējums, žurnāls, nolasīšana atpakaļ)."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"“{message}”: rakstīšanas ziņojumu var nosūtīt tikai pilnīga slota rakstīšana "
+"(dublējums, žurnāls, nolasīšana atpakaļ)."
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
@@ -783,13 +899,21 @@ msgstr "Programmaparatūras versija vēl nav nolasīta: atļauta tikai lasīšan
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "Nezināma programmaparatūra {found} (protokols verificēts ar {verified}): atļauta tikai lasīšana."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"Nezināma programmaparatūra {found} (protokols verificēts ar {verified}): "
+"atļauta tikai lasīšana."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
-msgstr "“{message}” ir izmēģinājuma funkcija (“{function}”), kas pedālī vēl nav apstiprināta."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
+msgstr ""
+"“{message}” ir izmēģinājuma funkcija (“{function}”), kas pedālī vēl nav "
+"apstiprināta."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -817,17 +941,29 @@ msgstr "Divas slota {slot} nolasīšanas dod atšķirīgus datus."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
-msgstr "Slota {slot} rakstīšana tika pārtraukta: pagaidiet vēl {seconds} s, pirms kaut ko sūtāt."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
+msgstr ""
+"Slota {slot} rakstīšana tika pārtraukta: pagaidiet vēl {seconds} s, pirms "
+"kaut ko sūtāt."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "Slota {slot} rakstīšana tika pārtraukta: kamēr šis slots nav sakārtots, tas ir vienīgais, kurā var rakstīt."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"Slota {slot} rakstīšana tika pārtraukta: kamēr šis slots nav sakārtots, tas "
+"ir vienīgais, kurā var rakstīt."
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
-msgstr "Rakstīšana noraidīta: programmaparatūra nav nolasīta vai nav tā, ar kuru protokols tika verificēts."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
+msgstr ""
+"Rakstīšana noraidīta: programmaparatūra nav nolasīta vai nav tā, ar kuru "
+"protokols tika verificēts."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -858,10 +994,14 @@ msgstr "Galvenes un kājenes apstiprinājumi trūkst vai ir negaidīti."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
-msgstr[0] "Pēc rakstīšanas nosaukuma atbalss pienāca {count} reizi, nevis vienu reizi."
-msgstr[1] "Pēc rakstīšanas nosaukuma atbalss pienāca {count} reizes, nevis vienu reizi."
-msgstr[2] "Pēc rakstīšanas nosaukuma atbalss pienāca {count} reižu, nevis vienu reizi."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
+msgstr[0] ""
+"Pēc rakstīšanas nosaukuma atbalss pienāca {count} reizi, nevis vienu reizi."
+msgstr[1] ""
+"Pēc rakstīšanas nosaukuma atbalss pienāca {count} reizes, nevis vienu reizi."
+msgstr[2] ""
+"Pēc rakstīšanas nosaukuma atbalss pienāca {count} reižu, nevis vienu reizi."
 
 #: src/optima_air/device.py
 msgid "After the write, the name echo does not match what was sent."
@@ -870,10 +1010,17 @@ msgstr "Pēc rakstīšanas nosaukuma atbalss neatbilst nosūtītajam."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
-msgstr[0] "Pēc rakstīšanas informācija par slotu pienāca {count} reizi, nevis vienu reizi."
-msgstr[1] "Pēc rakstīšanas informācija par slotu pienāca {count} reizes, nevis vienu reizi."
-msgstr[2] "Pēc rakstīšanas informācija par slotu pienāca {count} reižu, nevis vienu reizi."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
+msgstr[0] ""
+"Pēc rakstīšanas informācija par slotu pienāca {count} reizi, nevis vienu "
+"reizi."
+msgstr[1] ""
+"Pēc rakstīšanas informācija par slotu pienāca {count} reizes, nevis vienu "
+"reizi."
+msgstr[2] ""
+"Pēc rakstīšanas informācija par slotu pienāca {count} reižu, nevis vienu "
+"reizi."
 
 #: src/optima_air/device.py
 msgid "After the write, the slot info does not match what was sent."
@@ -890,8 +1037,12 @@ msgstr "Salīdzināšana"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "Dublējuma {backup} slots {slot} atšķiras no pedāļa, bet to nevar pārrakstīt tādu, kāds tas ir ({error}). Nekas netika rakstīts."
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"Dublējuma {backup} slots {slot} atšķiras no pedāļa, bet to nevar pārrakstīt "
+"tādu, kāds tas ir ({error}). Nekas netika rakstīts."
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -899,7 +1050,8 @@ msgstr "Atjaunošana"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
 msgstr "Pedālis paziņo slotu {announced} pēc slota {requested} pieprasīšanas."
 
 #: src/optima_air/device.py
@@ -911,6 +1063,18 @@ msgstr "Pedālis neatbalsojas uz tabulas {table} rakstīšanu."
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "Tabulas {table} atbalss atšķiras no nosūtītā."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "Priekšiestatījums {preset} ir aktīvs: globālie iestatījumi tiek mainīti tikai režīmā MANUAL. Nekas netika nosūtīts."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "Pedālis iestatījumam {name} saglabāja {retained} {requested} vietā."
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1084,14 +1248,16 @@ msgstr "Šo dublējumu nevar izmantot: {error}"
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
 msgstr[0] "Vai atjaunot pedāļa {count} slotu šī dublējuma stāvoklī?"
 msgstr[1] "Vai atjaunot pedāļa {count} slotus šī dublējuma stāvoklī?"
 msgstr[2] "Vai atjaunot pedāļa {count} slotu šī dublējuma stāvoklī?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
 msgstr "Vai atjaunot pedāļa slotu {slot} šī dublējuma stāvoklī (“{name}”)?"
 
 #: src/optima_air/gui/dialogues.py
@@ -1099,8 +1265,13 @@ msgstr "Vai atjaunot pedāļa slotu {slot} šī dublējuma stāvoklī (“{name}
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}.\n\nTiek pārrakstīts tikai slots, kas atšķiras no dublējuma, un tā pašreizējais saturs tiek dublēts tieši pirms tam."
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}.\n"
+"\n"
+"Tiek pārrakstīts tikai slots, kas atšķiras no dublējuma, un tā pašreizējais "
+"saturs tiek dublēts tieši pirms tam."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1201,18 +1372,31 @@ msgstr "Eksportēt kā WAV"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "Atjaunošana pabeigta. Pārrakstītie un identiski nolasītie sloti: {rewritten}. Tikai iestatījumi: {settings}. Jau identiski dublējumam: {unchanged}."
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"Atjaunošana pabeigta. Pārrakstītie un identiski nolasītie sloti: "
+"{rewritten}. Tikai iestatījumi: {settings}. Jau identiski dublējumam: "
+"{unchanged}."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "Slots {slot}: pēc pārtrauktās rakstīšanas tajā joprojām ir tas, kas bija iepriekš. Nav ko darīt."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"Slots {slot}: pēc pārtrauktās rakstīšanas tajā joprojām ir tas, kas bija "
+"iepriekš. Nav ko darīt."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "Slots {slot}: pēc pārtrauktās rakstīšanas tajā nav ne vecā, ne jaunā satura. Kamēr tas nav sakārtots, tas ir vienīgais slots, kurā var rakstīt."
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"Slots {slot}: pēc pārtrauktās rakstīšanas tajā nav ne vecā, ne jaunā satura. "
+"Kamēr tas nav sakārtots, tas ir vienīgais slots, kurā var rakstīt."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1221,8 +1405,12 @@ msgstr "Slots {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "Slots {slot}: “{name}” uzrakstīts un nolasīts atpakaļ identisks. Iepriekšējais saturs dublēts mapē {backup}"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"Slots {slot}: “{name}” uzrakstīts un nolasīts atpakaļ identisks. "
+"Iepriekšējais saturs dublēts mapē {backup}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1231,8 +1419,12 @@ msgstr "Raksta slotu {slot}…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "Slota {slot} rakstīšana neizdevās: {reason} Pedālis tiek atstāts mierā {seconds} s, pēc tam tiks pārbaudīts slota stāvoklis."
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"Slota {slot} rakstīšana neizdevās: {reason} Pedālis tiek atstāts mierā "
+"{seconds} s, pēc tam tiks pārbaudīts slota stāvoklis."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1241,8 +1433,12 @@ msgstr "Dublēšana neizdevās: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "Atjaunošana apstājās: {reason} Jau apstrādātie sloti ir kārtībā; pedāļa stāvoklis tiks nolasīts vēlreiz."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"Atjaunošana apstājās: {reason} Jau apstrādātie sloti ir kārtībā; pedāļa "
+"stāvoklis tiks nolasīts vēlreiz."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1255,8 +1451,10 @@ msgid "Disconnected: {reason}"
 msgstr "Atvienots: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
-msgstr "Brīdinājums: pedāļa paziņotais identifikators neatbilst nolasītajiem datiem."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
+msgstr ""
+"Brīdinājums: pedāļa paziņotais identifikators neatbilst nolasītajiem datiem."
 
 #: src/optima_air/gui/travail.py
 msgid "Stop requested."
@@ -1293,17 +1491,26 @@ msgstr "Fails satur nebeidzamus paraugus: {file}"
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Sample rate of {rate} Hz: the file was resampled to {target} kHz."
-msgstr "Iztveršanas frekvence {rate} Hz: fails tika pārveidots uz {target} kHz."
+msgstr ""
+"Iztveršanas frekvence {rate} Hz: fails tika pārveidots uz {target} kHz."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "Faila ilgums ir {duration} ms: tiek saglabāti tikai pirmie {count} paraugi ({limit} ms)."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"Faila ilgums ir {duration} ms: tiek saglabāti tikai pirmie {count} paraugi "
+"({limit} ms)."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "Pedālis atskaņo tikai pirmos {count} paraugus ({limit} ms): pārējā šī IR daļa tiks saglabāta, bet netiks dzirdēta."
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"Pedālis atskaņo tikai pirmos {count} paraugus ({limit} ms): pārējā šī IR "
+"daļa tiks saglabāta, bet netiks dzirdēta."
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1317,8 +1524,14 @@ msgstr "Faila {file} normalizēšana pārsniedz peldošā punkta skaitļu diapaz
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "Pēc normalizēšanas IR maksimums ir {peak} (parastie IR paliek zem 10): failā ir ļoti dziļa ieplaka starp 400 Hz un 3 kHz, un izejas līmenis var būt ļoti augsts."
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"Pēc normalizēšanas IR maksimums ir {peak} (parastie IR paliek zem 10): failā "
+"ir ļoti dziļa ieplaka starp 400 Hz un 3 kHz, un izejas līmenis var būt ļoti "
+"augsts."
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1475,7 +1688,8 @@ msgstr "nederīgs sloto nosaukums"
 
 #: src/optima_air/messages_emission.py
 msgid "identifier with bit 31 set (factory IR): function not yet open"
-msgstr "identifikators ar iestatītu 31. bitu (rūpnīcas IR): funkcija vēl nav atvērta"
+msgstr ""
+"identifikators ar iestatītu 31. bitu (rūpnīcas IR): funkcija vēl nav atvērta"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header: slot out of range"
@@ -1483,7 +1697,9 @@ msgstr "augšupielādes galvene: slots ārpus diapazona"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header: MD5 outside lowercase hexadecimal digits"
-msgstr "augšupielādes galvene: MD5 nav no heksadecimāliem cipariem ar mazajiem burtiem"
+msgstr ""
+"augšupielādes galvene: MD5 nav no heksadecimāliem cipariem ar mazajiem "
+"burtiem"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header outside the observed form"
@@ -1521,8 +1737,12 @@ msgstr "datu bloks: papildbaiti, kas nav nulle, aiz IR {size} baitiem"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "identifikators {value} ārpus diapazona 0..{max}: 31. bits ir rezervēts rūpnīcas IR, funkcija vēl nav atvērta"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"identifikators {value} ārpus diapazona 0..{max}: 31. bits ir rezervēts "
+"rūpnīcas IR, funkcija vēl nav atvērta"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1684,8 +1904,11 @@ msgstr "negaidīta versijas atbilde: {error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "komanda {command}: slota informāciju nes tikai 0x5c (informācijas lasīšana) un 0x5b (nosaukuma atbalss)"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"komanda {command}: slota informāciju nes tikai 0x5c (informācijas lasīšana) "
+"un 0x5b (nosaukuma atbalss)"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1830,8 +2053,12 @@ msgstr "Izmēģinājumu reģistrs nav lasāms: {file} ({error})"
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "Izmēģinājumu reģistru ir bloķējis cits process ({file}): mēģiniet vēlreiz, kad otra komanda būs pabeigta."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"Izmēģinājumu reģistru ir bloķējis cits process ({file}): mēģiniet vēlreiz, "
+"kad otra komanda būs pabeigta."
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1856,11 +2083,13 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "Pedāli jau izmanto cita optima-air instance."
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "Slēdzene jau ir atbrīvota: to vairs nevar piešķirt portam."
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
 msgstr "Šī slēdzene jau pieder portam: to nevar piešķirt otram."
 
 #: src/optima_air/transport.py
@@ -1889,8 +2118,12 @@ msgstr "Ports {port} nepastāv."
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
-msgstr "Piekļuve portam {port} liegta. Pārbaudiet, vai esat grupā “audio” (komanda: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
+msgstr ""
+"Piekļuve portam {port} liegta. Pārbaudiet, vai esat grupā “audio” (komanda: "
+"id)."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1923,8 +2156,12 @@ msgstr "Rakstīšana portā {port} neizdevās: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "Porta {port} iztukšošana tika pārtraukta {count} reizes pēc kārtas: ziņojums nodots kodolam, bet tā aizsūtīšanu nevarēja sagaidīt."
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"Porta {port} iztukšošana tika pārtraukta {count} reizes pēc kārtas: ziņojums "
+"nodots kodolam, bet tā aizsūtīšanu nevarēja sagaidīt."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1942,8 +2179,12 @@ msgstr "Lasīšana no porta {port} neizdevās: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "Ports {port} nepaziņo savas ievades stāvokli ({error}): baitu zudumu nevar noteikt, apstājamies šeit."
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"Ports {port} nepaziņo savas ievades stāvokli ({error}): baitu zudumu nevar "
+"noteikt, apstājamies šeit."
 
 #: src/optima_air/transport.py
 #, python-brace-format

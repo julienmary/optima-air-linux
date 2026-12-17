@@ -6,8 +6,10 @@ conversion vers l'index interne (0 à 22) se fait ici et nulle part ailleurs (_n
 """
 
 import argparse
+import json
 import locale
 import os
+import re
 import sys
 import time
 from collections.abc import Callable, Iterator, Sequence
@@ -17,7 +19,7 @@ from pathlib import Path
 
 from optima_air import echelles, journal
 from optima_air import messages_emission as emission
-from optima_air.device import Connexion, Session
+from optima_air.device import PRESET_MANUAL, Connexion, Session
 from optima_air.erreurs import (
     ArchiveAbimee,
     EcritureInterrompue,
@@ -27,7 +29,7 @@ from optima_air.erreurs import (
     PedaleAbsente,
 )
 from optima_air.i18n import _, decimal, decimal_signe, ngettext
-from optima_air.messages import NB_SLOTS
+from optima_air.messages import NB_SLOTS, Tableau
 from optima_air.midi import ControlChange, Evenement, ProgramChange, SysEx
 from optima_air.store import FONCTIONS_A_L_ESSAI, FicheSlot, Magasin, racine_par_defaut
 from optima_air.transport import PortRawmidi, Verrou, trouver_port
@@ -45,6 +47,26 @@ PRESETS_PAR_DEFAUT = (
     "3 Shades",
 )
 ROUTINGS = ("Reamp", "Normal", "Dry Out")
+# Noms et valeurs de `set` et de `state --json`, dans l'ordre des valeurs émises.
+ROUTINGS_CLI = ("reamp", "normal", "dry-out")
+MARCHE_ARRET = ("off", "on")
+# Nom de `set` -> nom du réglage (messages_emission.REGLAGES, champ de l'état).
+REGLAGES_CLI = {
+    "gain": "gain",
+    "bass": "bass",
+    "middle": "middle",
+    "treble": "treble",
+    "ir-level": "ir_level",
+    "reverb": "reverb",
+    "usb-in": "usb_in",
+    "usb-out": "usb_out",
+    "routing": "routing",
+    "ir": "ir_active",
+    "preamp": "preamp_actif",
+}
+TABLEAUX_CLI = {"volume": Tableau.VOLUME, "low-cut": Tableau.LOW_CUT, "high-cut": Tableau.HIGH_CUT}
+REGLAGE_MAX = 100
+_ENTIER = re.compile(r"[0-9]{1,3}")
 CC_POTARDS = frozenset({7, 13, 14, 15, 23, 47, 79, 87})
 CC_NIVEAUX = frozenset({96, 97})
 
@@ -118,7 +140,7 @@ def ouvrir_session(magasin: Magasin, firmware_inconnu: bool) -> Iterator[Session
 
 
 def _nom_preset(preset: int) -> str:
-    if preset == 0x7F:
+    if preset == PRESET_MANUAL:
         return "MANUAL"
     if 0 <= preset < len(PRESETS_PAR_DEFAUT):
         return f"{preset + 1}. {PRESETS_PAR_DEFAUT[preset]}"
@@ -155,9 +177,132 @@ def _afficher_etat(connexion: Connexion) -> None:
     )
 
 
+def _etat_json(connexion: Connexion) -> dict[str, object]:
+    """L'état pour un script : mêmes noms et mêmes valeurs que `set` et `set-slot`, slots
+    numérotés de 1 à 23."""
+    etat = connexion.etat
+    routing: object = (
+        ROUTINGS_CLI[etat.routing] if 0 <= etat.routing < len(ROUTINGS_CLI) else etat.routing
+    )
+    return {
+        "firmware": echelles.version_texte(connexion.firmware),
+        "preset": "MANUAL" if etat.preset == PRESET_MANUAL else etat.preset + 1,
+        "active_slot": etat.slot_actif + 1,
+        "ir": etat.ir_active,
+        "preamp": etat.preamp_actif,
+        "gain": etat.gain,
+        "bass": etat.bass,
+        "middle": etat.middle,
+        "treble": etat.treble,
+        "ir_level": etat.ir_level,
+        "reverb": etat.reverb,
+        "routing": routing,
+        "usb_in": etat.usb_in,
+        "usb_out": etat.usb_out,
+        "slots": [
+            {
+                "slot": infos.slot + 1,
+                "name": infos.nom,
+                "id": f"{infos.identifiant:08x}",
+                "volume": connexion.volumes[infos.slot],
+                "low_cut": connexion.low_cuts[infos.slot],
+                "high_cut": connexion.high_cuts[infos.slot],
+                "volume_db": echelles.volume_db(connexion.volumes[infos.slot]),
+                "low_cut_hz": echelles.low_cut_hz(connexion.low_cuts[infos.slot]),
+                "high_cut_hz": echelles.high_cut_hz(connexion.high_cuts[infos.slot]),
+            }
+            for infos in connexion.slots
+        ],
+    }
+
+
 def _commande_etat(arguments: argparse.Namespace, magasin: Magasin) -> int:
     with ouvrir_session(magasin, arguments.firmware_inconnu) as session:
-        _afficher_etat(session.connecter())
+        connexion = session.connecter()
+    if arguments.json:
+        print(json.dumps(_etat_json(connexion), ensure_ascii=False, indent=2))
+    else:
+        _afficher_etat(connexion)
+    return 0
+
+
+def _valeur_0_100(nom: str, texte: str) -> int:
+    """Valeur d'un potard ou d'un réglage de slot : un entier écrit en chiffres de 0 à 100."""
+    if _ENTIER.fullmatch(texte) is None or not 0 <= int(texte) <= REGLAGE_MAX:
+        raise ErreurBornes(
+            _("{name}: “{value}” is not a whole number from 0 to 100").format(name=nom, value=texte)
+        )
+    return int(texte)
+
+
+def _valeur_reglage(nom: str, texte: str) -> int:
+    """Valeur émise pour un réglage de `set`, contrôlée avant d'ouvrir le port."""
+    if nom == "routing":
+        if texte not in ROUTINGS_CLI:
+            raise ErreurBornes(
+                _("routing: “{value}” is not one of {choices}").format(
+                    value=texte, choices=", ".join(ROUTINGS_CLI)
+                )
+            )
+        return ROUTINGS_CLI.index(texte)
+    if nom in ("ir", "preamp"):
+        if texte not in MARCHE_ARRET:
+            raise ErreurBornes(
+                _("{name}: “{value}” is neither on nor off").format(name=nom, value=texte)
+            )
+        return MARCHE_ARRET.index(texte)
+    return _valeur_0_100(nom, texte)
+
+
+def _texte_reglage(nom: str, valeur: int) -> str:
+    """Une valeur de `set` écrite comme on la donne à `set`."""
+    if nom == "routing":
+        return ROUTINGS_CLI[valeur]
+    if nom in ("ir", "preamp"):
+        return MARCHE_ARRET[valeur]
+    return str(valeur)
+
+
+def _commande_regler(arguments: argparse.Namespace, magasin: Magasin) -> int:
+    nom: str = arguments.reglage
+    valeur = _valeur_reglage(nom, arguments.valeur)
+    with ouvrir_session(magasin, arguments.firmware_inconnu) as session:
+        session.lire_version()
+        etat = session.regler_verifie(REGLAGES_CLI[nom], valeur)
+    print(f"{nom}: {_texte_reglage(nom, int(getattr(etat, REGLAGES_CLI[nom])))}")
+    return 0
+
+
+def _commande_regler_slot(arguments: argparse.Namespace, magasin: Magasin) -> int:
+    slot: int = arguments.slot
+    nom: str = arguments.reglage
+    valeur = _valeur_0_100(nom, arguments.valeur)
+    tableau = TABLEAUX_CLI[nom]
+    with ouvrir_session(magasin, arguments.firmware_inconnu) as session:
+        session.lire_version()
+        retenue = session.regler_slot(tableau, slot, valeur)[slot]
+    if tableau is Tableau.VOLUME:
+        physique = _("{value} dB").format(value=decimal_signe(echelles.volume_db(retenue), 1))
+    elif tableau is Tableau.LOW_CUT:
+        physique = _("{value} Hz").format(value=echelles.low_cut_hz(retenue))
+    else:
+        physique = _("{value} Hz").format(value=echelles.high_cut_hz(retenue))
+    print(
+        _("Slot {slot}: {setting} {value} ({physical})").format(
+            slot=slot + 1, setting=nom, value=retenue, physical=physique
+        )
+    )
+    return 0
+
+
+def _commande_activer(arguments: argparse.Namespace, magasin: Magasin) -> int:
+    slot: int = arguments.slot
+    with ouvrir_session(magasin, arguments.firmware_inconnu) as session:
+        session.lire_version()
+        session.exiger_manual()
+        infos = session.lire_infos_slot(slot)
+        session.activer_slot(slot)
+    print(_("Active slot: {slot} “{name}”").format(slot=slot + 1, name=infos.nom))
     return 0
 
 
@@ -606,6 +751,9 @@ _COMMANDES: dict[str, Callable[[argparse.Namespace, Magasin], int]] = {
     "backups": _commande_sauvegardes,
     "resume": _commande_reprise,
     "state": _commande_etat,
+    "set": _commande_regler,
+    "set-slot": _commande_regler_slot,
+    "activate": _commande_activer,
     "slots": _commande_slots,
     "read": _commande_lire,
     "listen": _commande_ecouter,
@@ -641,7 +789,43 @@ def _analyseur() -> argparse.ArgumentParser:
     )
     sous = analyseur.add_subparsers(dest="commande", required=True)
     sous.add_parser("window", parents=[commun], help=_("open the window"))
-    sous.add_parser("state", parents=[commun], help=_("firmware version, preset and settings"))
+    etat = sous.add_parser(
+        "state", parents=[commun], help=_("firmware version, preset and settings")
+    )
+    etat.add_argument(
+        "--json", action="store_true", help=_("print the state and the 23 slots as JSON")
+    )
+    regler = sous.add_parser(
+        "set", parents=[commun], help=_("change a setting of the pedal (MANUAL only)")
+    )
+    regler.add_argument(
+        "reglage",
+        metavar="setting",
+        choices=list(REGLAGES_CLI),
+        help=_("one of: {names}").format(names=", ".join(REGLAGES_CLI)),
+    )
+    regler.add_argument(
+        "valeur",
+        metavar="value",
+        help=_("0 to 100; routing: {routings}; ir, preamp: on or off").format(
+            routings=", ".join(ROUTINGS_CLI)
+        ),
+    )
+    regler_slot = sous.add_parser(
+        "set-slot", parents=[commun], help=_("change the volume, low cut or high cut of a slot")
+    )
+    regler_slot.add_argument("slot", type=_numero_slot, help=numero)
+    regler_slot.add_argument(
+        "reglage",
+        metavar="setting",
+        choices=list(TABLEAUX_CLI),
+        help=_("one of: {names}").format(names=", ".join(TABLEAUX_CLI)),
+    )
+    regler_slot.add_argument("valeur", metavar="value", help=_("0 to 100"))
+    activer = sous.add_parser(
+        "activate", parents=[commun], help=_("make a slot the active one (MANUAL only)")
+    )
+    activer.add_argument("slot", type=_numero_slot, help=numero)
     sous.add_parser("slots", parents=[commun], help=_("the 23 IR slots"))
     lire = sous.add_parser("read", parents=[commun], help=_("back up the IR of a slot"))
     lire.add_argument("slot", type=_numero_slot, help=numero)

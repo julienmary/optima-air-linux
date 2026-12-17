@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -28,7 +28,8 @@ msgstr "{field}: bhíothas ag súil le slánuimhir, fuarthas {type}"
 #: src/optima_air/archives.py
 #, python-brace-format
 msgid "{field}: integer or nothing expected, got {type}"
-msgstr "{field}: bhíothas ag súil le slánuimhir nó rud ar bith, fuarthas {type}"
+msgstr ""
+"{field}: bhíothas ag súil le slánuimhir nó rud ar bith, fuarthas {type}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -78,8 +79,12 @@ msgstr "ainm cúltaca ar mhíchruth “{name}”"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
-msgstr "tá an chúis “{reason}” difriúil ó chúis an chúltaca {name}, is é sin “{expected}”"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
+msgstr ""
+"tá an chúis “{reason}” difriúil ó chúis an chúltaca {name}, is é sin "
+"“{expected}”"
 
 #: src/optima_air/archives.py
 msgid "unreadable date {date!r}"
@@ -104,8 +109,11 @@ msgstr "{field}: bhíothas ag súil le dáta, fuarthas {type}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
-msgstr "caithfidh crios ama a bheith ag {field} (mar shampla datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
+msgstr ""
+"caithfidh crios ama a bheith ag {field} (mar shampla "
+"datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -139,8 +147,12 @@ msgstr "is {expected} beart é IR, fuarthas {got}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "Tá sliotán {slot} cúltacaithe cheana sa chúltaca {backup}: ní scríobhtar cúltaca ach uair amháin, déan cúltaca nua."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"Tá sliotán {slot} cúltacaithe cheana sa chúltaca {backup}: ní scríobhtar "
+"cúltaca ach uair amháin, déan cúltaca nua."
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -251,8 +263,12 @@ msgstr "Ní uimhir sliotáin é “{text}”"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "Cuireadh isteach ar scríobh i sliotán {slot}: fágfar an troitheán ina aonar ar feadh {seconds} s eile. Ansin rith: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"Cuireadh isteach ar scríobh i sliotán {slot}: fágfar an troitheán ina aonar "
+"ar feadh {seconds} s eile. Ansin rith: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +319,41 @@ msgid "Preamp: off"
 msgstr "Réamhmhéadaitheoir: as"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: ní slánuimhir ó 0 go 100 é “{value}”"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: ní ceann de {choices} é “{value}”"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: ní on ná off é “{value}”"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "Sliotán {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "Sliotán gníomhach: {slot} “{name}”"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "Ainm"
 
@@ -322,20 +373,16 @@ msgstr "Gearradh íseal"
 msgid "High cut"
 msgstr "Gearradh ard"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "Rabhadh: ní hionann an t-aitheantóir a d’fhógair an troitheán ({announced}) agus na sonraí a léadh ({computed}), fiú tar éis é a léamh arís. Déantar an cúltaca ar aon nós."
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"Rabhadh: ní hionann an t-aitheantóir a d’fhógair an troitheán ({announced}) "
+"agus na sonraí a léadh ({computed}), fiú tar éis é a léamh arís. Déantar an "
+"cúltaca ar aon nós."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -415,7 +462,8 @@ msgstr "Cealaithe: níor seoladh aon rud."
 
 #: src/optima_air/cli.py
 msgid "Announcement already sent by the connection sequence: not sent twice."
-msgstr "Seoladh an fógra cheana ag seicheamh na ceangail: ní sheoltar faoi dhó é."
+msgstr ""
+"Seoladh an fógra cheana ag seicheamh na ceangail: ní sheoltar faoi dhó é."
 
 #: src/optima_air/cli.py
 msgid "Announcement sent: answer received"
@@ -487,8 +535,12 @@ msgstr "Á léamh: {done} as {total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "Rabhadh: ní hionann an t-aitheantóir a fógraíodh do shliotán {slot} agus na sonraí a léadh, fiú tar éis é a léamh arís. Cúltacaithe ar aon nós."
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"Rabhadh: ní hionann an t-aitheantóir a fógraíodh do shliotán {slot} agus na "
+"sonraí a léadh, fiú tar éis é a léamh arís. Cúltacaithe ar aon nós."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -522,11 +574,24 @@ msgstr "Ní bhaineann --name ach le sliotán amháin a athchóiriú."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "An gcuirfear an troitheán ar ais sa riocht a bhí ag an gcúltaca {backup} ({count} sliotán)? Ní athscríobhfar ach na sliotáin atá difriúil, tar éis a n-ábhar a chúltacú."
-msgstr[1] "An gcuirfear an troitheán ar ais sa riocht a bhí ag an gcúltaca {backup} ({count} shliotán)? Ní athscríobhfar ach na sliotáin atá difriúil, tar éis a n-ábhar a chúltacú."
-msgstr[2] "An gcuirfear an troitheán ar ais sa riocht a bhí ag an gcúltaca {backup} ({count} sliotán)? Ní athscríobhfar ach na sliotáin atá difriúil, tar éis a n-ábhar a chúltacú."
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"An gcuirfear an troitheán ar ais sa riocht a bhí ag an gcúltaca {backup} "
+"({count} sliotán)? Ní athscríobhfar ach na sliotáin atá difriúil, tar éis a "
+"n-ábhar a chúltacú."
+msgstr[1] ""
+"An gcuirfear an troitheán ar ais sa riocht a bhí ag an gcúltaca {backup} "
+"({count} shliotán)? Ní athscríobhfar ach na sliotáin atá difriúil, tar éis a "
+"n-ábhar a chúltacú."
+msgstr[2] ""
+"An gcuirfear an troitheán ar ais sa riocht a bhí ag an gcúltaca {backup} "
+"({count} sliotán)? Ní athscríobhfar ach na sliotáin atá difriúil, tar éis a "
+"n-ábhar a chúltacú."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -551,12 +616,15 @@ msgstr "Sliotáin atá comhionann leis an gcúltaca cheana: {slots}"
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Rewrite slot {slot} “{current}” from the backup {backup} (“{name}”)?"
-msgstr "An athscríobhfar sliotán {slot} “{current}” ón gcúltaca {backup} (“{name}”)?"
+msgstr ""
+"An athscríobhfar sliotán {slot} “{current}” ón gcúltaca {backup} (“{name}”)?"
 
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot} restored from {backup}, then read back identical."
-msgstr "Sliotán {slot} athchóirithe ón gcúltaca {backup}, ansin comhionann nuair a léadh arís é."
+msgstr ""
+"Sliotán {slot} athchóirithe ón gcúltaca {backup}, ansin comhionann nuair a "
+"léadh arís é."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -570,17 +638,25 @@ msgstr "Níl aon scríobh idir lámha."
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
 msgid "Slot {slot}: the interrupted write had completed. Nothing to do."
-msgstr "Sliotán {slot}: bhí an scríobh a cuireadh isteach air críochnaithe. Níl aon rud le déanamh."
+msgstr ""
+"Sliotán {slot}: bhí an scríobh a cuireadh isteach air críochnaithe. Níl aon "
+"rud le déanamh."
 
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot}: it still holds what it held before. Nothing to do."
-msgstr "Sliotán {slot}: tá an t-ábhar a bhí ann roimhe fós ann. Níl aon rud le déanamh."
+msgstr ""
+"Sliotán {slot}: tá an t-ábhar a bhí ann roimhe fós ann. Níl aon rud le "
+"déanamh."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "Sliotán {slot}: níl a ábhar ar aon dul leis an sean-ábhar ná leis an ábhar nua. Chun é a chur ar ais mar a bhí: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"Sliotán {slot}: níl a ábhar ar aon dul leis an sean-ábhar ná leis an ábhar "
+"nua. Chun é a chur ar ais mar a bhí: optima-air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -614,6 +690,36 @@ msgstr "an fhuinneog a oscailt"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "leagan firmware, réamhshocrú agus socruithe"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "an staid agus na 23 sliotán a phriontáil mar JSON"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "socrú den troitheán a athrú (MANUAL amháin)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "ceann de: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0 go 100; routing: {routings}; ir, preamp: on nó off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "toirt, gearradh íseal nó gearradh ard sliotáin a athrú"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0 go 100"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "sliotán a dhéanamh gníomhach (MANUAL amháin)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -694,8 +800,12 @@ msgstr "clár na bhfeidhmeanna trialacha"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "Fágadh scríobh i sliotán {slot} gan chríochnú. Fágfar an troitheán ina aonar ar feadh tamaill; ansin rith: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"Fágadh scríobh i sliotán {slot} gan chríochnú. Fágfar an troitheán ina aonar "
+"ar feadh tamaill; ansin rith: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -713,8 +823,12 @@ msgstr "beart {byte} lasmuigh de 7 ngiotán"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "fágann {count} bheart 7-ghiotán {bits} giotán ceirtlithe, ní tháirgeann enc7 níos mó ná 6 riamh"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"fágann {count} bheart 7-ghiotán {bits} giotán ceirtlithe, ní tháirgeann enc7 "
+"níos mó ná 6 riamh"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -727,8 +841,13 @@ msgstr "is {expected} beart é bloc, fuarthas {got}"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "tá suim an bhloic {sum} ({hex}) thar na 14 ghiotán a tarchuireadh (uas {max}): ní fheicthear riamh ar an troitheán é, diúltaítear dó go dtí go bhfíorófar é"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"tá suim an bhloic {sum} ({hex}) thar na 14 ghiotán a tarchuireadh (uas "
+"{max}): ní fheicthear riamh ar an troitheán é, diúltaítear dó go dtí go "
+"bhfíorófar é"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -769,13 +888,20 @@ msgstr "beart {byte} lasmuigh de 7 ngiotán i suim 28-giotán"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
-msgstr "Cuireadh isteach ar scríobh: fágfar an troitheán ina aonar ar feadh {seconds} s eile."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
+msgstr ""
+"Cuireadh isteach ar scríobh: fágfar an troitheán ina aonar ar feadh "
+"{seconds} s eile."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "“{message}”: ní féidir teachtaireacht scríofa a sheoladh ach le scríobh iomlán sliotáin (cúltaca, dialann, athléamh)."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"“{message}”: ní féidir teachtaireacht scríofa a sheoladh ach le scríobh "
+"iomlán sliotáin (cúltaca, dialann, athléamh)."
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
@@ -783,13 +909,21 @@ msgstr "Níor léadh leagan an firmware go fóill: ní cheadaítear ach léamha.
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "Firmware anaithnid {found} (fíoraíodh an prótacal ar {verified}): ní cheadaítear ach léamha."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"Firmware anaithnid {found} (fíoraíodh an prótacal ar {verified}): ní "
+"cheadaítear ach léamha."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
-msgstr "Feidhm thrialach is ea “{message}” (“{function}”), nár bailíochtaíodh ar an troitheán go fóill."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
+msgstr ""
+"Feidhm thrialach is ea “{message}” (“{function}”), nár bailíochtaíodh ar an "
+"troitheán go fóill."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -817,17 +951,29 @@ msgstr "Tugann dhá léamh de shliotán {slot} sonraí éagsúla."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
-msgstr "Cuireadh isteach ar scríobh i sliotán {slot}: fan {seconds} s eile sula seolann tú aon rud."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
+msgstr ""
+"Cuireadh isteach ar scríobh i sliotán {slot}: fan {seconds} s eile sula "
+"seolann tú aon rud."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "Cuireadh isteach ar scríobh i sliotán {slot}: go dtí go gcuirfear an sliotán sin ina cheart, is é an t-aon cheann amháin is féidir a scríobh."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"Cuireadh isteach ar scríobh i sliotán {slot}: go dtí go gcuirfear an sliotán "
+"sin ina cheart, is é an t-aon cheann amháin is féidir a scríobh."
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
-msgstr "Scríobh diúltaithe: níor léadh an firmware, nó ní hé an ceann ar fíoraíodh an prótacal air."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
+msgstr ""
+"Scríobh diúltaithe: níor léadh an firmware, nó ní hé an ceann ar fíoraíodh "
+"an prótacal air."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -858,10 +1004,17 @@ msgstr "Admhálacha an chinn agus an bhonn ar iarraidh nó gan choinne."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
-msgstr[0] "Tar éis an scríofa, tháinig macalla an ainm {count} uair, in ionad uair amháin."
-msgstr[1] "Tar éis an scríofa, tháinig macalla an ainm {count} uair, in ionad uair amháin."
-msgstr[2] "Tar éis an scríofa, tháinig macalla an ainm {count} uair, in ionad uair amháin."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
+msgstr[0] ""
+"Tar éis an scríofa, tháinig macalla an ainm {count} uair, in ionad uair "
+"amháin."
+msgstr[1] ""
+"Tar éis an scríofa, tháinig macalla an ainm {count} uair, in ionad uair "
+"amháin."
+msgstr[2] ""
+"Tar éis an scríofa, tháinig macalla an ainm {count} uair, in ionad uair "
+"amháin."
 
 #: src/optima_air/device.py
 msgid "After the write, the name echo does not match what was sent."
@@ -870,14 +1023,22 @@ msgstr "Tar éis an scríofa, ní hionann macalla an ainm agus an méid a seolad
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
-msgstr[0] "Tar éis an scríofa, tháinig eolas an tsliotáin {count} uair, in ionad uair amháin."
-msgstr[1] "Tar éis an scríofa, tháinig eolas an tsliotáin {count} uair, in ionad uair amháin."
-msgstr[2] "Tar éis an scríofa, tháinig eolas an tsliotáin {count} uair, in ionad uair amháin."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
+msgstr[0] ""
+"Tar éis an scríofa, tháinig eolas an tsliotáin {count} uair, in ionad uair "
+"amháin."
+msgstr[1] ""
+"Tar éis an scríofa, tháinig eolas an tsliotáin {count} uair, in ionad uair "
+"amháin."
+msgstr[2] ""
+"Tar éis an scríofa, tháinig eolas an tsliotáin {count} uair, in ionad uair "
+"amháin."
 
 #: src/optima_air/device.py
 msgid "After the write, the slot info does not match what was sent."
-msgstr "Tar éis an scríofa, ní hionann eolas an tsliotáin agus an méid a seoladh."
+msgstr ""
+"Tar éis an scríofa, ní hionann eolas an tsliotáin agus an méid a seoladh."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -890,8 +1051,12 @@ msgstr "Á chur i gcomparáid"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "Tá sliotán {slot} den chúltaca {backup} difriúil ón troitheán ach ní féidir é a athscríobh mar atá ({error}). Níor scríobhadh aon rud."
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"Tá sliotán {slot} den chúltaca {backup} difriúil ón troitheán ach ní féidir "
+"é a athscríobh mar atá ({error}). Níor scríobhadh aon rud."
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -899,8 +1064,11 @@ msgstr "Á athchóiriú"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
-msgstr "Fógraíonn an troitheán sliotán {announced} tar éis sliotán {requested} a iarraidh."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
+msgstr ""
+"Fógraíonn an troitheán sliotán {announced} tar éis sliotán {requested} a "
+"iarraidh."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -911,6 +1079,18 @@ msgstr "Níor tháinig macalla ón troitheán ar scríobh tábla {table}."
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "Tá macalla tábla {table} difriúil ón méid a seoladh."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "Tá réamhshocrú {preset} gníomhach: ní athraítear socruithe domhanda ach i MANUAL. Níor seoladh aon rud."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "Choinnigh an troitheán {retained} do {name} in ionad {requested}."
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1084,23 +1264,38 @@ msgstr "Ní féidir an cúltaca seo a úsáid: {error}"
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
-msgstr[0] "An gcuirfear {count} sliotán den troitheán ar ais sa riocht a bhí ag an gcúltaca seo?"
-msgstr[1] "An gcuirfear {count} shliotán den troitheán ar ais sa riocht a bhí ag an gcúltaca seo?"
-msgstr[2] "An gcuirfear {count} sliotán den troitheán ar ais sa riocht a bhí ag an gcúltaca seo?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
+msgstr[0] ""
+"An gcuirfear {count} sliotán den troitheán ar ais sa riocht a bhí ag an "
+"gcúltaca seo?"
+msgstr[1] ""
+"An gcuirfear {count} shliotán den troitheán ar ais sa riocht a bhí ag an "
+"gcúltaca seo?"
+msgstr[2] ""
+"An gcuirfear {count} sliotán den troitheán ar ais sa riocht a bhí ag an "
+"gcúltaca seo?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
-msgstr "An gcuirfear sliotán {slot} den troitheán ar ais sa riocht a bhí ag an gcúltaca seo (“{name}”)?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgstr ""
+"An gcuirfear sliotán {slot} den troitheán ar ais sa riocht a bhí ag an "
+"gcúltaca seo (“{name}”)?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}.\n\nNí athscríobhtar ach sliotán atá difriúil ón gcúltaca, agus cúltacaítear a ábhar reatha díreach roimhe sin."
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}.\n"
+"\n"
+"Ní athscríobhtar ach sliotán atá difriúil ón gcúltaca, agus cúltacaítear a "
+"ábhar reatha díreach roimhe sin."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1201,18 +1396,32 @@ msgstr "Easpórtáil mar WAV"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "Athchóiriú críochnaithe. Sliotáin athscríofa agus comhionann nuair a léadh arís iad: {rewritten}. Socruithe amháin: {settings}. Comhionann leis an gcúltaca cheana: {unchanged}."
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"Athchóiriú críochnaithe. Sliotáin athscríofa agus comhionann nuair a léadh "
+"arís iad: {rewritten}. Socruithe amháin: {settings}. Comhionann leis an "
+"gcúltaca cheana: {unchanged}."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "Sliotán {slot}: tar éis an scríofa a cuireadh isteach air, tá an t-ábhar a bhí ann roimhe fós ann. Níl aon rud le déanamh."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"Sliotán {slot}: tar éis an scríofa a cuireadh isteach air, tá an t-ábhar a "
+"bhí ann roimhe fós ann. Níl aon rud le déanamh."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "Sliotán {slot}: tar éis an scríofa a cuireadh isteach air, níl a ábhar ar aon dul leis an sean-ábhar ná leis an ábhar nua. Go dtí go gcuirfear ina cheart é, is é an t-aon sliotán amháin is féidir a scríobh."
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"Sliotán {slot}: tar éis an scríofa a cuireadh isteach air, níl a ábhar ar "
+"aon dul leis an sean-ábhar ná leis an ábhar nua. Go dtí go gcuirfear ina "
+"cheart é, is é an t-aon sliotán amháin is féidir a scríobh."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1221,8 +1430,12 @@ msgstr "Sliotán {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "Sliotán {slot}: “{name}” scríofa agus comhionann nuair a léadh arís é. Cúltacaíodh an t-ábhar roimhe seo sa chúltaca {backup}"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"Sliotán {slot}: “{name}” scríofa agus comhionann nuair a léadh arís é. "
+"Cúltacaíodh an t-ábhar roimhe seo sa chúltaca {backup}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1231,8 +1444,12 @@ msgstr "Sliotán {slot} á scríobh…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "Theip ar scríobh sliotáin {slot}: {reason} Fágfar an troitheán ina aonar ar feadh {seconds} s, ansin seiceálfar staid an tsliotáin."
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"Theip ar scríobh sliotáin {slot}: {reason} Fágfar an troitheán ina aonar ar "
+"feadh {seconds} s, ansin seiceálfar staid an tsliotáin."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1241,8 +1458,12 @@ msgstr "Theip ar an gcúltacú: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "Stop an t-athchóiriú: {reason} Tá na sliotáin a láimhsíodh cheana in ord; léifear staid an troitheáin arís."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"Stop an t-athchóiriú: {reason} Tá na sliotáin a láimhsíodh cheana in ord; "
+"léifear staid an troitheáin arís."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1255,8 +1476,11 @@ msgid "Disconnected: {reason}"
 msgstr "Dícheangailte: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
-msgstr "Rabhadh: ní hionann an t-aitheantóir a d’fhógair an troitheán agus na sonraí a léadh."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
+msgstr ""
+"Rabhadh: ní hionann an t-aitheantóir a d’fhógair an troitheán agus na sonraí "
+"a léadh."
 
 #: src/optima_air/gui/travail.py
 msgid "Stop requested."
@@ -1297,13 +1521,21 @@ msgstr "Ráta samplála {rate} Hz: athsamplaíodh an comhad go {target} kHz."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "Maireann an comhad {duration} ms: ní choinnítear ach na chéad {count} sampla ({limit} ms)."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"Maireann an comhad {duration} ms: ní choinnítear ach na chéad {count} sampla "
+"({limit} ms)."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "Ní sheinneann an troitheán ach na chéad {count} sampla ({limit} ms): stórálfar an chuid eile den IR seo ach ní chloisfear é."
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"Ní sheinneann an troitheán ach na chéad {count} sampla ({limit} ms): "
+"stórálfar an chuid eile den IR seo ach ní chloisfear é."
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1317,8 +1549,14 @@ msgstr "Sáraíonn normalú {file} raon na n-uimhreacha snámhphointe."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "Tar éis an normalaithe, bíonn buaic {peak} ag an IR (fanann IRanna comónta faoi bhun 10): tá cuasán an-domhain sa chomhad idir 400 Hz agus 3 kHz, agus d’fhéadfadh an leibhéal aschuir a bheith an-ard."
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"Tar éis an normalaithe, bíonn buaic {peak} ag an IR (fanann IRanna comónta "
+"faoi bhun 10): tá cuasán an-domhain sa chomhad idir 400 Hz agus 3 kHz, agus "
+"d’fhéadfadh an leibhéal aschuir a bheith an-ard."
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1475,7 +1713,9 @@ msgstr "ainm sliotáin ar mhíchruth"
 
 #: src/optima_air/messages_emission.py
 msgid "identifier with bit 31 set (factory IR): function not yet open"
-msgstr "aitheantóir le giotán 31 socraithe (IR monarchan): feidhm nach bhfuil oscailte go fóill"
+msgstr ""
+"aitheantóir le giotán 31 socraithe (IR monarchan): feidhm nach bhfuil "
+"oscailte go fóill"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header: slot out of range"
@@ -1483,7 +1723,8 @@ msgstr "ceanntásc uaslódála: sliotán lasmuigh den raon"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header: MD5 outside lowercase hexadecimal digits"
-msgstr "ceanntásc uaslódála: MD5 lasmuigh de dhigití heicsidheachúlacha i gcás íseal"
+msgstr ""
+"ceanntásc uaslódála: MD5 lasmuigh de dhigití heicsidheachúlacha i gcás íseal"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header outside the observed form"
@@ -1517,12 +1758,17 @@ msgstr "bloc sonraí: ualach lasmuigh den fhoirm a tháirgeann enc_msb"
 #: src/optima_air/messages_emission.py
 #, python-brace-format
 msgid "data block: non-zero padding beyond the {size} bytes of the IR"
-msgstr "bloc sonraí: ceirtliú neamh-nialasach taobh thiar de {size} beart an IR"
+msgstr ""
+"bloc sonraí: ceirtliú neamh-nialasach taobh thiar de {size} beart an IR"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "aitheantóir {value} lasmuigh de 0..{max}: tá giotán 31 curtha in áirithe d’IRanna monarchan, feidhm nach bhfuil oscailte go fóill"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"aitheantóir {value} lasmuigh de 0..{max}: tá giotán 31 curtha in áirithe "
+"d’IRanna monarchan, feidhm nach bhfuil oscailte go fóill"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1684,8 +1930,11 @@ msgstr "freagra leagain gan choinne: {error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "ordú {command}: ní iompraíonn ach 0x5c (léamh eolais) agus 0x5b (macalla ainm) eolas sliotáin"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"ordú {command}: ní iompraíonn ach 0x5c (léamh eolais) agus 0x5b (macalla "
+"ainm) eolas sliotáin"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1776,7 +2025,8 @@ msgstr "bloc deiridh: cuntar {found} in ionad {expected}"
 
 #: src/optima_air/messages_reception.py
 msgid "end block: stray byte outside the flag, the sum and the counter"
-msgstr "bloc deiridh: beart ar strae lasmuigh den bhrat, den suim agus den chuntar"
+msgstr ""
+"bloc deiridh: beart ar strae lasmuigh den bhrat, den suim agus den chuntar"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1821,7 +2071,8 @@ msgstr "Feidhm anaithnid “{name}”. Feidhmeanna aitheanta: {known}."
 
 #: src/optima_air/registre.py
 msgid "sorted list of known functions, without duplicates, expected"
-msgstr "bhíothas ag súil le liosta sórtáilte d’fheidhmeanna aitheanta, gan dúbailtí"
+msgstr ""
+"bhíothas ag súil le liosta sórtáilte d’fheidhmeanna aitheanta, gan dúbailtí"
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1830,8 +2081,12 @@ msgstr "Clár trialacha do-léite: {file} ({error})"
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "Tá clár na dtrialacha faoi ghlas ag próiseas eile ({file}): bain triail eile as nuair a bheidh an t-ordú eile críochnaithe."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"Tá clár na dtrialacha faoi ghlas ag próiseas eile ({file}): bain triail eile "
+"as nuair a bheidh an t-ordú eile críochnaithe."
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1840,7 +2095,8 @@ msgstr "Ní féidir {file} a ghlasáil: {error}"
 
 #: src/optima_air/transport.py
 msgid "Pedal not found: no “NAI5” sound card. Check the USB cable."
-msgstr "Troitheán gan aimsiú: níl cárta fuaime “NAI5” ann. Seiceáil an cábla USB."
+msgstr ""
+"Troitheán gan aimsiú: níl cárta fuaime “NAI5” ann. Seiceáil an cábla USB."
 
 #: src/optima_air/transport.py
 msgid "XDG_RUNTIME_DIR is not set: cannot take the lock."
@@ -1856,12 +2112,17 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "Tá an troitheán in úsáid cheana ag cás eile de optima-air."
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
-msgstr "Scaoileadh an glas cheana: ní féidir é a thabhairt do chalafort a thuilleadh."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
+msgstr ""
+"Scaoileadh an glas cheana: ní féidir é a thabhairt do chalafort a thuilleadh."
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
-msgstr "Baineann an glas seo le calafort cheana: ní féidir é a thabhairt do dhara calafort."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
+msgstr ""
+"Baineann an glas seo le calafort cheana: ní féidir é a thabhairt do dhara "
+"calafort."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1870,7 +2131,8 @@ msgstr "Ní féidir an glas a scaoileadh: {error}"
 
 #: src/optima_air/transport.py
 msgid "The pedal no longer answers: unplugged or stuck."
-msgstr "Ní fhreagraíonn an troitheán a thuilleadh: dícheangailte nó greamaithe."
+msgstr ""
+"Ní fhreagraíonn an troitheán a thuilleadh: dícheangailte nó greamaithe."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1889,8 +2151,12 @@ msgstr "Níl an calafort {port} ann."
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
-msgstr "Rochtain diúltaithe do {port}. Seiceáil go bhfuil tú sa ghrúpa “audio” (ordú: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
+msgstr ""
+"Rochtain diúltaithe do {port}. Seiceáil go bhfuil tú sa ghrúpa “audio” "
+"(ordú: id)."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1923,8 +2189,13 @@ msgstr "Theip ar scríobh chuig calafort {port}: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "Cuireadh isteach ar fholmhú an chalafoirt {port} {count} uair as a chéile: tá an teachtaireacht tugtha don eithne, ach níorbh fhéidir fanacht lena himeacht."
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"Cuireadh isteach ar fholmhú an chalafoirt {port} {count} uair as a chéile: "
+"tá an teachtaireacht tugtha don eithne, ach níorbh fhéidir fanacht lena "
+"himeacht."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1942,8 +2213,12 @@ msgstr "Theip ar léamh ó chalafort {port}: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "Ní thuairiscíonn an calafort {port} staid a ionchuir ({error}): ní féidir cailliúint bearta a bhrath, stopann sé anseo."
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"Ní thuairiscíonn an calafort {port} staid a ionchuir ({error}): ní féidir "
+"cailliúint bearta a bhrath, stopann sé anseo."
 
 #: src/optima_air/transport.py
 #, python-brace-format

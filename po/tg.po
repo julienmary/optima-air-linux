@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,8 +78,12 @@ msgstr "номи нусхаи эҳтиётии нодуруст «{name}»"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
-msgstr "сабаби «{reason}» аз сабаби нусхаи эҳтиётии {name} фарқ мекунад, сабаби «{expected}»"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
+msgstr ""
+"сабаби «{reason}» аз сабаби нусхаи эҳтиётии {name} фарқ мекунад, сабаби "
+"«{expected}»"
 
 #: src/optima_air/archives.py
 msgid "unreadable date {date!r}"
@@ -104,8 +108,11 @@ msgstr "{field}: сана интизор буд, {type} гирифта шуд"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
-msgstr "{field} бояд минтақаи вақтро дошта бошад (масалан, datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
+msgstr ""
+"{field} бояд минтақаи вақтро дошта бошад (масалан, "
+"datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -139,8 +146,12 @@ msgstr "IR аз {expected} байт иборат аст, {got} гирифта ш
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "слоти {slot} аллакай дар {backup} нусхабардорӣ шудааст: нусхаи эҳтиётӣ танҳо як бор сабт мешавад, нусхаи эҳтиётии нав эҷод кунед."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"слоти {slot} аллакай дар {backup} нусхабардорӣ шудааст: нусхаи эҳтиётӣ танҳо "
+"як бор сабт мешавад, нусхаи эҳтиётии нав эҷод кунед."
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -251,8 +262,12 @@ msgstr "«{text}» рақами слот нест"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "Сабт ба слоти {slot} қатъ шуд: педал боз {seconds} с ба ҳоли худ гузошта мешавад. Сипас иҷро кунед: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"Сабт ба слоти {slot} қатъ шуд: педал боз {seconds} с ба ҳоли худ гузошта "
+"мешавад. Сипас иҷро кунед: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +318,41 @@ msgid "Preamp: off"
 msgstr "Preamp: ғайрифаъол"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: «{value}» адади бутун аз 0 то 100 нест"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: «{value}» яке аз {choices} нест"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: «{value}» на on аст, на off"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "Слоти {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "Слоти фаъол: {slot} «{name}»"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "Ном"
 
@@ -322,20 +372,16 @@ msgstr "Low cut"
 msgid "High cut"
 msgstr "High cut"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "Диққат: шиносае, ки педал эълон кард ({announced}), бо маълумоти хондашуда ({computed}) мувофиқат намекунад, ҳатто баъд аз хондани дубора. Нусхаи эҳтиётӣ ба ҳар ҳол эҷод мешавад."
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"Диққат: шиносае, ки педал эълон кард ({announced}), бо маълумоти хондашуда "
+"({computed}) мувофиқат намекунад, ҳатто баъд аз хондани дубора. Нусхаи "
+"эҳтиётӣ ба ҳар ҳол эҷод мешавад."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -413,7 +459,9 @@ msgstr "Бекор карда шуд: чизе фиристода нашуд."
 
 #: src/optima_air/cli.py
 msgid "Announcement already sent by the connection sequence: not sent twice."
-msgstr "Эълон аллакай аз тарафи пайдарпайии пайвастшавӣ фиристода шудааст: ду бор фиристода намешавад."
+msgstr ""
+"Эълон аллакай аз тарафи пайдарпайии пайвастшавӣ фиристода шудааст: ду бор "
+"фиристода намешавад."
 
 #: src/optima_air/cli.py
 msgid "Announcement sent: answer received"
@@ -485,8 +533,13 @@ msgstr "Хондан: {done} аз {total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "Диққат: шиносае, ки барои слоти {slot} эълон шуд, бо маълумоти хондашуда мувофиқат намекунад, ҳатто баъд аз хондани дубора. Он ба ҳар ҳол нусхабардорӣ мешавад."
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"Диққат: шиносае, ки барои слоти {slot} эълон шуд, бо маълумоти хондашуда "
+"мувофиқат намекунад, ҳатто баъд аз хондани дубора. Он ба ҳар ҳол "
+"нусхабардорӣ мешавад."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -519,10 +572,20 @@ msgstr "--name танҳо ба барқарорсозии як слот дахл
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "Педал ба ҳолати нусхаи эҳтиётии {backup} ({count} слот) баргардонида шавад? Танҳо слотҳое, ки фарқ мекунанд, пас аз нусхабардории мундариҷаашон аз нав сабт карда мешаванд."
-msgstr[1] "Педал ба ҳолати нусхаи эҳтиётии {backup} ({count} слот) баргардонида шавад? Танҳо слотҳое, ки фарқ мекунанд, пас аз нусхабардории мундариҷаашон аз нав сабт карда мешаванд."
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"Педал ба ҳолати нусхаи эҳтиётии {backup} ({count} слот) баргардонида шавад? "
+"Танҳо слотҳое, ки фарқ мекунанд, пас аз нусхабардории мундариҷаашон аз нав "
+"сабт карда мешаванд."
+msgstr[1] ""
+"Педал ба ҳолати нусхаи эҳтиётии {backup} ({count} слот) баргардонида шавад? "
+"Танҳо слотҳое, ки фарқ мекунанд, пас аз нусхабардории мундариҷаашон аз нав "
+"сабт карда мешаванд."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -547,7 +610,9 @@ msgstr "Слотҳое, ки аллакай бо нусхаи эҳтиётӣ я�
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Rewrite slot {slot} “{current}” from the backup {backup} (“{name}”)?"
-msgstr "Слоти {slot} «{current}» аз нусхаи эҳтиётии {backup} («{name}») аз нав сабт карда шавад?"
+msgstr ""
+"Слоти {slot} «{current}» аз нусхаи эҳтиётии {backup} («{name}») аз нав сабт "
+"карда шавад?"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -571,16 +636,23 @@ msgstr "Слоти {slot}: сабти қатъшуда анҷом ёфта бу�
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot}: it still holds what it held before. Nothing to do."
-msgstr "Слоти {slot}: он ҳоло ҳам мундариҷаи пештараашро дорад. Коре лозим нест."
+msgstr ""
+"Слоти {slot}: он ҳоло ҳам мундариҷаи пештараашро дорад. Коре лозим нест."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "Слоти {slot}: мундариҷааш на кӯҳна аст, на нав. Барои баргардонидани он ба ҳолати пештара: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"Слоти {slot}: мундариҷааш на кӯҳна аст, на нав. Барои баргардонидани он ба "
+"ҳолати пештара: optima-air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
-msgstr "иҷозат медиҳад, ки дар firmware-и санҷиданашуда ғайр аз хондан амалҳои дигар иҷро шаванд"
+msgstr ""
+"иҷозат медиҳад, ки дар firmware-и санҷиданашуда ғайр аз хондан амалҳои дигар "
+"иҷро шаванд"
 
 #: src/optima_air/cli.py
 msgid "allow a trial function"
@@ -610,6 +682,36 @@ msgstr "равзанаро мекушояд"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "версияи firmware, preset ва танзимот"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "ҳолат ва 23 слотро ҳамчун JSON нишон медиҳад"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "танзимоти педалро тағйир медиҳад (танҳо дар MANUAL)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "яке аз: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0 то 100; routing: {routings}; ir, preamp: on ё off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "баландии садо, low cut ё high cut-и слотро тағйир медиҳад"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0 то 100"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "слотро фаъол мекунад (танҳо дар MANUAL)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -690,8 +792,12 @@ msgstr "феҳристи вазифаҳои озмоишӣ"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "Сабт ба слоти {slot} ноанҷом монд. Педал як муддат ба ҳоли худ гузошта мешавад; сипас иҷро кунед: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"Сабт ба слоти {slot} ноанҷом монд. Педал як муддат ба ҳоли худ гузошта "
+"мешавад; сипас иҷро кунед: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -709,8 +815,12 @@ msgstr "байти {byte} берун аз 7 бит"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "{count} байти 7-битӣ {bits} бити пуркунӣ мегузоранд, enc7 ҳеҷ гоҳ аз 6 зиёд намесозад"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"{count} байти 7-битӣ {bits} бити пуркунӣ мегузоранд, enc7 ҳеҷ гоҳ аз 6 зиёд "
+"намесозад"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -723,8 +833,13 @@ msgstr "блок аз {expected} байт иборат аст, {got} гириф�
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "маҷмӯи блок {sum} ({hex}) аз 14 бити интиқолшуда зиёд аст (ҳадди аксар {max}): дар педал ҳеҷ гоҳ дида нашудааст, то санҷида нашавад рад карда мешавад"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"маҷмӯи блок {sum} ({hex}) аз 14 бити интиқолшуда зиёд аст (ҳадди аксар "
+"{max}): дар педал ҳеҷ гоҳ дида нашудааст, то санҷида нашавад рад карда "
+"мешавад"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -765,13 +880,18 @@ msgstr "байти {byte} берун аз 7 бит дар маҷмӯи 28-бит
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
 msgstr "Сабт қатъ шуд: педал боз {seconds} с ба ҳоли худ гузошта мешавад."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "«{message}»: паёми сабтро танҳо сабти пурраи слот (нусхаи эҳтиётӣ, рӯзнома, хондани дубора) фиристода метавонад."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"«{message}»: паёми сабтро танҳо сабти пурраи слот (нусхаи эҳтиётӣ, рӯзнома, "
+"хондани дубора) фиристода метавонад."
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
@@ -779,13 +899,21 @@ msgstr "Версияи firmware ҳанӯз хонда нашудааст: тан
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "Firmware-и номаълум {found} (протокол дар {verified} санҷида шудааст): танҳо хондан иҷозат аст."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"Firmware-и номаълум {found} (протокол дар {verified} санҷида шудааст): танҳо "
+"хондан иҷозат аст."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
-msgstr "«{message}» вазифаи озмоишӣ аст («{function}»), ки дар педал ҳанӯз тасдиқ нашудааст."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
+msgstr ""
+"«{message}» вазифаи озмоишӣ аст («{function}»), ки дар педал ҳанӯз тасдиқ "
+"нашудааст."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -813,17 +941,29 @@ msgstr "Ду хондани слоти {slot} маълумоти гуногун 
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
-msgstr "Сабт ба слоти {slot} қатъ шуд: пеш аз фиристодани ҳама гуна чиз боз {seconds} с интизор шавед."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
+msgstr ""
+"Сабт ба слоти {slot} қатъ шуд: пеш аз фиристодани ҳама гуна чиз боз "
+"{seconds} с интизор шавед."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "Сабт ба слоти {slot} қатъ шуд: то ин слот ба танзим дароварда нашавад, танҳо он слот сабт шуда метавонад."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"Сабт ба слоти {slot} қатъ шуд: то ин слот ба танзим дароварда нашавад, танҳо "
+"он слот сабт шуда метавонад."
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
-msgstr "Сабт рад карда шуд: firmware хонда нашудааст ё он нест, ки протокол дар он санҷида шудааст."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
+msgstr ""
+"Сабт рад карда шуд: firmware хонда нашудааст ё он нест, ки протокол дар он "
+"санҷида шудааст."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -853,24 +993,28 @@ msgstr "Тасдиқҳои сарлавҳа ва поя вуҷуд надора�
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
 msgstr[0] "Пас аз сабт, акси садои ном {count} бор ба ҷои як бор омад."
 msgstr[1] "Пас аз сабт, акси садои ном {count} бор ба ҷои як бор омад."
 
 #: src/optima_air/device.py
 msgid "After the write, the name echo does not match what was sent."
-msgstr "Пас аз сабт, акси садои ном бо он чи фиристода шуд, мувофиқат намекунад."
+msgstr ""
+"Пас аз сабт, акси садои ном бо он чи фиристода шуд, мувофиқат намекунад."
 
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
 msgstr[0] "Пас аз сабт, маълумоти слот {count} бор ба ҷои як бор омад."
 msgstr[1] "Пас аз сабт, маълумоти слот {count} бор ба ҷои як бор омад."
 
 #: src/optima_air/device.py
 msgid "After the write, the slot info does not match what was sent."
-msgstr "Пас аз сабт, маълумоти слот бо он чи фиристода шуд, мувофиқат намекунад."
+msgstr ""
+"Пас аз сабт, маълумоти слот бо он чи фиристода шуд, мувофиқат намекунад."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -883,8 +1027,12 @@ msgstr "Муқоиса"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "Слоти {slot}-и нусхаи эҳтиётии {backup} аз педал фарқ мекунад, аммо онро ҳамин тавр аз нав сабт кардан мумкин нест ({error}). Чизе сабт нашуд."
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"Слоти {slot}-и нусхаи эҳтиётии {backup} аз педал фарқ мекунад, аммо онро "
+"ҳамин тавр аз нав сабт кардан мумкин нест ({error}). Чизе сабт нашуд."
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -892,8 +1040,10 @@ msgstr "Барқарорсозӣ"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
-msgstr "Педал пас аз дархости слоти {requested} слоти {announced}-ро эълон мекунад."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
+msgstr ""
+"Педал пас аз дархости слоти {requested} слоти {announced}-ро эълон мекунад."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -904,6 +1054,18 @@ msgstr "Аз педал ба сабти ҷадвали {table} акс-садо �
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "Акси садои ҷадвали {table} аз он чи фиристода шуд, фарқ мекунад."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "Preset {preset} фаъол аст: танзимоти умумӣ танҳо дар MANUAL тағйир меёбанд. Чизе фиристода нашуд."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "Педал барои {name} қимати {retained}-ро нигоҳ дошт, на {requested}."
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1076,22 +1238,31 @@ msgstr "Ин нусхаи эҳтиётиро истифода бурдан му�
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
 msgstr[0] "{count} слоти педал ба ҳолати ин нусхаи эҳтиётӣ баргардонида шавад?"
 msgstr[1] "{count} слоти педал ба ҳолати ин нусхаи эҳтиётӣ баргардонида шавад?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
-msgstr "Слоти {slot}-и педал ба ҳолати ин нусхаи эҳтиётӣ («{name}») баргардонида шавад?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgstr ""
+"Слоти {slot}-и педал ба ҳолати ин нусхаи эҳтиётӣ («{name}») баргардонида "
+"шавад?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}.\n\nТанҳо слоте, ки аз нусхаи эҳтиётӣ фарқ мекунад, аз нав сабт карда мешавад ва мундариҷаи ҷории он дарҳол пеш аз ин нусхабардорӣ мешавад."
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}.\n"
+"\n"
+"Танҳо слоте, ки аз нусхаи эҳтиётӣ фарқ мекунад, аз нав сабт карда мешавад ва "
+"мундариҷаи ҷории он дарҳол пеш аз ин нусхабардорӣ мешавад."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1192,18 +1363,31 @@ msgstr "Содир кардан ҳамчун WAV"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "Барқарорсозӣ анҷом ёфт. Слотҳое, ки аз нав сабт шуданд ва айнан дубора хонда шуданд: {rewritten}. Танҳо танзимот: {settings}. Аллакай бо нусхаи эҳтиётӣ якхела: {unchanged}."
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"Барқарорсозӣ анҷом ёфт. Слотҳое, ки аз нав сабт шуданд ва айнан дубора хонда "
+"шуданд: {rewritten}. Танҳо танзимот: {settings}. Аллакай бо нусхаи эҳтиётӣ "
+"якхела: {unchanged}."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "Слоти {slot}: пас аз сабти қатъшуда он ҳоло ҳам мундариҷаи пештараашро дорад. Коре лозим нест."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"Слоти {slot}: пас аз сабти қатъшуда он ҳоло ҳам мундариҷаи пештараашро "
+"дорад. Коре лозим нест."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "Слоти {slot}: пас аз сабти қатъшуда он на мундариҷаи кӯҳна, на навро дорад. То ба танзим дароварда нашавад, он ягона слотест, ки сабт шуда метавонад."
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"Слоти {slot}: пас аз сабти қатъшуда он на мундариҷаи кӯҳна, на навро дорад. "
+"То ба танзим дароварда нашавад, он ягона слотест, ки сабт шуда метавонад."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1212,8 +1396,12 @@ msgstr "Слоти {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "Слоти {slot}: «{name}» сабт ва айнан дубора хонда шуд. Мундариҷаи пештара дар {backup} нусхабардорӣ шуд"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"Слоти {slot}: «{name}» сабт ва айнан дубора хонда шуд. Мундариҷаи пештара "
+"дар {backup} нусхабардорӣ шуд"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1222,8 +1410,12 @@ msgstr "Слоти {slot} сабт мешавад…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "Сабти слоти {slot} ноком шуд: {reason} Педал {seconds} с ба ҳоли худ гузошта мешавад, сипас ҳолати слот санҷида мешавад."
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"Сабти слоти {slot} ноком шуд: {reason} Педал {seconds} с ба ҳоли худ гузошта "
+"мешавад, сипас ҳолати слот санҷида мешавад."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1232,8 +1424,12 @@ msgstr "Нусхабардорӣ ноком шуд: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "Барқарорсозӣ қатъ шуд: {reason} Слотҳое, ки аллакай коркард шудаанд, дар тартибанд; ҳолати педал аз нав хонда мешавад."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"Барқарорсозӣ қатъ шуд: {reason} Слотҳое, ки аллакай коркард шудаанд, дар "
+"тартибанд; ҳолати педал аз нав хонда мешавад."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1246,8 +1442,11 @@ msgid "Disconnected: {reason}"
 msgstr "Ҷудо шуд: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
-msgstr "Диққат: шиносае, ки педал эълон кард, бо маълумоти хондашуда мувофиқат намекунад."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
+msgstr ""
+"Диққат: шиносае, ки педал эълон кард, бо маълумоти хондашуда мувофиқат "
+"намекунад."
 
 #: src/optima_air/gui/travail.py
 msgid "Stop requested."
@@ -1284,32 +1483,51 @@ msgstr "Файл намунаҳои ғайриниҳоӣ дорад: {file}"
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Sample rate of {rate} Hz: the file was resampled to {target} kHz."
-msgstr "Басомади намунагирӣ {rate} Hz: файл ба {target} kHz аз нав намунагирӣ шуд."
+msgstr ""
+"Басомади намунагирӣ {rate} Hz: файл ба {target} kHz аз нав намунагирӣ шуд."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "Файл {duration} ms давом мекунад: танҳо {count} намунаи аввал ({limit} ms) нигоҳ дошта мешавад."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"Файл {duration} ms давом мекунад: танҳо {count} намунаи аввал ({limit} ms) "
+"нигоҳ дошта мешавад."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "Педал танҳо {count} намунаи аввалро ({limit} ms) пахш мекунад: боқимондаи ин IR нигоҳ дошта мешавад, аммо шунида намешавад."
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"Педал танҳо {count} намунаи аввалро ({limit} ms) пахш мекунад: боқимондаи ин "
+"IR нигоҳ дошта мешавад, аммо шунида намешавад."
 
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Cannot normalise {file}: no signal between 400 Hz and 3 kHz."
-msgstr "{file}-ро муқарраркунии сатҳ кардан имконнопазир аст: дар байни 400 Hz ва 3 kHz сигнал нест."
+msgstr ""
+"{file}-ро муқарраркунии сатҳ кардан имконнопазир аст: дар байни 400 Hz ва 3 "
+"kHz сигнал нест."
 
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Normalising {file} exceeds the range of floating-point numbers."
-msgstr "Муқарраркунии сатҳи {file} аз диапазони ададҳои бо нуқтаи шинокунанда мегузарад."
+msgstr ""
+"Муқарраркунии сатҳи {file} аз диапазони ададҳои бо нуқтаи шинокунанда "
+"мегузарад."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "Пас аз муқарраркунии сатҳ, қуллаи IR {peak} аст (IR-ҳои маъмулӣ аз 10 паёнтар мемонанд): файл дар байни 400 Hz ва 3 kHz фурӯравии хеле чуқур дорад ва сатҳи баромад метавонад хеле баланд бошад."
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"Пас аз муқарраркунии сатҳ, қуллаи IR {peak} аст (IR-ҳои маъмулӣ аз 10 "
+"паёнтар мемонанд): файл дар байни 400 Hz ва 3 kHz фурӯравии хеле чуқур дорад "
+"ва сатҳи баромад метавонад хеле баланд бошад."
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1466,7 +1684,8 @@ msgstr "номи слоти нодуруст"
 
 #: src/optima_air/messages_emission.py
 msgid "identifier with bit 31 set (factory IR): function not yet open"
-msgstr "шиноса бо бити 31-и барқароршуда (IR-и корхона): вазифа ҳанӯз кушода нест"
+msgstr ""
+"шиноса бо бити 31-и барқароршуда (IR-и корхона): вазифа ҳанӯз кушода нест"
 
 #: src/optima_air/messages_emission.py
 msgid "upload header: slot out of range"
@@ -1512,8 +1731,12 @@ msgstr "блоки маълумот: пуркунии ғайрисифрӣ па�
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "шиносаи {value} берун аз 0..{max}: бити 31 барои IR-ҳои корхона махфуз аст, вазифае, ки ҳанӯз кушода нест"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"шиносаи {value} берун аз 0..{max}: бити 31 барои IR-ҳои корхона махфуз аст, "
+"вазифае, ки ҳанӯз кушода нест"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1675,8 +1898,11 @@ msgstr "ҷавоби версияи ғайримунтазир: {error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "фармони {command}: танҳо 0x5c (хондани маълумот) ва 0x5b (акси садои ном) маълумоти слотро дар бар мегиранд"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"фармони {command}: танҳо 0x5c (хондани маълумот) ва 0x5b (акси садои ном) "
+"маълумоти слотро дар бар мегиранд"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1821,8 +2047,12 @@ msgstr "Феҳристи озмоишҳо хонда намешавад: {file} 
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "Феҳристи озмоишҳо аз ҷониби раванди дигар қуфл шудааст ({file}): баъд аз анҷоми фармони дигар дубора кӯшиш кунед."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"Феҳристи озмоишҳо аз ҷониби раванди дигар қуфл шудааст ({file}): баъд аз "
+"анҷоми фармони дигар дубора кӯшиш кунед."
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1847,12 +2077,15 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "Педал аллакай аз ҷониби нусхаи дигари optima-air истифода мешавад."
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "Қуфл аллакай озод шудааст: онро дигар ба порт додан мумкин нест."
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
-msgstr "Ин қуфл аллакай ба порт тааллуқ дорад: онро ба порти дуюм додан мумкин нест."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
+msgstr ""
+"Ин қуфл аллакай ба порт тааллуқ дорад: онро ба порти дуюм додан мумкин нест."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1880,8 +2113,12 @@ msgstr "Порти {port} вуҷуд надорад."
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
-msgstr "Дастрасӣ ба {port} рад карда шуд. Санҷед, ки шумо дар гурӯҳи «audio» ҳастед (фармон: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
+msgstr ""
+"Дастрасӣ ба {port} рад карда шуд. Санҷед, ки шумо дар гурӯҳи «audio» ҳастед "
+"(фармон: id)."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1914,8 +2151,12 @@ msgstr "Сабт ба порти {port} ноком шуд: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "Холӣ кардани порти {port} пай дар пай {count} бор қатъ карда шуд: паём ба ядро супорида шудааст, аммо рафтани онро интизор шудан имконнопазир буд."
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"Холӣ кардани порти {port} пай дар пай {count} бор қатъ карда шуд: паём ба "
+"ядро супорида шудааст, аммо рафтани онро интизор шудан имконнопазир буд."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1933,8 +2174,12 @@ msgstr "Хондан аз порти {port} ноком шуд: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "Порти {port} ҳолати вуруди худро хабар намедиҳад ({error}): гум шудани байтҳоро муайян кардан мумкин нест, дар ин ҷо қатъ мешавад."
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"Порти {port} ҳолати вуруди худро хабар намедиҳад ({error}): гум шудани "
+"байтҳоро муайян кардан мумкин нест, дар ин ҷо қатъ мешавад."
 
 #: src/optima_air/transport.py
 #, python-brace-format

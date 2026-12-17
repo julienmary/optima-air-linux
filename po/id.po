@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,8 +78,11 @@ msgstr "nama cadangan tidak valid “{name}”"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
-msgstr "alasan “{reason}” berbeda dengan alasan cadangan {name}, yaitu “{expected}”"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
+msgstr ""
+"alasan “{reason}” berbeda dengan alasan cadangan {name}, yaitu “{expected}”"
 
 #: src/optima_air/archives.py
 msgid "unreadable date {date!r}"
@@ -104,8 +107,10 @@ msgstr "{field}: diharapkan tanggal, diterima {type}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
-msgstr "{field} harus memiliki zona waktu (misalnya datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
+msgstr ""
+"{field} harus memiliki zona waktu (misalnya datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -139,8 +144,12 @@ msgstr "sebuah IR berukuran {expected} byte, diterima {got}"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "slot {slot} sudah dicadangkan di {backup}: cadangan hanya ditulis sekali, buat cadangan baru."
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"slot {slot} sudah dicadangkan di {backup}: cadangan hanya ditulis sekali, "
+"buat cadangan baru."
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -230,7 +239,8 @@ msgstr "Sidik jari salah: {file} tidak akan digunakan."
 #: src/optima_air/archives.py
 #, python-brace-format
 msgid "identifier recomputed as {computed}, the record says {recorded}"
-msgstr "pengenal dihitung ulang sebagai {computed}, catatan menyebutkan {recorded}"
+msgstr ""
+"pengenal dihitung ulang sebagai {computed}, catatan menyebutkan {recorded}"
 
 #: src/optima_air/cli.py
 msgid "Active slot"
@@ -251,8 +261,12 @@ msgstr "“{text}” bukan nomor slot"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "Penulisan ke slot {slot} terputus: pedal dibiarkan selama {seconds} detik lagi. Lalu jalankan: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"Penulisan ke slot {slot} terputus: pedal dibiarkan selama {seconds} detik "
+"lagi. Lalu jalankan: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +317,41 @@ msgid "Preamp: off"
 msgstr "Preamp: mati"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: “{value}” bukan bilangan bulat dari 0 sampai 100"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: “{value}” bukan salah satu dari {choices}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: “{value}” bukan on maupun off"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "Slot {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "Slot aktif: {slot} “{name}”"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "Nama"
 
@@ -322,20 +371,16 @@ msgstr "Low cut"
 msgid "High cut"
 msgstr "High cut"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "Peringatan: pengenal yang diumumkan pedal ({announced}) tidak cocok dengan data yang dibaca ({computed}), bahkan setelah dibaca ulang. Cadangan tetap dibuat."
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"Peringatan: pengenal yang diumumkan pedal ({announced}) tidak cocok dengan "
+"data yang dibaca ({computed}), bahkan setelah dibaca ulang. Cadangan tetap "
+"dibuat."
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -483,8 +528,12 @@ msgstr "Membaca: {done} dari {total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "Peringatan: pengenal yang diumumkan untuk slot {slot} tidak cocok dengan data yang dibaca, bahkan setelah dibaca ulang. Slot tetap dicadangkan."
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"Peringatan: pengenal yang diumumkan untuk slot {slot} tidak cocok dengan "
+"data yang dibaca, bahkan setelah dibaca ulang. Slot tetap dicadangkan."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -516,9 +565,15 @@ msgstr "--name hanya berlaku untuk memulihkan satu slot."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "Kembalikan pedal ke keadaan cadangan {backup} ({count} slot)? Hanya slot yang berbeda yang akan ditulis ulang, setelah isinya dicadangkan."
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"Kembalikan pedal ke keadaan cadangan {backup} ({count} slot)? Hanya slot "
+"yang berbeda yang akan ditulis ulang, setelah isinya dicadangkan."
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -562,21 +617,29 @@ msgstr "Tidak ada penulisan yang terputus."
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
 msgid "Slot {slot}: the interrupted write had completed. Nothing to do."
-msgstr "Slot {slot}: penulisan yang terputus telah selesai. Tidak ada yang perlu dilakukan."
+msgstr ""
+"Slot {slot}: penulisan yang terputus telah selesai. Tidak ada yang perlu "
+"dilakukan."
 
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot}: it still holds what it held before. Nothing to do."
-msgstr "Slot {slot}: masih berisi seperti sebelumnya. Tidak ada yang perlu dilakukan."
+msgstr ""
+"Slot {slot}: masih berisi seperti sebelumnya. Tidak ada yang perlu dilakukan."
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "Slot {slot}: isinya bukan yang lama maupun yang baru. Untuk mengembalikannya seperti semula: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"Slot {slot}: isinya bukan yang lama maupun yang baru. Untuk mengembalikannya "
+"seperti semula: optima-air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
-msgstr "izinkan lebih dari sekadar membaca pada firmware yang belum diverifikasi"
+msgstr ""
+"izinkan lebih dari sekadar membaca pada firmware yang belum diverifikasi"
 
 #: src/optima_air/cli.py
 msgid "allow a trial function"
@@ -606,6 +669,36 @@ msgstr "buka jendela"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "versi firmware, preset, dan pengaturan"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "cetak status dan 23 slot sebagai JSON"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "ubah satu pengaturan pedal (hanya di MANUAL)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "salah satu dari: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0 sampai 100; routing: {routings}; ir, preamp: on atau off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "ubah volume, low cut, atau high cut dari sebuah slot"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0 sampai 100"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "jadikan sebuah slot sebagai slot aktif (hanya di MANUAL)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -686,8 +779,12 @@ msgstr "daftar fungsi uji coba"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "Penulisan ke slot {slot} tidak selesai. Pedal dibiarkan untuk sementara; lalu jalankan: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"Penulisan ke slot {slot} tidak selesai. Pedal dibiarkan untuk sementara; "
+"lalu jalankan: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -705,8 +802,12 @@ msgstr "byte {byte} di luar 7 bit"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "{count} byte 7-bit menyisakan {bits} bit pengisi, enc7 tidak pernah menghasilkan lebih dari 6"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"{count} byte 7-bit menyisakan {bits} bit pengisi, enc7 tidak pernah "
+"menghasilkan lebih dari 6"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -719,8 +820,12 @@ msgstr "sebuah blok berukuran {expected} byte, diterima {got}"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "jumlah blok {sum} ({hex}) melebihi 14 bit yang dikirim (maks {max}): belum pernah terlihat pada pedal, ditolak sampai diverifikasi"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"jumlah blok {sum} ({hex}) melebihi 14 bit yang dikirim (maks {max}): belum "
+"pernah terlihat pada pedal, ditolak sampai diverifikasi"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -761,13 +866,19 @@ msgstr "byte {byte} di luar 7 bit dalam jumlah 28-bit"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
-msgstr "Sebuah penulisan terputus: pedal dibiarkan selama {seconds} detik lagi."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
+msgstr ""
+"Sebuah penulisan terputus: pedal dibiarkan selama {seconds} detik lagi."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "“{message}”: pesan tulis hanya dapat dikirim oleh penulisan slot yang lengkap (cadangan, jurnal, baca kembali)."
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"“{message}”: pesan tulis hanya dapat dikirim oleh penulisan slot yang "
+"lengkap (cadangan, jurnal, baca kembali)."
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
@@ -775,13 +886,21 @@ msgstr "Versi firmware belum dibaca: hanya pembacaan yang diizinkan."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "Firmware tidak dikenal {found} (protokol diverifikasi pada {verified}): hanya pembacaan yang diizinkan."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"Firmware tidak dikenal {found} (protokol diverifikasi pada {verified}): "
+"hanya pembacaan yang diizinkan."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
-msgstr "“{message}” adalah fungsi uji coba (“{function}”), belum divalidasi pada pedal."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
+msgstr ""
+"“{message}” adalah fungsi uji coba (“{function}”), belum divalidasi pada "
+"pedal."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -791,7 +910,8 @@ msgstr "“{message}”: hanya pembacaan yang dapat dikirim ulang."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "No answer from the pedal to “{message}” after {count} attempts."
-msgstr "Tidak ada jawaban dari pedal untuk “{message}” setelah {count} percobaan."
+msgstr ""
+"Tidak ada jawaban dari pedal untuk “{message}” setelah {count} percobaan."
 
 #: src/optima_air/device.py
 msgid "The pedal keeps sending SysEx without a break."
@@ -809,17 +929,29 @@ msgstr "Dua pembacaan slot {slot} memberikan data yang berbeda."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
-msgstr "Penulisan ke slot {slot} terputus: tunggu {seconds} detik lagi sebelum mengirim apa pun."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
+msgstr ""
+"Penulisan ke slot {slot} terputus: tunggu {seconds} detik lagi sebelum "
+"mengirim apa pun."
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "Penulisan ke slot {slot} terputus: sampai slot itu diperbaiki, hanya slot itu yang dapat ditulis."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"Penulisan ke slot {slot} terputus: sampai slot itu diperbaiki, hanya slot "
+"itu yang dapat ditulis."
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
-msgstr "Penulisan ditolak: firmware belum dibaca, atau bukan firmware yang menjadi dasar verifikasi protokol."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
+msgstr ""
+"Penulisan ditolak: firmware belum dibaca, atau bukan firmware yang menjadi "
+"dasar verifikasi protokol."
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -848,7 +980,8 @@ msgstr "Konfirmasi header dan footer hilang atau tak terduga."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
 msgstr[0] "Setelah penulisan, gema nama datang {count} kali, bukan sekali."
 
 #: src/optima_air/device.py
@@ -858,7 +991,8 @@ msgstr "Setelah penulisan, gema nama tidak cocok dengan yang dikirim."
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
 msgstr[0] "Setelah penulisan, info slot datang {count} kali, bukan sekali."
 
 #: src/optima_air/device.py
@@ -876,8 +1010,12 @@ msgstr "Membandingkan"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "Slot {slot} dari cadangan {backup} berbeda dengan pedal tetapi tidak dapat ditulis ulang apa adanya ({error}). Tidak ada yang ditulis."
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"Slot {slot} dari cadangan {backup} berbeda dengan pedal tetapi tidak dapat "
+"ditulis ulang apa adanya ({error}). Tidak ada yang ditulis."
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -885,7 +1023,8 @@ msgstr "Memulihkan"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
 msgstr "Pedal mengumumkan slot {announced} setelah slot {requested} diminta."
 
 #: src/optima_air/device.py
@@ -897,6 +1036,18 @@ msgstr "Tidak ada gema dari pedal untuk penulisan tabel {table}."
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "Gema tabel {table} berbeda dengan yang dikirim."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "Preset {preset} sedang aktif: pengaturan global hanya diubah di MANUAL. Tidak ada yang dikirim."
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "Pedal mempertahankan {retained} untuk {name}, bukan {requested}."
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1068,12 +1219,14 @@ msgstr "Cadangan ini tidak dapat digunakan: {error}"
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
 msgstr[0] "Kembalikan {count} slot pedal ke keadaan cadangan ini?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
 msgstr "Kembalikan slot {slot} pedal ke keadaan cadangan ini (“{name}”)?"
 
 #: src/optima_air/gui/dialogues.py
@@ -1081,8 +1234,13 @@ msgstr "Kembalikan slot {slot} pedal ke keadaan cadangan ini (“{name}”)?"
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}.\n\nHanya slot yang berbeda dari cadangan yang ditulis ulang, dan isinya saat ini dicadangkan tepat sebelumnya."
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}.\n"
+"\n"
+"Hanya slot yang berbeda dari cadangan yang ditulis ulang, dan isinya saat "
+"ini dicadangkan tepat sebelumnya."
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1183,18 +1341,32 @@ msgstr "Ekspor sebagai WAV"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "Pemulihan selesai. Slot yang ditulis ulang dan dibaca kembali identik: {rewritten}. Hanya pengaturan: {settings}. Sudah identik dengan cadangan: {unchanged}."
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"Pemulihan selesai. Slot yang ditulis ulang dan dibaca kembali identik: "
+"{rewritten}. Hanya pengaturan: {settings}. Sudah identik dengan cadangan: "
+"{unchanged}."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "Slot {slot}: setelah penulisan yang terputus, slot masih berisi seperti sebelumnya. Tidak ada yang perlu dilakukan."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"Slot {slot}: setelah penulisan yang terputus, slot masih berisi seperti "
+"sebelumnya. Tidak ada yang perlu dilakukan."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "Slot {slot}: setelah penulisan yang terputus, slot tidak berisi isi yang lama maupun yang baru. Sampai slot ini diperbaiki, hanya slot ini yang dapat ditulis."
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"Slot {slot}: setelah penulisan yang terputus, slot tidak berisi isi yang "
+"lama maupun yang baru. Sampai slot ini diperbaiki, hanya slot ini yang dapat "
+"ditulis."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1203,8 +1375,12 @@ msgstr "Slot {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "Slot {slot}: “{name}” ditulis dan dibaca kembali identik. Isi sebelumnya dicadangkan di {backup}"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"Slot {slot}: “{name}” ditulis dan dibaca kembali identik. Isi sebelumnya "
+"dicadangkan di {backup}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1213,8 +1389,12 @@ msgstr "Menulis slot {slot}…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "Penulisan slot {slot} gagal: {reason} Pedal dibiarkan selama {seconds} detik, lalu keadaan slot akan diperiksa."
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"Penulisan slot {slot} gagal: {reason} Pedal dibiarkan selama {seconds} "
+"detik, lalu keadaan slot akan diperiksa."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1223,8 +1403,12 @@ msgstr "Pencadangan gagal: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "Pemulihan berhenti: {reason} Slot yang sudah ditangani dalam keadaan baik; keadaan pedal akan dibaca ulang."
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"Pemulihan berhenti: {reason} Slot yang sudah ditangani dalam keadaan baik; "
+"keadaan pedal akan dibaca ulang."
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1237,8 +1421,11 @@ msgid "Disconnected: {reason}"
 msgstr "Terputus: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
-msgstr "Peringatan: pengenal yang diumumkan pedal tidak cocok dengan data yang dibaca."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
+msgstr ""
+"Peringatan: pengenal yang diumumkan pedal tidak cocok dengan data yang "
+"dibaca."
 
 #: src/optima_air/gui/travail.py
 msgid "Stop requested."
@@ -1279,18 +1466,27 @@ msgstr "Laju sampel {rate} Hz: berkas disampel ulang ke {target} kHz."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "Berkas berdurasi {duration} ms: hanya {count} sampel pertama ({limit} ms) yang dipertahankan."
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"Berkas berdurasi {duration} ms: hanya {count} sampel pertama ({limit} ms) "
+"yang dipertahankan."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "Pedal hanya memutar {count} sampel pertama ({limit} ms): sisa IR ini akan disimpan tetapi tidak terdengar."
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"Pedal hanya memutar {count} sampel pertama ({limit} ms): sisa IR ini akan "
+"disimpan tetapi tidak terdengar."
 
 #: src/optima_air/ir.py
 #, python-brace-format
 msgid "Cannot normalise {file}: no signal between 400 Hz and 3 kHz."
-msgstr "Tidak dapat menormalkan {file}: tidak ada sinyal antara 400 Hz dan 3 kHz."
+msgstr ""
+"Tidak dapat menormalkan {file}: tidak ada sinyal antara 400 Hz dan 3 kHz."
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1299,8 +1495,14 @@ msgstr "Normalisasi {file} melampaui rentang bilangan floating-point."
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "Setelah normalisasi, IR memuncak pada {peak} (IR umumnya di bawah 10): berkas memiliki lembah yang sangat dalam antara 400 Hz dan 3 kHz, dan level keluaran bisa sangat tinggi."
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"Setelah normalisasi, IR memuncak pada {peak} (IR umumnya di bawah 10): "
+"berkas memiliki lembah yang sangat dalam antara 400 Hz dan 3 kHz, dan level "
+"keluaran bisa sangat tinggi."
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1503,8 +1705,12 @@ msgstr "blok data: pengisi bukan nol melebihi {size} byte IR"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "pengenal {value} di luar rentang 0..{max}: bit 31 dicadangkan untuk IR pabrik, sebuah fungsi yang belum dibuka"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"pengenal {value} di luar rentang 0..{max}: bit 31 dicadangkan untuk IR "
+"pabrik, sebuah fungsi yang belum dibuka"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1666,8 +1872,11 @@ msgstr "jawaban versi tak terduga: {error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "perintah {command}: hanya 0x5c (baca info) dan 0x5b (gema nama) yang membawa info slot"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"perintah {command}: hanya 0x5c (baca info) dan 0x5b (gema nama) yang membawa "
+"info slot"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1812,8 +2021,12 @@ msgstr "Daftar uji coba tidak terbaca: {file} ({error})"
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "Daftar uji coba dikunci oleh proses lain ({file}): coba lagi setelah perintah lain selesai."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"Daftar uji coba dikunci oleh proses lain ({file}): coba lagi setelah "
+"perintah lain selesai."
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1822,7 +2035,8 @@ msgstr "Tidak dapat mengunci {file}: {error}"
 
 #: src/optima_air/transport.py
 msgid "Pedal not found: no “NAI5” sound card. Check the USB cable."
-msgstr "Pedal tidak ditemukan: tidak ada kartu suara “NAI5”. Periksa kabel USB."
+msgstr ""
+"Pedal tidak ditemukan: tidak ada kartu suara “NAI5”. Periksa kabel USB."
 
 #: src/optima_air/transport.py
 msgid "XDG_RUNTIME_DIR is not set: cannot take the lock."
@@ -1838,12 +2052,15 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "Pedal sudah digunakan oleh instans optima-air lain."
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "Kunci sudah dilepas: tidak dapat lagi diberikan ke sebuah port."
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
-msgstr "Kunci ini sudah dimiliki sebuah port: tidak dapat diberikan ke port kedua."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
+msgstr ""
+"Kunci ini sudah dimiliki sebuah port: tidak dapat diberikan ke port kedua."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1871,8 +2088,12 @@ msgstr "Port {port} tidak ada."
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
-msgstr "Akses ke {port} ditolak. Periksa apakah Anda berada dalam grup “audio” (perintah: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
+msgstr ""
+"Akses ke {port} ditolak. Periksa apakah Anda berada dalam grup “audio” "
+"(perintah: id)."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1905,8 +2126,12 @@ msgstr "Penulisan ke port {port} gagal: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "Pengosongan port {port} terputus {count} kali berturut-turut: pesan sudah diserahkan ke kernel, tetapi pengirimannya tidak dapat ditunggu."
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"Pengosongan port {port} terputus {count} kali berturut-turut: pesan sudah "
+"diserahkan ke kernel, tetapi pengirimannya tidak dapat ditunggu."
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1924,8 +2149,12 @@ msgstr "Pembacaan dari port {port} gagal: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "Port {port} tidak melaporkan keadaan masukannya ({error}): kehilangan byte tidak dapat dideteksi, berhenti di sini."
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"Port {port} tidak melaporkan keadaan masukannya ({error}): kehilangan byte "
+"tidak dapat dideteksi, berhenti di sini."
 
 #: src/optima_air/transport.py
 #, python-brace-format

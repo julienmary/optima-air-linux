@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,7 +78,9 @@ msgstr "የተበላሸ የምትኬ ስም “{name}”"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
 msgstr "ምክንያት “{reason}” ከምትኬ {name} ምክንያት “{expected}” ይለያል"
 
 #: src/optima_air/archives.py
@@ -104,7 +106,8 @@ msgstr "{field}: ቀን ይጠበቅ ነበር፣ {type} ደረሰ"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
 msgstr "{field} የሰዓት ክልል መያዝ አለበት (ለምሳሌ datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
@@ -139,8 +142,11 @@ msgstr "IR {expected} ባይት ነው፣ {got} ደረሰ"
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "ቦታ {slot} አስቀድሞ በ{backup} ውስጥ ተምትኳል: ምትኬ የሚጻፈው አንድ ጊዜ ብቻ ነው፣ አዲስ ምትኬ ይስሩ።"
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"ቦታ {slot} አስቀድሞ በ{backup} ውስጥ ተምትኳል: ምትኬ የሚጻፈው አንድ ጊዜ ብቻ ነው፣ አዲስ ምትኬ ይስሩ።"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -251,8 +257,12 @@ msgstr "“{text}” የቦታ ቁጥር አይደለም"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "ወደ ቦታ {slot} መጻፍ ተቋርጧል: ፔዳሉ ለተጨማሪ {seconds} ሰከንድ ብቻውን ይተዋል። ከዚያ ያሂዱ: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"ወደ ቦታ {slot} መጻፍ ተቋርጧል: ፔዳሉ ለተጨማሪ {seconds} ሰከንድ ብቻውን ይተዋል። ከዚያ ያሂዱ: optima-"
+"air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +313,41 @@ msgid "Preamp: off"
 msgstr "Preamp: ጠፍቷል"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: “{value}” ከ0 እስከ 100 ያለ ሙሉ ቁጥር አይደለም"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: “{value}” ከ{choices} አንዱ አይደለም"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: “{value}” ከon እና ከoff አንዱም አይደለም"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "ቦታ {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "ንቁ ቦታ: {slot} “{name}”"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "ስም"
 
@@ -322,20 +367,15 @@ msgstr "ዝቅተኛ መቁረጥ"
 msgid "High cut"
 msgstr "ከፍተኛ መቁረጥ"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "ማስጠንቀቂያ: ፔዳሉ ያወጀው መለያ ({announced}) ከተነበበው ውሂብ ({computed}) ጋር አይዛመድም፣ እንደገና ከተነበበ በኋላም ቢሆን። ምትኬው ቢሆንም ይሠራል።"
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"ማስጠንቀቂያ: ፔዳሉ ያወጀው መለያ ({announced}) ከተነበበው ውሂብ ({computed}) ጋር አይዛመድም፣ እንደገና "
+"ከተነበበ በኋላም ቢሆን። ምትኬው ቢሆንም ይሠራል።"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -485,8 +525,12 @@ msgstr "በማንበብ ላይ: {done} ከ{total}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "ማስጠንቀቂያ: ለቦታ {slot} የታወጀው መለያ ከተነበበው ውሂብ ጋር አይዛመድም፣ እንደገና ከተነበበ በኋላም ቢሆን። ቢሆንም ምትኬ ይወሰዳል።"
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"ማስጠንቀቂያ: ለቦታ {slot} የታወጀው መለያ ከተነበበው ውሂብ ጋር አይዛመድም፣ እንደገና ከተነበበ በኋላም ቢሆን። "
+"ቢሆንም ምትኬ ይወሰዳል።"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -519,10 +563,18 @@ msgstr "--name የሚሠራው አንድ ቦታ ሲመለስ ብቻ ነው።"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "ፔዳሉ ወደ ምትኬ {backup} ሁኔታ ({count} ቦታ) ይመለስ? የሚለዩት ቦታዎች ብቻ ይጻፋሉ፣ ይዘታቸው ከተምትኮ በኋላ።"
-msgstr[1] "ፔዳሉ ወደ ምትኬ {backup} ሁኔታ ({count} ቦታዎች) ይመለስ? የሚለዩት ቦታዎች ብቻ ይጻፋሉ፣ ይዘታቸው ከተምትኮ በኋላ።"
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"ፔዳሉ ወደ ምትኬ {backup} ሁኔታ ({count} ቦታ) ይመለስ? የሚለዩት ቦታዎች ብቻ ይጻፋሉ፣ ይዘታቸው ከተምትኮ "
+"በኋላ።"
+msgstr[1] ""
+"ፔዳሉ ወደ ምትኬ {backup} ሁኔታ ({count} ቦታዎች) ይመለስ? የሚለዩት ቦታዎች ብቻ ይጻፋሉ፣ ይዘታቸው ከተምትኮ "
+"በኋላ።"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -575,8 +627,12 @@ msgstr "ቦታ {slot}: አሁንም ከዚህ በፊት የያዘውን ይዟ�
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "ቦታ {slot}: ይዘቱ አሮጌውም አዲሱም አይደለም። ወደነበረበት ለመመለስ: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"ቦታ {slot}: ይዘቱ አሮጌውም አዲሱም አይደለም። ወደነበረበት ለመመለስ: optima-air restore {backup} "
+"{slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -610,6 +666,36 @@ msgstr "መስኮቱን ክፈት"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "የፈርምዌር ስሪት፣ ቅድመ ዝግጅት እና ቅንብሮች"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "ሁኔታውን እና 23ቱን ቦታዎች በJSON አትም"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "የፔዳሉን አንድ ቅንብር ቀይር (በMANUAL ብቻ)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "ከሚከተሉት አንዱ: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "ከ0 እስከ 100፤ routing: {routings}፤ ir, preamp: on ወይም off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "የአንድ ቦታ ድምፅ፣ ዝቅተኛ መቁረጥ ወይም ከፍተኛ መቁረጥ ቀይር"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "ከ0 እስከ 100"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "አንድ ቦታ ንቁ አድርግ (በMANUAL ብቻ)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -690,8 +776,12 @@ msgstr "የሙከራ ተግባራት መዝገብ"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "ወደ ቦታ {slot} መጻፍ ሳይጠናቀቅ ቀርቷል። ፔዳሉ ለተወሰነ ጊዜ ብቻውን ይተዋል፤ ከዚያ ያሂዱ: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"ወደ ቦታ {slot} መጻፍ ሳይጠናቀቅ ቀርቷል። ፔዳሉ ለተወሰነ ጊዜ ብቻውን ይተዋል፤ ከዚያ ያሂዱ: optima-air "
+"resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -709,7 +799,9 @@ msgstr "ባይት {byte} ከ7 ቢት ውጭ ነው"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
 msgstr "{count} ባለ7 ቢት ባይቶች {bits} የመሙያ ቢቶችን ይተዋሉ፣ enc7 ከ6 በላይ ፈጽሞ አያመርትም"
 
 #: src/optima_air/codec.py
@@ -723,8 +815,12 @@ msgstr "አንድ ብሎክ {expected} ባይት ነው፣ {got} ደረሰ"
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "የብሎክ ድምር {sum} ({hex}) ከተላለፉት 14 ቢቶች ይበልጣል (ከፍተኛ {max}): በፔዳሉ ላይ ፈጽሞ አልታየም፣ እስኪረጋገጥ ድረስ ውድቅ ተደርጓል"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"የብሎክ ድምር {sum} ({hex}) ከተላለፉት 14 ቢቶች ይበልጣል (ከፍተኛ {max}): በፔዳሉ ላይ ፈጽሞ አልታየም፣ "
+"እስኪረጋገጥ ድረስ ውድቅ ተደርጓል"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -765,13 +861,17 @@ msgstr "ባይት {byte} በባለ28 ቢት ድምር ውስጥ ከ7 ቢት ው�
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
 msgstr "መጻፍ ተቋርጧል: ፔዳሉ ለተጨማሪ {seconds} ሰከንድ ብቻውን ይተዋል።"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "“{message}”: የመጻፍ መልዕክት ሊላክ የሚችለው በተሟላ የቦታ መጻፍ (ምትኬ፣ መዝገብ፣ መልሶ ማንበብ) ብቻ ነው።"
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"“{message}”: የመጻፍ መልዕክት ሊላክ የሚችለው በተሟላ የቦታ መጻፍ (ምትኬ፣ መዝገብ፣ መልሶ ማንበብ) ብቻ ነው።"
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
@@ -779,12 +879,16 @@ msgstr "የፈርምዌር ስሪት ገና አልተነበበም: ማንበብ 
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
 msgstr "ያልታወቀ ፈርምዌር {found} (ፕሮቶኮሉ በ{verified} ላይ ተረጋግጧል): ማንበብ ብቻ ተፈቅዷል።"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
 msgstr "“{message}” የሙከራ ተግባር (“{function}”) ነው፣ በፔዳሉ ላይ ገና አልተረጋገጠም።"
 
 #: src/optima_air/device.py
@@ -813,16 +917,22 @@ msgstr "የቦታ {slot} ሁለት ንባቦች የተለያየ ውሂብ ይሰ
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
 msgstr "ወደ ቦታ {slot} መጻፍ ተቋርጧል: ማንኛውንም ነገር ከመላክዎ በፊት ተጨማሪ {seconds} ሰከንድ ይጠብቁ።"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
 msgstr "ወደ ቦታ {slot} መጻፍ ተቋርጧል: ያ ቦታ እስኪስተካከል ድረስ፣ መጻፍ የሚቻልበት ብቸኛው ቦታ እሱ ነው።"
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
 msgstr "መጻፍ ውድቅ ተደርጓል: ፈርምዌሩ አልተነበበም፣ ወይም ፕሮቶኮሉ የተረጋገጠበት አይደለም።"
 
 #: src/optima_air/device.py
@@ -853,7 +963,8 @@ msgstr "የራስጌ እና የግርጌ ማረጋገጫዎች ጠፍተዋል �
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
 msgstr[0] "ከመጻፍ በኋላ፣ የስሙ ማሚቶ ከአንድ ጊዜ ፈንታ {count} ጊዜ መጣ።"
 msgstr[1] "ከመጻፍ በኋላ፣ የስሙ ማሚቶ ከአንድ ጊዜ ፈንታ {count} ጊዜ መጣ።"
 
@@ -864,7 +975,8 @@ msgstr "ከመጻፍ በኋላ፣ የስሙ ማሚቶ ከተላከው ጋር አ
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
 msgstr[0] "ከመጻፍ በኋላ፣ የቦታው መረጃ ከአንድ ጊዜ ፈንታ {count} ጊዜ መጣ።"
 msgstr[1] "ከመጻፍ በኋላ፣ የቦታው መረጃ ከአንድ ጊዜ ፈንታ {count} ጊዜ መጣ።"
 
@@ -883,8 +995,12 @@ msgstr "በማወዳደር ላይ"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "የምትኬ {backup} ቦታ {slot} ከፔዳሉ ይለያል ነገር ግን እንዳለ መጻፍ አይቻልም ({error})። ምንም አልተጻፈም።"
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"የምትኬ {backup} ቦታ {slot} ከፔዳሉ ይለያል ነገር ግን እንዳለ መጻፍ አይቻልም ({error})። ምንም "
+"አልተጻፈም።"
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -892,7 +1008,8 @@ msgstr "በመመለስ ላይ"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
 msgstr "ቦታ {requested} ከተጠየቀ በኋላ ፔዳሉ ቦታ {announced}ን ያውጃል።"
 
 #: src/optima_air/device.py
@@ -904,6 +1021,18 @@ msgstr "ለሠንጠረዥ {table} መጻፍ ከፔዳሉ ምንም ማሚቶ �
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "የሠንጠረዥ {table} ማሚቶ ከተላከው ይለያል።"
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "ቅድመ ዝግጅት {preset} ንቁ ነው: አጠቃላይ ቅንብሮች የሚቀየሩት በMANUAL ብቻ ነው። ምንም አልተላከም።"
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "ፔዳሉ ለ{name} በ{requested} ፈንታ {retained} አቆየ።"
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1076,13 +1205,15 @@ msgstr "ይህ ምትኬ ጥቅም ላይ ሊውል አይችልም: {error}"
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
 msgstr[0] "የፔዳሉ {count} ቦታ ወደዚህ ምትኬ ሁኔታ ይመለስ?"
 msgstr[1] "የፔዳሉ {count} ቦታዎች ወደዚህ ምትኬ ሁኔታ ይመለሱ?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
 msgstr "የፔዳሉ ቦታ {slot} ወደዚህ ምትኬ (“{name}”) ሁኔታ ይመለስ?"
 
 #: src/optima_air/gui/dialogues.py
@@ -1090,8 +1221,12 @@ msgstr "የፔዳሉ ቦታ {slot} ወደዚህ ምትኬ (“{name}”) ሁኔ�
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}።\n\nከምትኬው የሚለየው ቦታ ብቻ ይጻፋል፣ የአሁኑ ይዘቱም ልክ ከዚያ በፊት ምትኬ ይወሰድለታል።"
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}።\n"
+"\n"
+"ከምትኬው የሚለየው ቦታ ብቻ ይጻፋል፣ የአሁኑ ይዘቱም ልክ ከዚያ በፊት ምትኬ ይወሰድለታል።"
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1192,18 +1327,28 @@ msgstr "እንደ WAV ላክ"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "መልሶ ማግኘት ተጠናቋል። የተጻፉ እና እንደገና ሲነበቡ ተመሳሳይ የሆኑ ቦታዎች: {rewritten}። ቅንብሮች ብቻ: {settings}። አስቀድሞ ከምትኬው ጋር ተመሳሳይ የሆኑ: {unchanged}።"
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"መልሶ ማግኘት ተጠናቋል። የተጻፉ እና እንደገና ሲነበቡ ተመሳሳይ የሆኑ ቦታዎች: {rewritten}። ቅንብሮች ብቻ: "
+"{settings}። አስቀድሞ ከምትኬው ጋር ተመሳሳይ የሆኑ: {unchanged}።"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
 msgstr "ቦታ {slot}: ከተቋረጠው መጻፍ በኋላ፣ አሁንም ከዚህ በፊት የያዘውን ይዟል። ምንም የሚደረግ ነገር የለም።"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "ቦታ {slot}: ከተቋረጠው መጻፍ በኋላ፣ አሮጌውንም አዲሱንም ይዘት አልያዘም። እስኪስተካከል ድረስ፣ መጻፍ የሚቻልበት ብቸኛው ቦታ እሱ ነው።"
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"ቦታ {slot}: ከተቋረጠው መጻፍ በኋላ፣ አሮጌውንም አዲሱንም ይዘት አልያዘም። እስኪስተካከል ድረስ፣ መጻፍ የሚቻልበት "
+"ብቸኛው ቦታ እሱ ነው።"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1212,8 +1357,11 @@ msgstr "ቦታ {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "ቦታ {slot}: “{name}” ተጻፈ እና እንደገና ሲነበብ ተመሳሳይ ሆነ። ቀዳሚው ይዘት በ{backup} ውስጥ ተምትኳል"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"ቦታ {slot}: “{name}” ተጻፈ እና እንደገና ሲነበብ ተመሳሳይ ሆነ። ቀዳሚው ይዘት በ{backup} ውስጥ ተምትኳል"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1222,8 +1370,12 @@ msgstr "ቦታ {slot}ን በመጻፍ ላይ…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "ቦታ {slot}ን መጻፍ አልተሳካም: {reason} ፔዳሉ ለ{seconds} ሰከንድ ብቻውን ይተዋል፣ ከዚያ የቦታው ሁኔታ ይረጋገጣል።"
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"ቦታ {slot}ን መጻፍ አልተሳካም: {reason} ፔዳሉ ለ{seconds} ሰከንድ ብቻውን ይተዋል፣ ከዚያ የቦታው ሁኔታ "
+"ይረጋገጣል።"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1232,8 +1384,12 @@ msgstr "ምትኬው አልተሳካም: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "መልሶ ማግኘት ቆሟል: {reason} ቀደም ሲል የተስተናገዱት ቦታዎች ሥርዓት ላይ ናቸው፤ የፔዳሉ ሁኔታ እንደገና ይነበባል።"
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"መልሶ ማግኘት ቆሟል: {reason} ቀደም ሲል የተስተናገዱት ቦታዎች ሥርዓት ላይ ናቸው፤ የፔዳሉ ሁኔታ እንደገና "
+"ይነበባል።"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1246,7 +1402,8 @@ msgid "Disconnected: {reason}"
 msgstr "ተቋርጧል: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
 msgstr "ማስጠንቀቂያ: ፔዳሉ ያወጀው መለያ ከተነበበው ውሂብ ጋር አይዛመድም።"
 
 #: src/optima_air/gui/travail.py
@@ -1288,13 +1445,20 @@ msgstr "የ{rate} Hz የናሙና መጠን: ፋይሉ ወደ {target} kHz በ�
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "የፋይሉ ርዝመት {duration} ms ነው: የመጀመሪያዎቹ {count} ናሙናዎች ({limit} ms) ብቻ ይቀራሉ።"
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"የፋይሉ ርዝመት {duration} ms ነው: የመጀመሪያዎቹ {count} ናሙናዎች ({limit} ms) ብቻ ይቀራሉ።"
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "ፔዳሉ የመጀመሪያዎቹን {count} ናሙናዎች ({limit} ms) ብቻ ያጫውታል: የዚህ IR ቀሪ ክፍል ይቀመጣል ግን አይሰማም።"
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"ፔዳሉ የመጀመሪያዎቹን {count} ናሙናዎች ({limit} ms) ብቻ ያጫውታል: የዚህ IR ቀሪ ክፍል ይቀመጣል ግን "
+"አይሰማም።"
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1308,8 +1472,13 @@ msgstr "{file}ን መመጠን ከተንሳፋፊ ነጥብ ቁጥሮች ክል�
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "ከመመጠን በኋላ፣ IR ወደ {peak} ከፍታ ይደርሳል (የተለመዱ IRዎች ከ10 በታች ይቆያሉ): ፋይሉ በ400 Hz እና 3 kHz መካከል በጣም ጥልቅ ጉድጓድ አለው፣ የውጤቱ ደረጃም በጣም ከፍተኛ ሊሆን ይችላል።"
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"ከመመጠን በኋላ፣ IR ወደ {peak} ከፍታ ይደርሳል (የተለመዱ IRዎች ከ10 በታች ይቆያሉ): ፋይሉ በ400 Hz እና "
+"3 kHz መካከል በጣም ጥልቅ ጉድጓድ አለው፣ የውጤቱ ደረጃም በጣም ከፍተኛ ሊሆን ይችላል።"
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1512,7 +1681,9 @@ msgstr "የውሂብ ብሎክ: ከIR {size} ባይቶች ባሻገር ዜሮ �
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
 msgstr "መለያ {value} ከ0..{max} ውጭ ነው: ቢት 31 ለፋብሪካ IRዎች የተጠበቀ ነው፣ ገና ያልተከፈተ ተግባር"
 
 #: src/optima_air/messages_emission.py
@@ -1675,7 +1846,8 @@ msgstr "ያልተጠበቀ የስሪት መልስ: {error}"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
 msgstr "ትዕዛዝ {command}: የቦታ መረጃ የሚይዙት 0x5c (የመረጃ ንባብ) እና 0x5b (የስም ማሚቶ) ብቻ ናቸው"
 
 #: src/optima_air/messages_reception.py
@@ -1821,7 +1993,9 @@ msgstr "የማይነበብ የሙከራ መዝገብ: {file} ({error})"
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
 msgstr "የሙከራ መዝገቡ በሌላ ሂደት ተቆልፏል ({file}): ሌላኛው ትዕዛዝ ከተጠናቀቀ በኋላ እንደገና ይሞክሩ።"
 
 #: src/optima_air/registre.py
@@ -1847,11 +2021,13 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "ፔዳሉ አስቀድሞ በሌላ የoptima-air ምሳሌ ጥቅም ላይ ነው።"
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "መቆለፊያው አስቀድሞ ተለቋል: ከአሁን በኋላ ለወደብ ሊሰጥ አይችልም።"
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
 msgstr "ይህ መቆለፊያ አስቀድሞ የአንድ ወደብ ነው: ለሁለተኛ ወደብ ሊሰጥ አይችልም።"
 
 #: src/optima_air/transport.py
@@ -1880,7 +2056,9 @@ msgstr "ወደብ {port} የለም።"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
 msgstr "ወደ {port} መድረስ ተከልክሏል። በ“audio” ቡድን ውስጥ መሆንዎን ያረጋግጡ (ትዕዛዝ: id)።"
 
 #: src/optima_air/transport.py
@@ -1914,8 +2092,12 @@ msgstr "ወደ ወደብ {port} መጻፍ አልተሳካም: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "ወደብ {port}ን ማጽዳት በተከታታይ {count} ጊዜ ተቋርጧል: መልዕክቱ ለከርነሉ ተሰጥቷል፣ ግን መውጣቱን መጠበቅ አልተቻለም።"
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"ወደብ {port}ን ማጽዳት በተከታታይ {count} ጊዜ ተቋርጧል: መልዕክቱ ለከርነሉ ተሰጥቷል፣ ግን መውጣቱን መጠበቅ "
+"አልተቻለም።"
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1933,8 +2115,11 @@ msgstr "ከወደብ {port} ማንበብ አልተሳካም: {error}"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "ወደብ {port} የግቤቱን ሁኔታ አያሳውቅም ({error}): የባይት መጥፋትን መለየት አይቻልም፣ እዚህ ላይ ይቆማል።"
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"ወደብ {port} የግቤቱን ሁኔታ አያሳውቅም ({error}): የባይት መጥፋትን መለየት አይቻልም፣ እዚህ ላይ ይቆማል።"
 
 #: src/optima_air/transport.py
 #, python-brace-format

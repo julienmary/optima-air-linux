@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: optima-air\n"
 "Report-Msgid-Bugs-To: https://github.com/julienmary/optima-air-linux/issues\n"
-"POT-Creation-Date: 2026-11-27 08:32+0100\n"
+"POT-Creation-Date: 2026-12-13 12:39+0100\n"
 "PO-Revision-Date: 2026-11-27 08:32+0100\n"
 "Last-Translator: Machine translation, not reviewed\n"
 "Language-Team: none\n"
@@ -78,7 +78,9 @@ msgstr "རྒྱབ་ཉར་གྱི་མིང་ “{name}” འདི�
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "reason “{reason}” differs from the one of the backup {name}, reason “{expected}”"
+msgid ""
+"reason “{reason}” differs from the one of the backup {name}, reason "
+"“{expected}”"
 msgstr "རྒྱུ་མཚན་ “{reason}” འདི་ རྒྱབ་ཉར་ {name} གི་རྒྱུ་མཚན་ “{expected}” ལས་ཁྱད་པར་ཨིན།"
 
 #: src/optima_air/archives.py
@@ -104,7 +106,8 @@ msgstr "{field}: ཚེས་གྲངས་དགོཔ་ད་ {type} ཐོ�
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "{field} must carry a time zone (for example datetime.now().astimezone())"
+msgid ""
+"{field} must carry a time zone (for example datetime.now().astimezone())"
 msgstr "{field} ལུ་ དུས་ཚོད་ཁོངས་ཡོད་དགོ (དཔེར་ན་ datetime.now().astimezone())"
 
 #: src/optima_air/archives.py
@@ -139,8 +142,12 @@ msgstr "IR གཅིག་ནི་ བཱའིཊ་ {expected} ཨིན་�
 
 #: src/optima_air/archives.py
 #, python-brace-format
-msgid "slot {slot} already backed up in {backup}: a backup is written only once, make a new backup."
-msgstr "སློཊ་ {slot} འདི་ {backup} ནང་ རྒྱབ་ཉར་འབད་ཡོདཔ་ཨིན: རྒྱབ་ཉར་ཅིག་ གནས་ཚར་གཅིག་རྐྱངམ་ཅིག་ འབྲི་ཨིན་པས། རྒྱབ་ཉར་གསརཔ་ཅིག་བཟོ།"
+msgid ""
+"slot {slot} already backed up in {backup}: a backup is written only once, "
+"make a new backup."
+msgstr ""
+"སློཊ་ {slot} འདི་ {backup} ནང་ རྒྱབ་ཉར་འབད་ཡོདཔ་ཨིན: རྒྱབ་ཉར་ཅིག་ གནས་ཚར་གཅིག་རྐྱངམ་ཅིག་ "
+"འབྲི་ཨིན་པས། རྒྱབ་ཉར་གསརཔ་ཅིག་བཟོ།"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -166,7 +173,8 @@ msgstr "བརྡ་རྟགས་རྩིས་མ་ཚུགས: {error}"
 #: src/optima_air/archives.py
 #, python-brace-format
 msgid "Slot record altered or damaged: {file} (wrong seal)"
-msgstr "སློཊ་ཟིན་བྲིས་འདི་ བསྒྱུར་བཅོས་འབད་ཡོདཔ་ཡང་ན་ གནོད་པ་ཐོན་ཡོདཔ་ཨིན: {file} (བརྡ་རྟགས་ཐོན་ཅི།)"
+msgstr ""
+"སློཊ་ཟིན་བྲིས་འདི་ བསྒྱུར་བཅོས་འབད་ཡོདཔ་ཡང་ན་ གནོད་པ་ཐོན་ཡོདཔ་ཨིན: {file} (བརྡ་རྟགས་ཐོན་ཅི།)"
 
 #: src/optima_air/archives.py
 #, python-brace-format
@@ -251,8 +259,12 @@ msgstr "“{text}” འདི་ སློཊ་ཨང་མེན།"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: the pedal is left alone for another {seconds} s. Then run: optima-air resume"
-msgstr "སློཊ་ {slot} ལུ་ འབྲི་ནི་ བར་ཆད་ཐོན་ཅི། པེ་ཌལ་འདི་ སྐར་ཆ་ {seconds} ལྷག་དོན་ལུ་ རྐྱངམ་ཅིག་བཞག་འོང་། དེ་ལས་ གཡོག་བཀོལ་: optima-air resume"
+msgid ""
+"A write to slot {slot} was interrupted: the pedal is left alone for another "
+"{seconds} s. Then run: optima-air resume"
+msgstr ""
+"སློཊ་ {slot} ལུ་ འབྲི་ནི་ བར་ཆད་ཐོན་ཅི། པེ་ཌལ་འདི་ སྐར་ཆ་ {seconds} ལྷག་དོན་ལུ་ རྐྱངམ་ཅིག་བཞག་"
+"འོང་། དེ་ལས་ གཡོག་བཀོལ་: optima-air resume"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -303,6 +315,41 @@ msgid "Preamp: off"
 msgstr "པྲི་ཨམ་པ་: ཁ་བསྡམས་"
 
 #: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is not a whole number from 0 to 100"
+msgstr "{name}: “{value}” འདི་ 0 ལས་ 100 ཚུན་གྱི་ ཧྲིལ་གྲངས་མེན།"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "routing: “{value}” is not one of {choices}"
+msgstr "routing: “{value}” འདི་ {choices} ལས་ གཅིག་མེན།"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "{name}: “{value}” is neither on nor off"
+msgstr "{name}: “{value}” འདི་ on ཡང་ off ཡང་ མེན།"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} dB"
+msgstr "{value} dB"
+
+#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
+#, python-brace-format
+msgid "{value} Hz"
+msgstr "{value} Hz"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Slot {slot}: {setting} {value} ({physical})"
+msgstr "སློཊ་ {slot}: {setting} {value} ({physical})"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "Active slot: {slot} “{name}”"
+msgstr "ལཱ་འབད་བའི་སློཊ་: {slot} “{name}”"
+
+#: src/optima_air/cli.py
 msgid "Name"
 msgstr "མིང་།"
 
@@ -322,20 +369,15 @@ msgstr "ལོ་ཀཊ།"
 msgid "High cut"
 msgstr "ཧའི་ཀཊ།"
 
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} dB"
-msgstr "{value} dB"
-
-#: src/optima_air/cli.py src/optima_air/gui/fenetre.py
-#, python-brace-format
-msgid "{value} Hz"
-msgstr "{value} Hz"
-
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced by the pedal ({announced}) does not match the data read ({computed}), even after reading again. The backup is made anyway."
-msgstr "ཉེན་བརྡ་: པེ་ཌལ་གྱིས་གསལ་བསྒྲགས་འབད་མི་ངོས་འཛིན་ ({announced}) འདི་ ལོག་ཀློག་པའི་ཤུལ་ལུ་ཡང་ ཀློག་མི་གཞི་གྲངས་ ({computed}) དང་ མི་མཐུན། དེ་འབདཝ་ད་ རྒྱབ་ཉར་འབད་འོང་།"
+msgid ""
+"Warning: the identifier announced by the pedal ({announced}) does not match "
+"the data read ({computed}), even after reading again. The backup is made "
+"anyway."
+msgstr ""
+"ཉེན་བརྡ་: པེ་ཌལ་གྱིས་གསལ་བསྒྲགས་འབད་མི་ངོས་འཛིན་ ({announced}) འདི་ ལོག་ཀློག་པའི་ཤུལ་ལུ་ཡང་ "
+"ཀློག་མི་གཞི་གྲངས་ ({computed}) དང་ མི་མཐུན། དེ་འབདཝ་ད་ རྒྱབ་ཉར་འབད་འོང་།"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -483,8 +525,12 @@ msgstr "ཀློག་དོ: {total} ལས་ {done}…"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Warning: the identifier announced for slot {slot} does not match the data read, even after reading again. It is backed up anyway."
-msgstr "ཉེན་བརྡ་: སློཊ་ {slot} གི་དོན་ལུ་ གསལ་བསྒྲགས་འབད་མི་ངོས་འཛིན་འདི་ ལོག་ཀློག་པའི་ཤུལ་ལུ་ཡང་ ཀློག་མི་གཞི་གྲངས་དང་ མི་མཐུན། དེ་འབདཝ་ད་ རྒྱབ་ཉར་འབད་འོང་།"
+msgid ""
+"Warning: the identifier announced for slot {slot} does not match the data "
+"read, even after reading again. It is backed up anyway."
+msgstr ""
+"ཉེན་བརྡ་: སློཊ་ {slot} གི་དོན་ལུ་ གསལ་བསྒྲགས་འབད་མི་ངོས་འཛིན་འདི་ ལོག་ཀློག་པའི་ཤུལ་ལུ་ཡང་ ཀློག་མི་"
+"གཞི་གྲངས་དང་ མི་མཐུན། དེ་འབདཝ་ད་ རྒྱབ་ཉར་འབད་འོང་།"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -516,9 +562,15 @@ msgstr "--name འདི་ སློཊ་གཅིག་རྐྱངམ་ཅ�
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Put the pedal back to the state of the backup {backup} ({count} slot)? Only the slots that differ will be rewritten, after their content is backed up."
-msgid_plural "Put the pedal back to the state of the backup {backup} ({count} slots)? Only the slots that differ will be rewritten, after their content is backed up."
-msgstr[0] "པེ་ཌལ་འདི་ རྒྱབ་ཉར་ {backup} གི་གནས་སྟངས་ (སློཊ་ {count}) ལུ་ ལོག་སྤྲོད་ནི་ཨིན་ན? ཁྱད་པར་ཡོད་པའི་སློཊ་ཚུ་རྐྱངམ་ཅིག་ ཁོང་གི་ནང་དོན་རྒྱབ་ཉར་འབད་ཞིནམ་ལས་ ལོག་འབྲི་འོང་།"
+msgid ""
+"Put the pedal back to the state of the backup {backup} ({count} slot)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgid_plural ""
+"Put the pedal back to the state of the backup {backup} ({count} slots)? Only "
+"the slots that differ will be rewritten, after their content is backed up."
+msgstr[0] ""
+"པེ་ཌལ་འདི་ རྒྱབ་ཉར་ {backup} གི་གནས་སྟངས་ (སློཊ་ {count}) ལུ་ ལོག་སྤྲོད་ནི་ཨིན་ན? ཁྱད་པར་ཡོད་"
+"པའི་སློཊ་ཚུ་རྐྱངམ་ཅིག་ ཁོང་གི་ནང་དོན་རྒྱབ་ཉར་འབད་ཞིནམ་ལས་ ལོག་འབྲི་འོང་།"
 
 #: src/optima_air/cli.py src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -543,12 +595,14 @@ msgstr "རྒྱབ་ཉར་དང་ ཧེ་མ་ལས་ཅོག་�
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Rewrite slot {slot} “{current}” from the backup {backup} (“{name}”)?"
-msgstr "སློཊ་ {slot} “{current}” འདི་ རྒྱབ་ཉར་ {backup} (“{name}”) ལས་ ལོག་འབྲི་ནི་ཨིན་ན?"
+msgstr ""
+"སློཊ་ {slot} “{current}” འདི་ རྒྱབ་ཉར་ {backup} (“{name}”) ལས་ ལོག་འབྲི་ནི་ཨིན་ན?"
 
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot} restored from {backup}, then read back identical."
-msgstr "སློཊ་ {slot} འདི་ {backup} ལས་ སླར་གསོ་འབད་ཅི། དེ་ལས་ ལོག་ཀློག་པའི་སྐབས་ ཅོག་འཐདཔ་ཨིན།"
+msgstr ""
+"སློཊ་ {slot} འདི་ {backup} ལས་ སླར་གསོ་འབད་ཅི། དེ་ལས་ ལོག་ཀློག་པའི་སྐབས་ ཅོག་འཐདཔ་ཨིན།"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -567,12 +621,17 @@ msgstr "སློཊ་ {slot}: བར་ཆད་ཐོན་པའི་འབ
 #: src/optima_air/cli.py
 #, python-brace-format
 msgid "Slot {slot}: it still holds what it held before. Nothing to do."
-msgstr "སློཊ་ {slot}: འདི་ནང་ ད་ལྟོ་ཡང་ སྔོན་མ་ལས་ཡོད་མི་ཅོག་འཐདཔ་ཡོདཔ་ཨིན། འབད་དགོཔ་ཅི་ཡང་མེདཔ།"
+msgstr ""
+"སློཊ་ {slot}: འདི་ནང་ ད་ལྟོ་ཡང་ སྔོན་མ་ལས་ཡོད་མི་ཅོག་འཐདཔ་ཡོདཔ་ཨིན། འབད་དགོཔ་ཅི་ཡང་མེདཔ།"
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "Slot {slot}: its content is neither the old nor the new one. To put it back as it was: optima-air restore {backup} {slot}"
-msgstr "སློཊ་ {slot}: འདི་གི་ནང་དོན་འདི་ རྙིངམ་ཡང་མེན་ གསརཔ་ཡང་མེན། སྔོན་མ་བཟུམ་སྦེ་ ལོག་བཞག་ནི་ལུ་: optima-air restore {backup} {slot}"
+msgid ""
+"Slot {slot}: its content is neither the old nor the new one. To put it back "
+"as it was: optima-air restore {backup} {slot}"
+msgstr ""
+"སློཊ་ {slot}: འདི་གི་ནང་དོན་འདི་ རྙིངམ་ཡང་མེན་ གསརཔ་ཡང་མེན། སྔོན་མ་བཟུམ་སྦེ་ ལོག་བཞག་ནི་ལུ་: "
+"optima-air restore {backup} {slot}"
 
 #: src/optima_air/cli.py
 msgid "allow more than reads on a firmware that was not verified"
@@ -606,6 +665,36 @@ msgstr "སྒོ་སྒྲིག་ཁ་ཕྱེ།"
 #: src/optima_air/cli.py
 msgid "firmware version, preset and settings"
 msgstr "ཕཱམ་ཝེར་ཐོན་རིམ་དང་ སྔོན་སྒྲིག་ སྒྲིག་བཀོད་ཚུ།"
+
+#: src/optima_air/cli.py
+msgid "print the state and the 23 slots as JSON"
+msgstr "གནས་སྟངས་དང་ སློཊ་ 23 JSON སྦེ་ དཔར་བསྐྲུན་འབད།"
+
+#: src/optima_air/cli.py
+msgid "change a setting of the pedal (MANUAL only)"
+msgstr "པེ་ཌལ་གྱི་སྒྲིག་བཀོད་ཅིག་ བསྒྱུར། (MANUAL ནང་རྐྱངམ་ཅིག་)"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "one of: {names}"
+msgstr "འདི་ཚུ་ལས་ གཅིག: {names}"
+
+#: src/optima_air/cli.py
+#, python-brace-format
+msgid "0 to 100; routing: {routings}; ir, preamp: on or off"
+msgstr "0 ལས་ 100 ཚུན།; routing: {routings}; ir, preamp: on ཡང་ན་ off"
+
+#: src/optima_air/cli.py
+msgid "change the volume, low cut or high cut of a slot"
+msgstr "སློཊ་ཅིག་གི་སྒྲ་ཚད་ ལོ་ཀཊ་ ཡང་ན་ ཧའི་ཀཊ་ བསྒྱུར།"
+
+#: src/optima_air/cli.py
+msgid "0 to 100"
+msgstr "0 ལས་ 100 ཚུན།"
+
+#: src/optima_air/cli.py
+msgid "make a slot the active one (MANUAL only)"
+msgstr "སློཊ་ཅིག་ ལཱ་འབད་མི་བཟོ། (MANUAL ནང་རྐྱངམ་ཅིག་)"
 
 #: src/optima_air/cli.py
 msgid "the 23 IR slots"
@@ -686,8 +775,12 @@ msgstr "ཚོད་ལྟའི་ལས་འགན་ཚུའི་དེབ
 
 #: src/optima_air/cli.py
 #, python-brace-format
-msgid "A write to slot {slot} was left unfinished. The pedal is left alone for a while; then run: optima-air resume"
-msgstr "སློཊ་ {slot} ལུ་ འབྲི་ནི་ཚར་མ་སོངས་པར་ལུས་ཡོད། པེ་ཌལ་འདི་ དུས་ཡུན་ཚད་ཅིག་ རྐྱངམ་ཅིག་བཞག་འོང་། དེ་ལས་ གཡོག་བཀོལ་: optima-air resume"
+msgid ""
+"A write to slot {slot} was left unfinished. The pedal is left alone for a "
+"while; then run: optima-air resume"
+msgstr ""
+"སློཊ་ {slot} ལུ་ འབྲི་ནི་ཚར་མ་སོངས་པར་ལུས་ཡོད། པེ་ཌལ་འདི་ དུས་ཡུན་ཚད་ཅིག་ རྐྱངམ་ཅིག་བཞག་འོང་། "
+"དེ་ལས་ གཡོག་བཀོལ་: optima-air resume"
 
 #: src/optima_air/cli.py
 #, python-brace-format
@@ -705,8 +798,12 @@ msgstr "བཱའིཊ་ {byte} འདི་ བིཊ་ 7 གི་ཕྱི
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than 6"
-msgstr "བིཊ་ 7 གི་བཱའིཊ་ {count} གིས་ བིཊ་བཀང་ {bits} ལུས་སྡོད་དོ། enc7 གིས་ 6 ལས་ལྷག་པ་ཅིག་ ནམ་ཡང་མི་བཟོ།"
+msgid ""
+"{count} 7-bit bytes leave {bits} padding bits, enc7 never produces more than "
+"6"
+msgstr ""
+"བིཊ་ 7 གི་བཱའིཊ་ {count} གིས་ བིཊ་བཀང་ {bits} ལུས་སྡོད་དོ། enc7 གིས་ 6 ལས་ལྷག་པ་ཅིག་ ནམ་"
+"ཡང་མི་བཟོ།"
 
 #: src/optima_air/codec.py
 msgid "non-zero padding bits at the end of a 7-bit stream"
@@ -719,8 +816,12 @@ msgstr "སྡེབ་ཚན་ཅིག་ནི་ བཱའིཊ་ {expect
 
 #: src/optima_air/codec.py
 #, python-brace-format
-msgid "block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never seen on the pedal, refused until verified"
-msgstr "སྡེབ་ཚན་བསོམས་ {sum} ({hex}) འདི་ བརྒྱུད་སྐུར་འབད་མི་བིཊ་ 14 ལས་བརྒལ་ཡོད (ཆེ་ཤོས་ {max}): པེ་ཌལ་གུ་ ནམ་ཡང་མ་མཐོང་། བདེན་དཔྱད་མ་འབད་ཚུན་ བཀག་ཡོད།"
+msgid ""
+"block sum {sum} ({hex}) beyond the 14 transmitted bits (max {max}): never "
+"seen on the pedal, refused until verified"
+msgstr ""
+"སྡེབ་ཚན་བསོམས་ {sum} ({hex}) འདི་ བརྒྱུད་སྐུར་འབད་མི་བིཊ་ 14 ལས་བརྒལ་ཡོད (ཆེ་ཤོས་ {max}): པེ་"
+"ཌལ་གུ་ ནམ་ཡང་མ་མཐོང་། བདེན་དཔྱད་མ་འབད་ཚུན་ བཀག་ཡོད།"
 
 #: src/optima_air/codec.py
 #, python-brace-format
@@ -761,13 +862,19 @@ msgstr "བིཊ་ 28 གི་བསོམས་ནང་ བཱའིཊ་ 
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write was interrupted: the pedal is left alone for another {seconds} s."
-msgstr "འབྲི་ནི་ཅིག་ལུ་ བར་ཆད་ཐོན་ཅི། པེ་ཌལ་འདི་ སྐར་ཆ་ {seconds} ལྷག་དོན་ལུ་ རྐྱངམ་ཅིག་བཞག་འོང་།"
+msgid ""
+"A write was interrupted: the pedal is left alone for another {seconds} s."
+msgstr ""
+"འབྲི་ནི་ཅིག་ལུ་ བར་ཆད་ཐོན་ཅི། པེ་ཌལ་འདི་ སྐར་ཆ་ {seconds} ལྷག་དོན་ལུ་ རྐྱངམ་ཅིག་བཞག་འོང་།"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}”: a write message can only be sent by a complete slot write (backup, journal, read back)."
-msgstr "“{message}”: འབྲི་ནིའི་འཕྲིན་དོན་འདི་ སློཊ་འབྲི་ནི་ཆ་ཚང་ (རྒྱབ་ཉར་ ཉིན་ཐོ་ ལོག་ཀློག) གིས་རྐྱངམ་ཅིག་ བཏང་ཚུགས།"
+msgid ""
+"“{message}”: a write message can only be sent by a complete slot write "
+"(backup, journal, read back)."
+msgstr ""
+"“{message}”: འབྲི་ནིའི་འཕྲིན་དོན་འདི་ སློཊ་འབྲི་ནི་ཆ་ཚང་ (རྒྱབ་ཉར་ ཉིན་ཐོ་ ལོག་ཀློག) གིས་རྐྱངམ་ཅིག་ "
+"བཏང་ཚུགས།"
 
 #: src/optima_air/device.py
 msgid "The firmware version has not been read yet: only reads are allowed."
@@ -775,13 +882,21 @@ msgstr "ཕཱམ་ཝེར་ཐོན་རིམ་འདི་ ད་ལ�
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Unknown firmware {found} (protocol verified on {verified}): only reads are allowed."
-msgstr "ཕཱམ་ཝེར་ {found} ངོ་མ་ཤེསཔ (ཐབས་ལམ་འདི་ {verified} གུ་ བདེན་དཔྱད་འབད་ཡི): ཀློག་ནི་རྐྱངམ་ཅིག་ ཆོག་ཐམ་ཡོད།"
+msgid ""
+"Unknown firmware {found} (protocol verified on {verified}): only reads are "
+"allowed."
+msgstr ""
+"ཕཱམ་ཝེར་ {found} ངོ་མ་ཤེསཔ (ཐབས་ལམ་འདི་ {verified} གུ་ བདེན་དཔྱད་འབད་ཡི): ཀློག་ནི་རྐྱངམ་"
+"ཅིག་ ཆོག་ཐམ་ཡོད།"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "“{message}” is a trial function (“{function}”), not yet validated on the pedal."
-msgstr "“{message}” འདི་ ཚོད་ལྟའི་ལས་འགན་ (“{function}”) ཨིན། པེ་ཌལ་གུ་ ད་ལྟོ་ཚུན་ བདེན་དཔྱད་མ་འབད་བས།"
+msgid ""
+"“{message}” is a trial function (“{function}”), not yet validated on the "
+"pedal."
+msgstr ""
+"“{message}” འདི་ ཚོད་ལྟའི་ལས་འགན་ (“{function}”) ཨིན། པེ་ཌལ་གུ་ ད་ལྟོ་ཚུན་ བདེན་དཔྱད་མ་"
+"འབད་བས།"
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -809,16 +924,26 @@ msgstr "སློཊ་ {slot} གི་ཀློག་ནི་གཉིས་�
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: wait another {seconds} s before sending anything."
-msgstr "སློཊ་ {slot} ལུ་ འབྲི་ནི་ བར་ཆད་ཐོན་ཅི། ག་ཅི་བཏང་ནི་གི་ཧེ་མར་ སྐར་ཆ་ {seconds} ལྷག་དོན་ལུ་ སྒུག།"
+msgid ""
+"A write to slot {slot} was interrupted: wait another {seconds} s before "
+"sending anything."
+msgstr ""
+"སློཊ་ {slot} ལུ་ འབྲི་ནི་ བར་ཆད་ཐོན་ཅི། ག་ཅི་བཏང་ནི་གི་ཧེ་མར་ སྐར་ཆ་ {seconds} ལྷག་དོན་ལུ་ "
+"སྒུག།"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "A write to slot {slot} was interrupted: until that slot is put right, it is the only one that can be written."
-msgstr "སློཊ་ {slot} ལུ་ འབྲི་ནི་ བར་ཆད་ཐོན་ཅི། སློཊ་དེ་ ཐབས་ཚུལ་མ་བསྒྲིགས་ཚུན་ འབྲི་ཚུགས་མི་འདི་ ཁོ་རྐྱངམ་ཅིག་ཨིན།"
+msgid ""
+"A write to slot {slot} was interrupted: until that slot is put right, it is "
+"the only one that can be written."
+msgstr ""
+"སློཊ་ {slot} ལུ་ འབྲི་ནི་ བར་ཆད་ཐོན་ཅི། སློཊ་དེ་ ཐབས་ཚུལ་མ་བསྒྲིགས་ཚུན་ འབྲི་ཚུགས་མི་འདི་ ཁོ་རྐྱངམ་"
+"ཅིག་ཨིན།"
 
 #: src/optima_air/device.py
-msgid "Write refused: the firmware has not been read, or is not the one the protocol was verified on."
+msgid ""
+"Write refused: the firmware has not been read, or is not the one the "
+"protocol was verified on."
 msgstr "འབྲི་ནི་བཀག་ཅི། ཕཱམ་ཝེར་ མ་ཀློག་པ་ ཡང་ན་ ཐབས་ལམ་བདེན་དཔྱད་འབད་མི་ཕཱམ་ཝེར་མེན།"
 
 #: src/optima_air/device.py
@@ -848,7 +973,8 @@ msgstr "མགོ་ཡིག་དང་ མཇུག་ཡིག་གི་�
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the name echo came {count} time instead of once."
-msgid_plural "After the write, the name echo came {count} times instead of once."
+msgid_plural ""
+"After the write, the name echo came {count} times instead of once."
 msgstr[0] "འབྲི་ཚར་བའི་ཤུལ་ལུ་ མིང་གི་སྒྲ་ག་ཡོ་འདི་ ཚར་གཅིག་གི་ཚབ་ལུ་ ཚར་ {count} འབྱུང་ཅི།"
 
 #: src/optima_air/device.py
@@ -858,7 +984,8 @@ msgstr "འབྲི་ཚར་བའི་ཤུལ་ལུ་ མིང་�
 #: src/optima_air/device.py
 #, python-brace-format
 msgid "After the write, the slot info came {count} time instead of once."
-msgid_plural "After the write, the slot info came {count} times instead of once."
+msgid_plural ""
+"After the write, the slot info came {count} times instead of once."
 msgstr[0] "འབྲི་ཚར་བའི་ཤུལ་ལུ་ སློཊ་གྱི་ཆ་འཕྲིན་འདི་ ཚར་གཅིག་གི་ཚབ་ལུ་ ཚར་ {count} འབྱུང་ཅི།"
 
 #: src/optima_air/device.py
@@ -876,8 +1003,12 @@ msgstr "ག་བསྡུར་འབད་དོ"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "Slot {slot} of the backup {backup} differs from the pedal but cannot be rewritten as it is ({error}). Nothing was written."
-msgstr "རྒྱབ་ཉར་ {backup} གི་སློཊ་ {slot} འདི་ པེ་ཌལ་ལས་ཁྱད་པར་ཨིན་རུང་ ད་ལྟོ་ཡོད་མི་བཟུམ་སྦེ་ ལོག་འབྲི་མ་ཚུགས ({error})། ཅི་ཡང་འབྲི་མ་སོངས།"
+msgid ""
+"Slot {slot} of the backup {backup} differs from the pedal but cannot be "
+"rewritten as it is ({error}). Nothing was written."
+msgstr ""
+"རྒྱབ་ཉར་ {backup} གི་སློཊ་ {slot} འདི་ པེ་ཌལ་ལས་ཁྱད་པར་ཨིན་རུང་ ད་ལྟོ་ཡོད་མི་བཟུམ་སྦེ་ ལོག་འབྲི་"
+"མ་ཚུགས ({error})། ཅི་ཡང་འབྲི་མ་སོངས།"
 
 #: src/optima_air/device.py
 msgid "Restoring"
@@ -885,8 +1016,10 @@ msgstr "སླར་གསོ་འབད་དོ"
 
 #: src/optima_air/device.py
 #, python-brace-format
-msgid "The pedal announces slot {announced} after slot {requested} was requested."
-msgstr "སློཊ་ {requested} ལུ་ རེ་བ་བརྒྱབ་ཞིནམ་ལས་ པེ་ཌལ་གྱིས་ སློཊ་ {announced} གསལ་བསྒྲགས་འབདཝ་ཨིན།"
+msgid ""
+"The pedal announces slot {announced} after slot {requested} was requested."
+msgstr ""
+"སློཊ་ {requested} ལུ་ རེ་བ་བརྒྱབ་ཞིནམ་ལས་ པེ་ཌལ་གྱིས་ སློཊ་ {announced} གསལ་བསྒྲགས་འབདཝ་ཨིན།"
 
 #: src/optima_air/device.py
 #, python-brace-format
@@ -897,6 +1030,18 @@ msgstr "ཐིག་ཤོག་ {table} འབྲི་ནི་ལུ་ པ�
 #, python-brace-format
 msgid "The echo of table {table} differs from what was sent."
 msgstr "ཐིག་ཤོག་ {table} གི་སྒྲ་ག་ཡོ་འདི་ བཏང་མི་ལས་ཁྱད་པར་ཨིན།"
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid ""
+"Preset {preset} is active: global settings are only changed in MANUAL. "
+"Nothing was sent."
+msgstr "སྔོན་སྒྲིག་ {preset} འདི་ ལཱ་འབད་བའི་སྒང་ཨིན: ཡོངས་ཁྱབ་ཀྱི་སྒྲིག་བཀོད་ཚུ་ MANUAL ནང་རྐྱངམ་ཅིག་ བསྒྱུར་ཚུགསཔ་ཨིན། ཅི་ཡང་མ་བཏངམ་ཨིན།"
+
+#: src/optima_air/device.py
+#, python-brace-format
+msgid "The pedal retained {retained} for {name} instead of {requested}."
+msgstr "པེ་ཌལ་གྱིས་ {name} གི་དོན་ལུ་ {requested} མེན་པར་ {retained} བཞག་ཡི།"
 
 #: src/optima_air/disque.py src/optima_air/transport.py
 msgid "is a symbolic link"
@@ -1068,12 +1213,14 @@ msgstr "རྒྱབ་ཉར་འདི་ ལག་ལེན་འཐབ་�
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
 msgid "Put the {count} slot of the pedal back to the state of this backup?"
-msgid_plural "Put the {count} slots of the pedal back to the state of this backup?"
+msgid_plural ""
+"Put the {count} slots of the pedal back to the state of this backup?"
 msgstr[0] "པེ་ཌལ་གྱི་སློཊ་ {count} འདི་ རྒྱབ་ཉར་འདི་གི་གནས་སྟངས་ལུ་ ལོག་སྤྲོད་ནི་ཨིན་ན?"
 
 #: src/optima_air/gui/dialogues.py
 #, python-brace-format
-msgid "Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
+msgid ""
+"Put slot {slot} of the pedal back to the state of this backup (“{name}”)?"
 msgstr "པེ་ཌལ་གྱི་སློཊ་ {slot} འདི་ རྒྱབ་ཉར་འདི་ (“{name}”) གི་གནས་སྟངས་ལུ་ ལོག་སྤྲོད་ནི་ཨིན་ན?"
 
 #: src/optima_air/gui/dialogues.py
@@ -1081,8 +1228,13 @@ msgstr "པེ་ཌལ་གྱི་སློཊ་ {slot} འདི་ རྒ
 msgid ""
 "{backup}.\n"
 "\n"
-"Only a slot that differs from the backup is rewritten, and its current content is backed up just before."
-msgstr "{backup}།\n\nརྒྱབ་ཉར་ལས་ཁྱད་པར་ཡོད་པའི་སློཊ་རྐྱངམ་ཅིག་ ལོག་འབྲི་འོང་། དེ་གི་ད་ལྟོའི་ནང་དོན་འདི་ དེ་གི་ཧེ་མར་ རྒྱབ་ཉར་འབད་འོང་།"
+"Only a slot that differs from the backup is rewritten, and its current "
+"content is backed up just before."
+msgstr ""
+"{backup}།\n"
+"\n"
+"རྒྱབ་ཉར་ལས་ཁྱད་པར་ཡོད་པའི་སློཊ་རྐྱངམ་ཅིག་ ལོག་འབྲི་འོང་། དེ་གི་ད་ལྟོའི་ནང་དོན་འདི་ དེ་གི་ཧེ་མར་ རྒྱབ་"
+"ཉར་འབད་འོང་།"
 
 #: src/optima_air/gui/dialogues.py
 msgid "Restore"
@@ -1183,18 +1335,30 @@ msgstr "WAV སྦེ་ ཕྱིར་འདྲེན་འབད།"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Restore finished. Slots rewritten and read back identical: {rewritten}. Settings only: {settings}. Already identical to the backup: {unchanged}."
-msgstr "སླར་གསོ་མཇུག་བསྡུ་ཡོད། ལོག་འབྲིས་ཏེ་ ལོག་ཀློག་པའི་སྐབས་ ཅོག་འཐདཔ་ཨིན་མི་སློཊ་ཚུ་: {rewritten}། སྒྲིག་བཀོད་རྐྱངམ་ཅིག་: {settings}། རྒྱབ་ཉར་དང་ ཧེ་མ་ལས་ཅོག་འཐདཔ་ཨིན་མི་: {unchanged}།"
+msgid ""
+"Restore finished. Slots rewritten and read back identical: {rewritten}. "
+"Settings only: {settings}. Already identical to the backup: {unchanged}."
+msgstr ""
+"སླར་གསོ་མཇུག་བསྡུ་ཡོད། ལོག་འབྲིས་ཏེ་ ལོག་ཀློག་པའི་སྐབས་ ཅོག་འཐདཔ་ཨིན་མི་སློཊ་ཚུ་: {rewritten}། སྒྲིག་"
+"བཀོད་རྐྱངམ་ཅིག་: {settings}། རྒྱབ་ཉར་དང་ ཧེ་མ་ལས་ཅོག་འཐདཔ་ཨིན་མི་: {unchanged}།"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it still holds what it held before. Nothing to do."
-msgstr "སློཊ་ {slot}: བར་ཆད་ཐོན་པའི་འབྲི་ནིའི་ཤུལ་ལུ་ འདི་ནང་ ད་ལྟོ་ཡང་ སྔོན་མ་ལས་ཡོད་མི་ཅོག་འཐདཔ་ཡོདཔ་ཨིན། འབད་དགོཔ་ཅི་ཡང་མེདཔ།"
+msgid ""
+"Slot {slot}: after the interrupted write, it still holds what it held "
+"before. Nothing to do."
+msgstr ""
+"སློཊ་ {slot}: བར་ཆད་ཐོན་པའི་འབྲི་ནིའི་ཤུལ་ལུ་ འདི་ནང་ ད་ལྟོ་ཡང་ སྔོན་མ་ལས་ཡོད་མི་ཅོག་འཐདཔ་ཡོདཔ་"
+"ཨིན། འབད་དགོཔ་ཅི་ཡང་མེདཔ།"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: after the interrupted write, it holds neither the old nor the new content. Until it is put right, it is the only slot that can be written."
-msgstr "སློཊ་ {slot}: བར་ཆད་ཐོན་པའི་འབྲི་ནིའི་ཤུལ་ལུ་ འདི་ནང་ ནང་དོན་རྙིངམ་ཡང་མེན་ གསརཔ་ཡང་མེན། ཐབས་ཚུལ་མ་བསྒྲིགས་ཚུན་ འབྲི་ཚུགས་མི་སློཊ་འདི་ ཁོ་རྐྱངམ་ཅིག་ཨིན།"
+msgid ""
+"Slot {slot}: after the interrupted write, it holds neither the old nor the "
+"new content. Until it is put right, it is the only slot that can be written."
+msgstr ""
+"སློཊ་ {slot}: བར་ཆད་ཐོན་པའི་འབྲི་ནིའི་ཤུལ་ལུ་ འདི་ནང་ ནང་དོན་རྙིངམ་ཡང་མེན་ གསརཔ་ཡང་མེན། ཐབས་"
+"ཚུལ་མ་བསྒྲིགས་ཚུན་ འབྲི་ཚུགས་མི་སློཊ་འདི་ ཁོ་རྐྱངམ་ཅིག་ཨིན།"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1203,8 +1367,12 @@ msgstr "སློཊ་ {slot}: {name}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Slot {slot}: “{name}” written and read back identical. Previous content backed up in {backup}"
-msgstr "སློཊ་ {slot}: “{name}” འབྲིས་ཏེ་ ལོག་ཀློག་པའི་སྐབས་ ཅོག་འཐདཔ་ཨིན། སྔོན་མའི་ནང་དོན་འདི་ {backup} ནང་ རྒྱབ་ཉར་འབད་ཅི།"
+msgid ""
+"Slot {slot}: “{name}” written and read back identical. Previous content "
+"backed up in {backup}"
+msgstr ""
+"སློཊ་ {slot}: “{name}” འབྲིས་ཏེ་ ལོག་ཀློག་པའི་སྐབས་ ཅོག་འཐདཔ་ཨིན། སྔོན་མའི་ནང་དོན་འདི་ "
+"{backup} ནང་ རྒྱབ་ཉར་འབད་ཅི།"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1213,8 +1381,12 @@ msgstr "སློཊ་ {slot} འབྲི་དོ…"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} s, then the state of the slot will be checked."
-msgstr "སློཊ་ {slot} འབྲི་ནི་ འཐུས་ཤོར་ཅི: {reason} པེ་ཌལ་འདི་ སྐར་ཆ་ {seconds} རྐྱངམ་ཅིག་བཞག་འོང་། དེ་ལས་ སློཊ་གི་གནས་སྟངས་ལྟ་ཞིབ་འབད་འོང་།"
+msgid ""
+"Writing slot {slot} failed: {reason} The pedal is left alone for {seconds} "
+"s, then the state of the slot will be checked."
+msgstr ""
+"སློཊ་ {slot} འབྲི་ནི་ འཐུས་ཤོར་ཅི: {reason} པེ་ཌལ་འདི་ སྐར་ཆ་ {seconds} རྐྱངམ་ཅིག་བཞག་འོང་། "
+"དེ་ལས་ སློཊ་གི་གནས་སྟངས་ལྟ་ཞིབ་འབད་འོང་།"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1223,8 +1395,12 @@ msgstr "རྒྱབ་ཉར་འཐུས་ཤོར་ཅི: {reason}"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
-msgid "The restore stopped: {reason} The slots already handled are in order; the state of the pedal will be read again."
-msgstr "སླར་གསོ་མཚམས་བཞག་ཅི: {reason} ཧེ་མ་ལས་ལཱ་འབད་ཚར་མི་སློཊ་ཚུ་ ཚུལ་ལྡན་ཨིན། པེ་ཌལ་གྱི་གནས་སྟངས་ ལོག་ཀློག་འོང་།"
+msgid ""
+"The restore stopped: {reason} The slots already handled are in order; the "
+"state of the pedal will be read again."
+msgstr ""
+"སླར་གསོ་མཚམས་བཞག་ཅི: {reason} ཧེ་མ་ལས་ལཱ་འབད་ཚར་མི་སློཊ་ཚུ་ ཚུལ་ལྡན་ཨིན། པེ་ཌལ་གྱི་གནས་སྟངས་ "
+"ལོག་ཀློག་འོང་།"
 
 #: src/optima_air/gui/fenetre.py
 #, python-brace-format
@@ -1237,7 +1413,8 @@ msgid "Disconnected: {reason}"
 msgstr "མཐུད་ལམ་ཆད་ཅི: {reason}"
 
 #: src/optima_air/gui/fenetre.py
-msgid "Warning: the identifier announced by the pedal does not match the data read."
+msgid ""
+"Warning: the identifier announced by the pedal does not match the data read."
 msgstr "ཉེན་བརྡ་: པེ་ཌལ་གྱིས་གསལ་བསྒྲགས་འབད་མི་ངོས་འཛིན་འདི་ ཀློག་མི་གཞི་གྲངས་དང་ མི་མཐུན།"
 
 #: src/optima_air/gui/travail.py
@@ -1279,13 +1456,20 @@ msgstr "དཔེ་ཚད་ {rate} Hz: ཡིག་ཆ་འདི་ {target}
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The file lasts {duration} ms: only the first {count} samples ({limit} ms) are kept."
-msgstr "ཡིག་ཆ་འདི་ ms {duration} ཡོད། དང་པ་དཔེ་ {count} ({limit} ms) རྐྱངམ་ཅིག་ བཞག་ཡོད།"
+msgid ""
+"The file lasts {duration} ms: only the first {count} samples ({limit} ms) "
+"are kept."
+msgstr ""
+"ཡིག་ཆ་འདི་ ms {duration} ཡོད། དང་པ་དཔེ་ {count} ({limit} ms) རྐྱངམ་ཅིག་ བཞག་ཡོད།"
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "The pedal only plays the first {count} samples ({limit} ms): the rest of this IR will be stored but not heard."
-msgstr "པེ་ཌལ་གྱིས་ དང་པ་དཔེ་ {count} ({limit} ms) རྐྱངམ་ཅིག་ གཏོང་འོང་། IR འདི་གི་ལྷག་མ་འདི་ གསོག་འཇོག་འབད་འོང་རུང་ ཉན་མི་ཚུགས།"
+msgid ""
+"The pedal only plays the first {count} samples ({limit} ms): the rest of "
+"this IR will be stored but not heard."
+msgstr ""
+"པེ་ཌལ་གྱིས་ དང་པ་དཔེ་ {count} ({limit} ms) རྐྱངམ་ཅིག་ གཏོང་འོང་། IR འདི་གི་ལྷག་མ་འདི་ གསོག་"
+"འཇོག་འབད་འོང་རུང་ ཉན་མི་ཚུགས།"
 
 #: src/optima_air/ir.py
 #, python-brace-format
@@ -1299,8 +1483,14 @@ msgstr "{file} སྤྱིར་བཏང་བསྒྱུར་འབད་�
 
 #: src/optima_air/ir.py
 #, python-brace-format
-msgid "After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the file has a very deep dip between 400 Hz and 3 kHz, and the output level may be very high."
-msgstr "སྤྱིར་བཏང་བསྒྱུར་ཞིནམ་ལས་ IR གི་མཐོ་ཚད་འདི་ {peak} ཨིན (IR སྤྱིར་བཏང་ཚུ་ 10 ལས་མར་སྡོད་དོ): ཡིག་ཆ་ནང་ 400 Hz དང་ 3 kHz གི་ན་ལུ་ ཟབ་ཅན་གྱི་འོག་ཐལ་ཡོད། ཐོན་འཇུག་གི་ཚད་འདི་ ཅུང་ཟད་མཐོ་བའི་ཉེན་ཡོད།"
+msgid ""
+"After normalisation, the IR peaks at {peak} (usual IRs stay below 10): the "
+"file has a very deep dip between 400 Hz and 3 kHz, and the output level may "
+"be very high."
+msgstr ""
+"སྤྱིར་བཏང་བསྒྱུར་ཞིནམ་ལས་ IR གི་མཐོ་ཚད་འདི་ {peak} ཨིན (IR སྤྱིར་བཏང་ཚུ་ 10 ལས་མར་སྡོད་དོ): ཡིག་"
+"ཆ་ནང་ 400 Hz དང་ 3 kHz གི་ན་ལུ་ ཟབ་ཅན་གྱི་འོག་ཐལ་ཡོད། ཐོན་འཇུག་གི་ཚད་འདི་ ཅུང་ཟད་མཐོ་བའི་"
+"ཉེན་ཡོད།"
 
 #: src/optima_air/journal.py
 msgid "a journal date must carry a time zone"
@@ -1503,8 +1693,12 @@ msgstr "གཞི་གྲངས་སྡེབ་ཚན་: IR གི་བཱ�
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
-msgid "identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a function not yet open"
-msgstr "ངོས་འཛིན་ {value} འདི་ 0..{max} གི་ཁྱབ་ཚད་ཀྱི་ཕྱི་ཁར་ཨིན། བིཊ་ 31 འདི་ བཟོ་གྲྭའི་ IR གི་དོན་ལུ་ བཞག་ཡོད། ལས་འགན་འདི་ ད་ལྟོ་ཚུན་ མ་ཁ་ཕྱེ།"
+msgid ""
+"identifier {value} out of 0..{max}: bit 31 is reserved for factory IRs, a "
+"function not yet open"
+msgstr ""
+"ངོས་འཛིན་ {value} འདི་ 0..{max} གི་ཁྱབ་ཚད་ཀྱི་ཕྱི་ཁར་ཨིན། བིཊ་ 31 འདི་ བཟོ་གྲྭའི་ IR གི་དོན་ལུ་ "
+"བཞག་ཡོད། ལས་འགན་འདི་ ད་ལྟོ་ཚུན་ མ་ཁ་ཕྱེ།"
 
 #: src/optima_air/messages_emission.py
 #, python-brace-format
@@ -1666,8 +1860,11 @@ msgstr "རེ་མཚམས་མེད་པའི་ཐོན་རིམ་
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
-msgid "command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
-msgstr "བརྡ་བཀོད་ {command}: 0x5c (ཆ་འཕྲིན་ཀློག་ནི) དང་ 0x5b (མིང་གི་སྒྲ་ག་ཡོ) རྐྱངམ་ཅིག་གིས་ སློཊ་གི་ཆ་འཕྲིན་ འཁྱེར་དོ།"
+msgid ""
+"command {command}: only 0x5c (info read) and 0x5b (name echo) carry slot info"
+msgstr ""
+"བརྡ་བཀོད་ {command}: 0x5c (ཆ་འཕྲིན་ཀློག་ནི) དང་ 0x5b (མིང་གི་སྒྲ་ག་ཡོ) རྐྱངམ་ཅིག་གིས་ སློཊ་གི་ཆ་"
+"འཕྲིན་ འཁྱེར་དོ།"
 
 #: src/optima_air/messages_reception.py
 #, python-brace-format
@@ -1812,8 +2009,12 @@ msgstr "ཀློག་མི་ཚུགས་པའི་ཚོད་ལྟའ
 
 #: src/optima_air/registre.py
 #, python-brace-format
-msgid "Trial register locked by another process ({file}): try again once the other command has finished."
-msgstr "ཚོད་ལྟའི་དེབ་ཐོ་འདི་ ལས་སྒྲུབ་གཞན་གྱིས་ ཟྭ་བརྒྱབ་ཡོད ({file}): བརྡ་བཀོད་གཞན་མཇུག་བསྡུ་ཞིནམ་ལས་ ལོག་འབད་རྩོལ་འབད།"
+msgid ""
+"Trial register locked by another process ({file}): try again once the other "
+"command has finished."
+msgstr ""
+"ཚོད་ལྟའི་དེབ་ཐོ་འདི་ ལས་སྒྲུབ་གཞན་གྱིས་ ཟྭ་བརྒྱབ་ཡོད ({file}): བརྡ་བཀོད་གཞན་མཇུག་བསྡུ་ཞིནམ་ལས་ ལོག་"
+"འབད་རྩོལ་འབད།"
 
 #: src/optima_air/registre.py
 #, python-brace-format
@@ -1838,11 +2039,13 @@ msgid "The pedal is already used by another instance of optima-air."
 msgstr "པེ་ཌལ་འདི་ optima-air གི་དཔེ་གཞན་ཅིག་གིས་ ཧེ་མ་ལས་ལག་ལེན་འཐབ་དོ།"
 
 #: src/optima_air/transport.py
-msgid "The lock has already been released: it can no longer be given to a port."
+msgid ""
+"The lock has already been released: it can no longer be given to a port."
 msgstr "ཟྭ་འདི་ ཧེ་མ་ལས་བཏོན་ཚར་ཡི། ད་ཚུན་ ཕོརྟ་ལུ་སྤྲོད་མི་ཚུགས།"
 
 #: src/optima_air/transport.py
-msgid "This lock already belongs to a port: it cannot be given to a second one."
+msgid ""
+"This lock already belongs to a port: it cannot be given to a second one."
 msgstr "ཟྭ་འདི་ ཧེ་མ་ལས་ཕོརྟ་ཅིག་གི་ཨིན། གཉིས་པ་ལུ་སྤྲོད་མི་ཚུགས།"
 
 #: src/optima_air/transport.py
@@ -1871,8 +2074,11 @@ msgstr "ཕོརྟ་ {port} མེདཔ།"
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Access denied to {port}. Check that you are in the “audio” group (command: id)."
-msgstr "{port} ལུ་ འཛུལ་ཞུགས་བཀག་ཅི། “audio” ཚོགས་པའི་ནང་ཡོད་མེད་ལྟ་ཞིབ་འབད (བརྡ་བཀོད་: id)།"
+msgid ""
+"Access denied to {port}. Check that you are in the “audio” group (command: "
+"id)."
+msgstr ""
+"{port} ལུ་ འཛུལ་ཞུགས་བཀག་ཅི། “audio” ཚོགས་པའི་ནང་ཡོད་མེད་ལྟ་ཞིབ་འབད (བརྡ་བཀོད་: id)།"
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1905,8 +2111,12 @@ msgstr "ཕོརྟ་ {port} ལུ་ འབྲི་ནི་འཐུས་
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "Draining the port {port} was interrupted {count} times in a row: the message is handed to the kernel, but its departure could not be awaited."
-msgstr "ཕོརྟ་ {port} སྟོངམ་བཏང་ནི་ལུ་ རྒྱུན་མཐུད་ཐེངས་ {count} བར་ཆད་ཐོན་ཅི། འཕྲིན་དོན་འདི་ ཀར་ནཱལ་ལུ་སྤྲོད་ཡོད་རུང་ ཁོང་གི་ཕྱིར་འགྲོ་ནི་ལུ་ སྒུག་མི་ཚུགས་པས།"
+msgid ""
+"Draining the port {port} was interrupted {count} times in a row: the message "
+"is handed to the kernel, but its departure could not be awaited."
+msgstr ""
+"ཕོརྟ་ {port} སྟོངམ་བཏང་ནི་ལུ་ རྒྱུན་མཐུད་ཐེངས་ {count} བར་ཆད་ཐོན་ཅི། འཕྲིན་དོན་འདི་ ཀར་ནཱལ་ལུ་"
+"སྤྲོད་ཡོད་རུང་ ཁོང་གི་ཕྱིར་འགྲོ་ནི་ལུ་ སྒུག་མི་ཚུགས་པས།"
 
 #: src/optima_air/transport.py
 #, python-brace-format
@@ -1924,8 +2134,12 @@ msgstr "ཕོརྟ་ {port} ལས་ ཀློག་ནི་འཐུས་
 
 #: src/optima_air/transport.py
 #, python-brace-format
-msgid "The port {port} does not report the state of its input ({error}): byte loss cannot be detected, stopping here."
-msgstr "ཕོརྟ་ {port} གིས་ ཁོ་གི་ནང་འཇུག་གི་གནས་སྟངས་ སྙན་ཞུ་མི་འབད ({error}): བཱའིཊ་ཤོར་བ་ ཤེས་ཚུགས་མི་ཚུགས། འདི་ལུ་མཚམས་བཞག་དོ།"
+msgid ""
+"The port {port} does not report the state of its input ({error}): byte loss "
+"cannot be detected, stopping here."
+msgstr ""
+"ཕོརྟ་ {port} གིས་ ཁོ་གི་ནང་འཇུག་གི་གནས་སྟངས་ སྙན་ཞུ་མི་འབད ({error}): བཱའིཊ་ཤོར་བ་ ཤེས་ཚུགས་"
+"མི་ཚུགས། འདི་ལུ་མཚམས་བཞག་དོ།"
 
 #: src/optima_air/transport.py
 #, python-brace-format

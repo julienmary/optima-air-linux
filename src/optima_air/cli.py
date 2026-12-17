@@ -787,7 +787,7 @@ def _analyseur() -> argparse.ArgumentParser:
         type=Path,
         help=_("data folder (default: XDG data folder)"),
     )
-    sous = analyseur.add_subparsers(dest="commande", required=True)
+    sous = analyseur.add_subparsers(dest="commande", metavar="command", required=True)
     sous.add_parser("window", parents=[commun], help=_("open the window"))
     etat = sous.add_parser(
         "state", parents=[commun], help=_("firmware version, preset and settings")

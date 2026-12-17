@@ -1,7 +1,7 @@
 %global app_id io.github.julienmary.OptimaAirLinux
 
 Name:           optima-air
-Version:        0.3.0
+Version:        0.3.1
 Release:        1%{?dist}
 Summary:        Editor for the NUX Optima Air pedal: settings, impulse responses, backups
 
@@ -103,6 +103,9 @@ appstream-util validate-relax --nonet %{buildroot}%{_metainfodir}/%{app_id}.meta
 
 
 %changelog
+* Thu Dec 17 2026 Julien MARY <julien.mary@gmail.com> - 0.3.1-1
+- Version of the application in the window title, and optima-air --version.
+
 * Thu Dec 17 2026 Julien MARY <julien.mary@gmail.com> - 0.3.0-1
 - New commands: set (global settings), set-slot (volume and filters of a
   slot), activate (active slot) and state --json.
